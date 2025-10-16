@@ -1,0 +1,8192 @@
+[
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 16,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 470,
+        "label": "Honda CG 125",
+        "m_id": 16,
+        "model_name_ur": "سی جی 125",
+        "name": "CG 125",
+        "rank": 100,
+        "url_slug": "cg-125--2"
+    },
+    {
+        "id": 468,
+        "label": "Honda CD 70",
+        "m_id": 16,
+        "model_name_ur": "سی ڈی 70",
+        "name": "CD 70",
+        "rank": 100,
+        "url_slug": "cd-70--3"
+    },
+    {
+        "id": 473,
+        "label": "Honda Pridor",
+        "m_id": 16,
+        "model_name_ur": "پرائیڈور",
+        "name": "Pridor",
+        "rank": 100,
+        "url_slug": "pridor"
+    },
+    {
+        "id": 462,
+        "label": "Honda CG 125 Deluxe",
+        "m_id": 16,
+        "model_name_ur": "CG 125 ڈیلکس",
+        "name": "CG 125 Deluxe",
+        "rank": 100,
+        "url_slug": "cg-125-deluxe"
+    },
+    {
+        "id": 610,
+        "label": "Honda CB 150F",
+        "m_id": 16,
+        "model_name_ur": "سی بی 150 ایف",
+        "name": "CB 150F",
+        "rank": 100,
+        "url_slug": "cb-150f"
+    },
+    {
+        "id": 456,
+        "label": "Honda CD 200 ",
+        "m_id": 16,
+        "model_name_ur": "CD 200",
+        "name": "CD 200 ",
+        "rank": 100,
+        "url_slug": "cd-200"
+    },
+    {
+        "id": 244,
+        "label": "Honda CD-100",
+        "m_id": 16,
+        "model_name_ur": "CD-100",
+        "name": "CD-100",
+        "rank": 100,
+        "url_slug": "cd-100"
+    },
+    {
+        "id": 251,
+        "label": "Honda  Fury",
+        "m_id": 16,
+        "model_name_ur": "فیوری",
+        "name": " Fury",
+        "rank": 100,
+        "url_slug": "fury"
+    },
+    {
+        "id": 487,
+        "label": "Honda 50cc",
+        "m_id": 16,
+        "model_name_ur": "50cc",
+        "name": "50cc",
+        "rank": 100,
+        "url_slug": "50cc"
+    },
+    {
+        "id": 747,
+        "label": "Honda Africa Twin CRF 1000L",
+        "m_id": 16,
+        "model_name_ur": null,
+        "name": "Africa Twin CRF 1000L",
+        "rank": 100,
+        "url_slug": "africa-twin-crf-1000l"
+    },
+    {
+        "id": 693,
+        "label": "Honda CB 125F",
+        "m_id": 16,
+        "model_name_ur": "سی بی 125 ایف",
+        "name": "CB 125F",
+        "rank": 100,
+        "url_slug": "cb-125f"
+    },
+    {
+        "id": 553,
+        "label": "Honda CB 180",
+        "m_id": 16,
+        "model_name_ur": "CB 180",
+        "name": "CB 180",
+        "rank": 100,
+        "url_slug": "cb-180"
+    },
+    {
+        "id": 632,
+        "label": "Honda CB 250F",
+        "m_id": 16,
+        "model_name_ur": "سی بی 250 ایف",
+        "name": "CB 250F",
+        "rank": 100,
+        "url_slug": "cb-250f"
+    },
+    {
+        "id": 447,
+        "label": "Honda CB 350",
+        "m_id": 16,
+        "model_name_ur": "CB 350",
+        "name": "CB 350",
+        "rank": 100,
+        "url_slug": "cb-350"
+    },
+    {
+        "id": 631,
+        "label": "Honda CB 500X",
+        "m_id": 16,
+        "model_name_ur": null,
+        "name": "CB 500X",
+        "rank": 100,
+        "url_slug": "cb-500x"
+    },
+    {
+        "id": 587,
+        "label": "Honda CB 900F",
+        "m_id": 16,
+        "model_name_ur": null,
+        "name": "CB 900F",
+        "rank": 100,
+        "url_slug": "cb-900f"
+    },
+    {
+        "id": 796,
+        "label": "Honda CB1100",
+        "m_id": 16,
+        "model_name_ur": null,
+        "name": "CB1100",
+        "rank": 100,
+        "url_slug": "cb1100"
+    },
+    {
+        "id": 545,
+        "label": "Honda CB400",
+        "m_id": 16,
+        "model_name_ur": "CB400",
+        "name": "CB400",
+        "rank": 100,
+        "url_slug": "cb400"
+    },
+    {
+        "id": 248,
+        "label": "Honda CBR 1000RR",
+        "m_id": 16,
+        "model_name_ur": "CBR 1000RR",
+        "name": "CBR 1000RR",
+        "rank": 100,
+        "url_slug": "cbr-1000rr"
+    },
+    {
+        "id": 528,
+        "label": "Honda CBR 150R",
+        "m_id": 16,
+        "model_name_ur": "CBR 150R",
+        "name": "CBR 150R",
+        "rank": 100,
+        "url_slug": "cbr-150r"
+    },
+    {
+        "id": 428,
+        "label": "Honda CBR 400",
+        "m_id": 16,
+        "model_name_ur": "CBR 400",
+        "name": "CBR 400",
+        "rank": 100,
+        "url_slug": "cbr-400"
+    },
+    {
+        "id": 480,
+        "label": "Honda CBR 450",
+        "m_id": 16,
+        "model_name_ur": "CBR 450",
+        "name": "CBR 450",
+        "rank": 100,
+        "url_slug": "cbr-450"
+    },
+    {
+        "id": 529,
+        "label": "Honda CBR 500R",
+        "m_id": 16,
+        "model_name_ur": "CBR 500R",
+        "name": "CBR 500R",
+        "rank": 100,
+        "url_slug": "cbr-500r"
+    },
+    {
+        "id": 250,
+        "label": "Honda CBR 600RR",
+        "m_id": 16,
+        "model_name_ur": "CBR 600RR",
+        "name": "CBR 600RR",
+        "rank": 100,
+        "url_slug": "cbr-600rr"
+    },
+    {
+        "id": 483,
+        "label": "Honda CBR 919 RR",
+        "m_id": 16,
+        "model_name_ur": "CBR 919 RR",
+        "name": "CBR 919 RR",
+        "rank": 100,
+        "url_slug": "cbr-919-rr"
+    },
+    {
+        "id": 442,
+        "label": "Honda CBR250 RR",
+        "m_id": 16,
+        "model_name_ur": "CBR250 RR",
+        "name": "CBR250 RR",
+        "rank": 100,
+        "url_slug": "cbr250-rr"
+    },
+    {
+        "id": 557,
+        "label": "Honda CBX",
+        "m_id": 16,
+        "model_name_ur": "CBX",
+        "name": "CBX",
+        "rank": 100,
+        "url_slug": "cbx"
+    },
+    {
+        "id": 467,
+        "label": "Honda CD 100 Euro 2",
+        "m_id": 16,
+        "model_name_ur": "CD 100 یورو 2",
+        "name": "CD 100 Euro 2",
+        "rank": 100,
+        "url_slug": "cd-100-euro-2"
+    },
+    {
+        "id": 863,
+        "label": "Honda CD 110",
+        "m_id": 16,
+        "model_name_ur": "Cd 110",
+        "name": "CD 110",
+        "rank": 100,
+        "url_slug": "cd-110"
+    },
+    {
+        "id": 488,
+        "label": "Honda CD 175",
+        "m_id": 16,
+        "model_name_ur": "CD 175",
+        "name": "CD 175",
+        "rank": 100,
+        "url_slug": "cd-175"
+    },
+    {
+        "id": 527,
+        "label": "Honda CD 70 Dream",
+        "m_id": 16,
+        "model_name_ur": " سی ڈی 70 ڈریم",
+        "name": "CD 70 Dream",
+        "rank": 100,
+        "url_slug": "cd-70-dream"
+    },
+    {
+        "id": 540,
+        "label": "Honda CG 125 Dream",
+        "m_id": 16,
+        "model_name_ur": "CG ڈریم",
+        "name": "CG 125 Dream",
+        "rank": 100,
+        "url_slug": "cg-125-dream"
+    },
+    {
+        "id": 694,
+        "label": "Honda CG 125 Special Edition",
+        "m_id": 16,
+        "model_name_ur": " سی جی 125 اسپیشل ایڈیشن",
+        "name": "CG 125 Special Edition",
+        "rank": 100,
+        "url_slug": "cg-125-special-edition"
+    },
+    {
+        "id": 261,
+        "label": "Honda CRF 230L",
+        "m_id": 16,
+        "model_name_ur": "CRF 230L",
+        "name": "CRF 230L",
+        "rank": 100,
+        "url_slug": "crf-230l"
+    },
+    {
+        "id": 530,
+        "label": "Honda CRF 250L",
+        "m_id": 16,
+        "model_name_ur": "CRF 250L",
+        "name": "CRF 250L",
+        "rank": 100,
+        "url_slug": "crf-250l"
+    },
+    {
+        "id": 252,
+        "label": "Honda CRF230M",
+        "m_id": 16,
+        "model_name_ur": "CRF230M",
+        "name": "CRF230M",
+        "rank": 100,
+        "url_slug": "crf230m"
+    },
+    {
+        "id": 469,
+        "label": "Honda Deluxe",
+        "m_id": 16,
+        "model_name_ur": "ڈیلکس",
+        "name": "Deluxe",
+        "rank": 100,
+        "url_slug": "deluxe"
+    },
+    {
+        "id": 255,
+        "label": "Honda DN-01",
+        "m_id": 16,
+        "model_name_ur": "DN-01",
+        "name": "DN-01",
+        "rank": 100,
+        "url_slug": "dn-01"
+    },
+    {
+        "id": 253,
+        "label": "Honda Gold Wing",
+        "m_id": 16,
+        "model_name_ur": "گولڈ ونگ",
+        "name": "Gold Wing",
+        "rank": 100,
+        "url_slug": "gold-wing"
+    },
+    {
+        "id": 249,
+        "label": "Honda Interceptor",
+        "m_id": 16,
+        "model_name_ur": "انٹرسیپٹر",
+        "name": "Interceptor",
+        "rank": 100,
+        "url_slug": "interceptor"
+    },
+    {
+        "id": 546,
+        "label": "Honda Magna",
+        "m_id": 16,
+        "model_name_ur": "میگنا",
+        "name": "Magna",
+        "rank": 100,
+        "url_slug": "magna"
+    },
+    {
+        "id": 479,
+        "label": "Honda NSR 150",
+        "m_id": 16,
+        "model_name_ur": "NSR 150",
+        "name": "NSR 150",
+        "rank": 100,
+        "url_slug": "nsr-150"
+    },
+    {
+        "id": 391,
+        "label": "Honda Other",
+        "m_id": 16,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--14"
+    },
+    {
+        "id": 259,
+        "label": "Honda Rebel",
+        "m_id": 16,
+        "model_name_ur": "ربیل",
+        "name": "Rebel",
+        "rank": 100,
+        "url_slug": "rebel"
+    },
+    {
+        "id": 523,
+        "label": "Honda Road Master ",
+        "m_id": 16,
+        "model_name_ur": "روڈ ماسٹر 185cc",
+        "name": "Road Master ",
+        "rank": 100,
+        "url_slug": "road-master"
+    },
+    {
+        "id": 258,
+        "label": "Honda Shadow Line",
+        "m_id": 16,
+        "model_name_ur": "شیڈو لائن",
+        "name": "Shadow Line",
+        "rank": 100,
+        "url_slug": "shadow-line"
+    },
+    {
+        "id": 254,
+        "label": "Honda ST 1300",
+        "m_id": 16,
+        "model_name_ur": "ST 1300",
+        "name": "ST 1300",
+        "rank": 100,
+        "url_slug": "st-1300"
+    },
+    {
+        "id": 846,
+        "label": "Honda Test Bike",
+        "m_id": 16,
+        "model_name_ur": "Test Bike",
+        "name": "Test Bike",
+        "rank": 100,
+        "url_slug": "test-bike"
+    },
+    {
+        "id": 435,
+        "label": "Honda VFR 400 RR",
+        "m_id": 16,
+        "model_name_ur": "VFR 400 RR",
+        "name": "VFR 400 RR",
+        "rank": 100,
+        "url_slug": "vfr-400-rr"
+    },
+    {
+        "id": 257,
+        "label": "Honda VTX 1300 Line",
+        "m_id": 16,
+        "model_name_ur": "VTX 1300 لائن",
+        "name": "VTX 1300 Line",
+        "rank": 100,
+        "url_slug": "vtx-1300-line"
+    },
+    {
+        "id": 256,
+        "label": "Honda VTX 1800 Line",
+        "m_id": 16,
+        "model_name_ur": "VTX 1800 لائن",
+        "name": "VTX 1800 Line",
+        "rank": 100,
+        "url_slug": "vtx-1800-line"
+    },
+    {
+        "id": 260,
+        "label": "Honda XR 650L",
+        "m_id": 16,
+        "model_name_ur": "XR 650L",
+        "name": "XR 650L",
+        "rank": 100,
+        "url_slug": "xr-650l"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 2,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 574,
+        "label": "Yamaha YBR 125",
+        "m_id": 2,
+        "model_name_ur": " وائی بی آر 125",
+        "name": "YBR 125",
+        "rank": 100,
+        "url_slug": "ybr-125"
+    },
+    {
+        "id": 576,
+        "label": "Yamaha YBR 125G",
+        "m_id": 2,
+        "model_name_ur": " وائی بی آر 125 جی",
+        "name": "YBR 125G",
+        "rank": 100,
+        "url_slug": "ybr-125g"
+    },
+    {
+        "id": 394,
+        "label": "Yamaha Other",
+        "m_id": 2,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--17"
+    },
+    {
+        "id": 4,
+        "label": "Yamaha Dhoom YD-70",
+        "m_id": 2,
+        "model_name_ur": "دھوم YD-70",
+        "name": "Dhoom YD-70",
+        "rank": 100,
+        "url_slug": "dhoom-yd-70"
+    },
+    {
+        "id": 53,
+        "label": "Yamaha YZF-R6",
+        "m_id": 2,
+        "model_name_ur": "YZF-R6",
+        "name": "YZF-R6",
+        "rank": 100,
+        "url_slug": "yzf-r6"
+    },
+    {
+        "id": 74,
+        "label": "Yamaha 4 YD 100",
+        "m_id": 2,
+        "model_name_ur": "4 YD 100",
+        "name": "4 YD 100",
+        "rank": 100,
+        "url_slug": "4-yd-100"
+    },
+    {
+        "id": 24,
+        "label": "Yamaha Royale YB 100",
+        "m_id": 2,
+        "model_name_ur": "رائل YB 100",
+        "name": "Royale YB 100",
+        "rank": 100,
+        "url_slug": "royale-yb-100"
+    },
+    {
+        "id": 2,
+        "label": "Yamaha YD-100 Junoon",
+        "m_id": 2,
+        "model_name_ur": "YD-100 جنون",
+        "name": "YD-100 Junoon",
+        "rank": 100,
+        "url_slug": "yd-100-junoon"
+    },
+    {
+        "id": 5,
+        "label": "Yamaha YZF-R1",
+        "m_id": 2,
+        "model_name_ur": "YZF-R1",
+        "name": "YZF-R1",
+        "rank": 100,
+        "url_slug": "yzf-r1"
+    },
+    {
+        "id": 57,
+        "label": "Yamaha  FJR1300A",
+        "m_id": 2,
+        "model_name_ur": "FJR1300A",
+        "name": " FJR1300A",
+        "rank": 100,
+        "url_slug": "fjr1300a"
+    },
+    {
+        "id": 58,
+        "label": "Yamaha  FJR1300AE",
+        "m_id": 2,
+        "model_name_ur": "FJR1300AE",
+        "name": " FJR1300AE",
+        "rank": 100,
+        "url_slug": "fjr1300ae"
+    },
+    {
+        "id": 443,
+        "label": "Yamaha  Fzr 250 ",
+        "m_id": 2,
+        "model_name_ur": "Fzr 250",
+        "name": " Fzr 250 ",
+        "rank": 100,
+        "url_slug": "fzr-250"
+    },
+    {
+        "id": 21,
+        "label": "Yamaha  Majesty",
+        "m_id": 2,
+        "model_name_ur": "مجسٹی",
+        "name": " Majesty",
+        "rank": 100,
+        "url_slug": "majesty"
+    },
+    {
+        "id": 20,
+        "label": "Yamaha  Morphous",
+        "m_id": 2,
+        "model_name_ur": "مورفوس",
+        "name": " Morphous",
+        "rank": 100,
+        "url_slug": "morphous"
+    },
+    {
+        "id": 19,
+        "label": "Yamaha  PW50",
+        "m_id": 2,
+        "model_name_ur": "PW50",
+        "name": " PW50",
+        "rank": 100,
+        "url_slug": "pw50"
+    },
+    {
+        "id": 35,
+        "label": "Yamaha  Road Star Midnight",
+        "m_id": 2,
+        "model_name_ur": "روڈ اسٹار مڈنائٹ",
+        "name": " Road Star Midnight",
+        "rank": 100,
+        "url_slug": "road-star-midnight"
+    },
+    {
+        "id": 33,
+        "label": "Yamaha  Road Star Silverado",
+        "m_id": 2,
+        "model_name_ur": "روڈ اسٹار سلورڈو",
+        "name": " Road Star Silverado",
+        "rank": 100,
+        "url_slug": "road-star-silverado"
+    },
+    {
+        "id": 34,
+        "label": "Yamaha  Road Star Silverado S",
+        "m_id": 2,
+        "model_name_ur": "روڈ اسٹار سلورڈو S",
+        "name": " Road Star Silverado S",
+        "rank": 100,
+        "url_slug": "road-star-silverado-s"
+    },
+    {
+        "id": 28,
+        "label": "Yamaha  Stratoliner",
+        "m_id": 2,
+        "model_name_ur": "اسٹریٹولائنر",
+        "name": " Stratoliner",
+        "rank": 100,
+        "url_slug": "stratoliner"
+    },
+    {
+        "id": 26,
+        "label": "Yamaha  Stratoliner S",
+        "m_id": 2,
+        "model_name_ur": "اسٹریٹولائنر",
+        "name": " Stratoliner S",
+        "rank": 100,
+        "url_slug": "stratoliner-s"
+    },
+    {
+        "id": 16,
+        "label": "Yamaha  TT-R110E",
+        "m_id": 2,
+        "model_name_ur": "TT-R110E",
+        "name": " TT-R110E",
+        "rank": 100,
+        "url_slug": "tt-r110e"
+    },
+    {
+        "id": 41,
+        "label": "Yamaha  V Star 1100 Classic",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور کلاسک",
+        "name": " V Star 1100 Classic",
+        "rank": 100,
+        "url_slug": "v-star-1100-classic"
+    },
+    {
+        "id": 38,
+        "label": "Yamaha  V Star 1300",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور 1300",
+        "name": " V Star 1300",
+        "rank": 100,
+        "url_slug": "v-star-1300"
+    },
+    {
+        "id": 39,
+        "label": "Yamaha  V Star 1300 Tourer",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور ٹوؤرَر",
+        "name": " V Star 1300 Tourer",
+        "rank": 100,
+        "url_slug": "v-star-1300-tourer"
+    },
+    {
+        "id": 43,
+        "label": "Yamaha  V Star 950 Tourer",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور 950 ٹوؤرَر",
+        "name": " V Star 950 Tourer",
+        "rank": 100,
+        "url_slug": "v-star-950-tourer"
+    },
+    {
+        "id": 47,
+        "label": "Yamaha  V Star Custom",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور کسٹم",
+        "name": " V Star Custom",
+        "rank": 100,
+        "url_slug": "v-star-custom"
+    },
+    {
+        "id": 45,
+        "label": "Yamaha  V Star Silverado",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور سلورڈو",
+        "name": " V Star Silverado",
+        "rank": 100,
+        "url_slug": "v-star-silverado"
+    },
+    {
+        "id": 22,
+        "label": "Yamaha  Vino 125",
+        "m_id": 2,
+        "model_name_ur": "وینو 125",
+        "name": " Vino 125",
+        "rank": 100,
+        "url_slug": "vino-125"
+    },
+    {
+        "id": 48,
+        "label": "Yamaha  Warrior",
+        "m_id": 2,
+        "model_name_ur": "واریئر",
+        "name": " Warrior",
+        "rank": 100,
+        "url_slug": "warrior"
+    },
+    {
+        "id": 69,
+        "label": "Yamaha  WR250F",
+        "m_id": 2,
+        "model_name_ur": "WR250F",
+        "name": " WR250F",
+        "rank": 100,
+        "url_slug": "wr250f--2"
+    },
+    {
+        "id": 60,
+        "label": "Yamaha  WR250R",
+        "m_id": 2,
+        "model_name_ur": "WR250R",
+        "name": " WR250R",
+        "rank": 100,
+        "url_slug": "wr250r"
+    },
+    {
+        "id": 11,
+        "label": "Yamaha  WR450F",
+        "m_id": 2,
+        "model_name_ur": "WR450F",
+        "name": " WR450F",
+        "rank": 100,
+        "url_slug": "wr450f"
+    },
+    {
+        "id": 9,
+        "label": "Yamaha  YZ125",
+        "m_id": 2,
+        "model_name_ur": "YZ125",
+        "name": " YZ125",
+        "rank": 100,
+        "url_slug": "yz125"
+    },
+    {
+        "id": 7,
+        "label": "Yamaha  YZ250",
+        "m_id": 2,
+        "model_name_ur": "YZ250",
+        "name": " YZ250",
+        "rank": 100,
+        "url_slug": "yz250"
+    },
+    {
+        "id": 6,
+        "label": "Yamaha  YZ450F",
+        "m_id": 2,
+        "model_name_ur": "YZ450F",
+        "name": " YZ450F",
+        "rank": 100,
+        "url_slug": "yz450f"
+    },
+    {
+        "id": 10,
+        "label": "Yamaha  YZ85",
+        "m_id": 2,
+        "model_name_ur": "YZ85",
+        "name": " YZ85",
+        "rank": 100,
+        "url_slug": "yz85"
+    },
+    {
+        "id": 432,
+        "label": "Yamaha ATV Blaster",
+        "m_id": 2,
+        "model_name_ur": "ATV بلاسٹر",
+        "name": "ATV Blaster",
+        "rank": 100,
+        "url_slug": "atv-blaster"
+    },
+    {
+        "id": 52,
+        "label": "Yamaha FZ1",
+        "m_id": 2,
+        "model_name_ur": "FZ1",
+        "name": "FZ1",
+        "rank": 100,
+        "url_slug": "fz1"
+    },
+    {
+        "id": 55,
+        "label": "Yamaha FZ6",
+        "m_id": 2,
+        "model_name_ur": "FZ6",
+        "name": "FZ6",
+        "rank": 100,
+        "url_slug": "fz6"
+    },
+    {
+        "id": 56,
+        "label": "Yamaha FZ6R",
+        "m_id": 2,
+        "model_name_ur": "FZ6R",
+        "name": "FZ6R",
+        "rank": 100,
+        "url_slug": "fz6r"
+    },
+    {
+        "id": 436,
+        "label": "Yamaha FZR 400",
+        "m_id": 2,
+        "model_name_ur": "FZR 400",
+        "name": "FZR 400",
+        "rank": 100,
+        "url_slug": "fzr-400"
+    },
+    {
+        "id": 548,
+        "label": "Yamaha Mini 100 Euro II",
+        "m_id": 2,
+        "model_name_ur": "مِنی 100 یورو II",
+        "name": "Mini 100 Euro II",
+        "rank": 100,
+        "url_slug": "mini-100-euro-ii"
+    },
+    {
+        "id": 76,
+        "label": "Yamaha PW80",
+        "m_id": 2,
+        "model_name_ur": "PW80",
+        "name": "PW80",
+        "rank": 100,
+        "url_slug": "pw80"
+    },
+    {
+        "id": 37,
+        "label": "Yamaha Road Star",
+        "m_id": 2,
+        "model_name_ur": "روڈ اسٹار",
+        "name": "Road Star",
+        "rank": 100,
+        "url_slug": "road-star"
+    },
+    {
+        "id": 32,
+        "label": "Yamaha Road Star Midnight Silverado",
+        "m_id": 2,
+        "model_name_ur": "روڈ اسٹار مڈنائٹ سلورڈو",
+        "name": "Road Star Midnight Silverado",
+        "rank": 100,
+        "url_slug": "road-star-midnight-silverado"
+    },
+    {
+        "id": 36,
+        "label": "Yamaha Road Star S",
+        "m_id": 2,
+        "model_name_ur": "روڈ اسٹار S",
+        "name": "Road Star S",
+        "rank": 100,
+        "url_slug": "road-star-s"
+    },
+    {
+        "id": 31,
+        "label": "Yamaha Roadliner",
+        "m_id": 2,
+        "model_name_ur": "روڈ لائنر",
+        "name": "Roadliner",
+        "rank": 100,
+        "url_slug": "roadliner"
+    },
+    {
+        "id": 30,
+        "label": "Yamaha Roadliner Midnight",
+        "m_id": 2,
+        "model_name_ur": "روڈ لائنر مڈنائٹ",
+        "name": "Roadliner Midnight",
+        "rank": 100,
+        "url_slug": "roadliner-midnight"
+    },
+    {
+        "id": 29,
+        "label": "Yamaha Roadliner S",
+        "m_id": 2,
+        "model_name_ur": "روڈ لائنر S",
+        "name": "Roadliner S",
+        "rank": 100,
+        "url_slug": "roadliner-s"
+    },
+    {
+        "id": 25,
+        "label": "Yamaha Royal Star Tour Deluxe",
+        "m_id": 2,
+        "model_name_ur": "رائل اسٹار ٹوؤر ڈیلکس",
+        "name": "Royal Star Tour Deluxe",
+        "rank": 100,
+        "url_slug": "royal-star-tour-deluxe"
+    },
+    {
+        "id": 484,
+        "label": "Yamaha RX 115",
+        "m_id": 2,
+        "model_name_ur": "RX 115",
+        "name": "RX 115",
+        "rank": 100,
+        "url_slug": "rx-115"
+    },
+    {
+        "id": 577,
+        "label": "Yamaha Star Stryker",
+        "m_id": 2,
+        "model_name_ur": "اسٹار اسٹرائیکر",
+        "name": "Star Stryker",
+        "rank": 100,
+        "url_slug": "star-stryker"
+    },
+    {
+        "id": 578,
+        "label": "Yamaha Star Stryker",
+        "m_id": 2,
+        "model_name_ur": "اسٹار اسٹرائیکر",
+        "name": "Star Stryker",
+        "rank": 100,
+        "url_slug": "star-stryker--2"
+    },
+    {
+        "id": 27,
+        "label": "Yamaha Stratoliner Midnight",
+        "m_id": 2,
+        "model_name_ur": "اسٹریٹولائنر مڈنائٹ",
+        "name": "Stratoliner Midnight",
+        "rank": 100,
+        "url_slug": "stratoliner-midnight"
+    },
+    {
+        "id": 73,
+        "label": "Yamaha TT-R125E",
+        "m_id": 2,
+        "model_name_ur": "TT-R125E",
+        "name": "TT-R125E",
+        "rank": 100,
+        "url_slug": "tt-r125e"
+    },
+    {
+        "id": 72,
+        "label": "Yamaha TT-R125L-LE",
+        "m_id": 2,
+        "model_name_ur": "TT-R125L/LE",
+        "name": "TT-R125L-LE",
+        "rank": 100,
+        "url_slug": "tt-r125l-le"
+    },
+    {
+        "id": 71,
+        "label": "Yamaha TT-R230",
+        "m_id": 2,
+        "model_name_ur": "TT-R230",
+        "name": "TT-R230",
+        "rank": 100,
+        "url_slug": "tt-r230"
+    },
+    {
+        "id": 70,
+        "label": "Yamaha TT-R250",
+        "m_id": 2,
+        "model_name_ur": "TT-R250",
+        "name": "TT-R250",
+        "rank": 100,
+        "url_slug": "tt-r250"
+    },
+    {
+        "id": 17,
+        "label": "Yamaha TT-R50E",
+        "m_id": 2,
+        "model_name_ur": "TT-R50E",
+        "name": "TT-R50E",
+        "rank": 100,
+        "url_slug": "tt-r50e"
+    },
+    {
+        "id": 62,
+        "label": "Yamaha TW200",
+        "m_id": 2,
+        "model_name_ur": "TW200",
+        "name": "TW200",
+        "rank": 100,
+        "url_slug": "tw200"
+    },
+    {
+        "id": 49,
+        "label": "Yamaha V Max",
+        "m_id": 2,
+        "model_name_ur": "V میکس",
+        "name": "V Max",
+        "rank": 100,
+        "url_slug": "v-max"
+    },
+    {
+        "id": 42,
+        "label": "Yamaha V Star 1100 Custom",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور کسٹم",
+        "name": "V Star 1100 Custom",
+        "rank": 100,
+        "url_slug": "v-star-1100-custom"
+    },
+    {
+        "id": 40,
+        "label": "Yamaha V Star 1100 Silverado",
+        "m_id": 2,
+        "model_name_ur": "V اسٹار 1100 سلورڈو",
+        "name": "V Star 1100 Silverado",
+        "rank": 100,
+        "url_slug": "v-star-1100-silverado"
+    },
+    {
+        "id": 44,
+        "label": "Yamaha V Star 950",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور 950",
+        "name": "V Star 950",
+        "rank": 100,
+        "url_slug": "v-star-950"
+    },
+    {
+        "id": 46,
+        "label": "Yamaha V Star Classic",
+        "m_id": 2,
+        "model_name_ur": "V اسٹاور کلاسک",
+        "name": "V Star Classic",
+        "rank": 100,
+        "url_slug": "v-star-classic"
+    },
+    {
+        "id": 23,
+        "label": "Yamaha Vino Classic",
+        "m_id": 2,
+        "model_name_ur": "وینو کلاسک",
+        "name": "Vino Classic",
+        "rank": 100,
+        "url_slug": "vino-classic"
+    },
+    {
+        "id": 50,
+        "label": "Yamaha Virago 250",
+        "m_id": 2,
+        "model_name_ur": "ویراگو 250",
+        "name": "Virago 250",
+        "rank": 100,
+        "url_slug": "virago-250"
+    },
+    {
+        "id": 12,
+        "label": "Yamaha WR250F",
+        "m_id": 2,
+        "model_name_ur": "WR250F",
+        "name": "WR250F",
+        "rank": 100,
+        "url_slug": "wr250f"
+    },
+    {
+        "id": 59,
+        "label": "Yamaha WR250X",
+        "m_id": 2,
+        "model_name_ur": "WR250X",
+        "name": "WR250X",
+        "rank": 100,
+        "url_slug": "wr250x"
+    },
+    {
+        "id": 68,
+        "label": "Yamaha WR450F",
+        "m_id": 2,
+        "model_name_ur": "WR450F",
+        "name": "WR450F",
+        "rank": 100,
+        "url_slug": "wr450f--2"
+    },
+    {
+        "id": 550,
+        "label": "Yamaha XJ6",
+        "m_id": 2,
+        "model_name_ur": "XJ6",
+        "name": "XJ6",
+        "rank": 100,
+        "url_slug": "xj6"
+    },
+    {
+        "id": 61,
+        "label": "Yamaha XT250",
+        "m_id": 2,
+        "model_name_ur": "XT250",
+        "name": "XT250",
+        "rank": 100,
+        "url_slug": "xt250"
+    },
+    {
+        "id": 554,
+        "label": "Yamaha XT660R",
+        "m_id": 2,
+        "model_name_ur": "XT660R",
+        "name": "XT660R",
+        "rank": 100,
+        "url_slug": "xt660r"
+    },
+    {
+        "id": 555,
+        "label": "Yamaha XT660X",
+        "m_id": 2,
+        "model_name_ur": "XT660X",
+        "name": "XT660X",
+        "rank": 100,
+        "url_slug": "xt660x"
+    },
+    {
+        "id": 608,
+        "label": "Yamaha YB 125Z ",
+        "m_id": 2,
+        "model_name_ur": "وائی بی 125 زیڈ",
+        "name": "YB 125Z ",
+        "rank": 100,
+        "url_slug": "yb-125z"
+    },
+    {
+        "id": 739,
+        "label": "Yamaha YB 125Z-DX",
+        "m_id": 2,
+        "model_name_ur": "وائی بی 125 زیڈ - ڈی ایکس",
+        "name": "YB 125Z-DX",
+        "rank": 100,
+        "url_slug": "yb-125z-dx"
+    },
+    {
+        "id": 865,
+        "label": "Yamaha YBR 150",
+        "m_id": 2,
+        "model_name_ur": "YBR 150",
+        "name": "YBR 150",
+        "rank": 100,
+        "url_slug": "ybr-150"
+    },
+    {
+        "id": 535,
+        "label": "Yamaha YD-125",
+        "m_id": 2,
+        "model_name_ur": "YD-125",
+        "name": "YD-125",
+        "rank": 100,
+        "url_slug": "yd-125"
+    },
+    {
+        "id": 433,
+        "label": "Yamaha YFR 4000",
+        "m_id": 2,
+        "model_name_ur": "YFR 4000",
+        "name": "YFR 4000",
+        "rank": 100,
+        "url_slug": "yfr-4000"
+    },
+    {
+        "id": 66,
+        "label": "Yamaha YZ125",
+        "m_id": 2,
+        "model_name_ur": "YZ125",
+        "name": "YZ125",
+        "rank": 100,
+        "url_slug": "yz125--2"
+    },
+    {
+        "id": 65,
+        "label": "Yamaha YZ250F",
+        "m_id": 2,
+        "model_name_ur": "YZ250F",
+        "name": "YZ250F",
+        "rank": 100,
+        "url_slug": "yz250f"
+    },
+    {
+        "id": 67,
+        "label": "Yamaha YZ85",
+        "m_id": 2,
+        "model_name_ur": "YZ85",
+        "name": "YZ85",
+        "rank": 100,
+        "url_slug": "yz85--2"
+    },
+    {
+        "id": 623,
+        "label": "Yamaha YZF-R3",
+        "m_id": 2,
+        "model_name_ur": null,
+        "name": "YZF-R3",
+        "rank": 100,
+        "url_slug": "yzf-r3"
+    },
+    {
+        "id": 54,
+        "label": "Yamaha YZF-R6S",
+        "m_id": 2,
+        "model_name_ur": "YZF-R6S",
+        "name": "YZF-R6S",
+        "rank": 100,
+        "url_slug": "yzf-r6s"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 5,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 96,
+        "label": "Suzuki GS 150",
+        "m_id": 5,
+        "model_name_ur": "جی ایس 150",
+        "name": "GS 150",
+        "rank": 100,
+        "url_slug": "gs-150"
+    },
+    {
+        "id": 556,
+        "label": "Suzuki GD 110S",
+        "m_id": 5,
+        "model_name_ur": " جی ڈی 110 ایس",
+        "name": "GD 110S",
+        "rank": 100,
+        "url_slug": "gd-110s"
+    },
+    {
+        "id": 100,
+        "label": "Suzuki GSX-R1000",
+        "m_id": 5,
+        "model_name_ur": "GSX-R1000",
+        "name": "GSX-R1000",
+        "rank": 100,
+        "url_slug": "gsx-r1000"
+    },
+    {
+        "id": 494,
+        "label": "Suzuki GD 110",
+        "m_id": 5,
+        "model_name_ur": "GD 110",
+        "name": "GD 110",
+        "rank": 100,
+        "url_slug": "gd-110"
+    },
+    {
+        "id": 94,
+        "label": "Suzuki GS500E",
+        "m_id": 5,
+        "model_name_ur": "GS500E",
+        "name": "GS500E",
+        "rank": 100,
+        "url_slug": "gs500e"
+    },
+    {
+        "id": 392,
+        "label": "Suzuki Other",
+        "m_id": 5,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--15"
+    },
+    {
+        "id": 600,
+        "label": "Suzuki GS 150 SE",
+        "m_id": 5,
+        "model_name_ur": "GS 150 SE",
+        "name": "GS 150 SE",
+        "rank": 100,
+        "url_slug": "gs-150-se"
+    },
+    {
+        "id": 102,
+        "label": "Suzuki GSX-R600",
+        "m_id": 5,
+        "model_name_ur": "GSX-R600",
+        "name": "GSX-R600",
+        "rank": 100,
+        "url_slug": "gsx-r600"
+    },
+    {
+        "id": 101,
+        "label": "Suzuki GSX-R750",
+        "m_id": 5,
+        "model_name_ur": "GSX-R750",
+        "name": "GSX-R750",
+        "rank": 100,
+        "url_slug": "gsx-r750"
+    },
+    {
+        "id": 430,
+        "label": "Suzuki Sprinter",
+        "m_id": 5,
+        "model_name_ur": "اسپرنٹر",
+        "name": "Sprinter",
+        "rank": 100,
+        "url_slug": "sprinter"
+    },
+    {
+        "id": 864,
+        "label": "Suzuki 100",
+        "m_id": 5,
+        "model_name_ur": "100",
+        "name": "100",
+        "rank": 100,
+        "url_slug": "100"
+    },
+    {
+        "id": 128,
+        "label": "Suzuki B-King",
+        "m_id": 5,
+        "model_name_ur": "B-کنگ",
+        "name": "B-King",
+        "rank": 100,
+        "url_slug": "b-king"
+    },
+    {
+        "id": 129,
+        "label": "Suzuki B-King ABS",
+        "m_id": 5,
+        "model_name_ur": "B-کنگ ABS",
+        "name": "B-King ABS",
+        "rank": 100,
+        "url_slug": "b-king-abs"
+    },
+    {
+        "id": 579,
+        "label": "Suzuki Bandit",
+        "m_id": 5,
+        "model_name_ur": "بینڈت",
+        "name": "Bandit",
+        "rank": 100,
+        "url_slug": "bandit"
+    },
+    {
+        "id": 130,
+        "label": "Suzuki Bandit 1250S",
+        "m_id": 5,
+        "model_name_ur": "بینڈت 1250S",
+        "name": "Bandit 1250S",
+        "rank": 100,
+        "url_slug": "bandit-1250s"
+    },
+    {
+        "id": 131,
+        "label": "Suzuki Bandit 1250S ABS",
+        "m_id": 5,
+        "model_name_ur": "بینڈت 1250S ABS",
+        "name": "Bandit 1250S ABS",
+        "rank": 100,
+        "url_slug": "bandit-1250s-abs"
+    },
+    {
+        "id": 491,
+        "label": "Suzuki Bandit 250VC",
+        "m_id": 5,
+        "model_name_ur": "بینڈت 250VC",
+        "name": "Bandit 250VC",
+        "rank": 100,
+        "url_slug": "bandit-250vc"
+    },
+    {
+        "id": 492,
+        "label": "Suzuki Bandit 400VC",
+        "m_id": 5,
+        "model_name_ur": "بینڈت 400VC",
+        "name": "Bandit 400VC",
+        "rank": 100,
+        "url_slug": "bandit-400vc"
+    },
+    {
+        "id": 113,
+        "label": "Suzuki Boulevard C109R",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C109R",
+        "name": "Boulevard C109R",
+        "rank": 100,
+        "url_slug": "boulevard-c109r"
+    },
+    {
+        "id": 114,
+        "label": "Suzuki Boulevard C109RT",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C109RT",
+        "name": "Boulevard C109RT",
+        "rank": 100,
+        "url_slug": "boulevard-c109rt"
+    },
+    {
+        "id": 117,
+        "label": "Suzuki Boulevard C50",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C50",
+        "name": "Boulevard C50",
+        "rank": 100,
+        "url_slug": "boulevard-c50"
+    },
+    {
+        "id": 118,
+        "label": "Suzuki Boulevard C50 Special Edition",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C50 اسپیشل ایڈیشن",
+        "name": "Boulevard C50 Special Edition",
+        "rank": 100,
+        "url_slug": "boulevard-c50-special-edition"
+    },
+    {
+        "id": 119,
+        "label": "Suzuki Boulevard C50T",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C50T",
+        "name": "Boulevard C50T",
+        "rank": 100,
+        "url_slug": "boulevard-c50t"
+    },
+    {
+        "id": 115,
+        "label": "Suzuki Boulevard C90",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C90",
+        "name": "Boulevard C90",
+        "rank": 100,
+        "url_slug": "boulevard-c90"
+    },
+    {
+        "id": 116,
+        "label": "Suzuki Boulevard C90T",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ C90T",
+        "name": "Boulevard C90T",
+        "rank": 100,
+        "url_slug": "boulevard-c90t"
+    },
+    {
+        "id": 107,
+        "label": "Suzuki Boulevard M109R",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ M109R",
+        "name": "Boulevard M109R",
+        "rank": 100,
+        "url_slug": "boulevard-m109r"
+    },
+    {
+        "id": 108,
+        "label": "Suzuki Boulevard M109R Limited Edition",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ M109R لمیٹڈ ایڈیشن",
+        "name": "Boulevard M109R Limited Edition",
+        "rank": 100,
+        "url_slug": "boulevard-m109r-limited-edition"
+    },
+    {
+        "id": 109,
+        "label": "Suzuki Boulevard M109R2",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ M109R2",
+        "name": "Boulevard M109R2",
+        "rank": 100,
+        "url_slug": "boulevard-m109r2"
+    },
+    {
+        "id": 111,
+        "label": "Suzuki Boulevard M50",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ M50",
+        "name": "Boulevard M50",
+        "rank": 100,
+        "url_slug": "boulevard-m50"
+    },
+    {
+        "id": 112,
+        "label": "Suzuki Boulevard M50 Special Edition",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ M50 اسپیشل ایڈیشن",
+        "name": "Boulevard M50 Special Edition",
+        "rank": 100,
+        "url_slug": "boulevard-m50-special-edition"
+    },
+    {
+        "id": 110,
+        "label": "Suzuki Boulevard M90",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ M90",
+        "name": "Boulevard M90",
+        "rank": 100,
+        "url_slug": "boulevard-m90"
+    },
+    {
+        "id": 122,
+        "label": "Suzuki Boulevard S40",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ S40",
+        "name": "Boulevard S40",
+        "rank": 100,
+        "url_slug": "boulevard-s40"
+    },
+    {
+        "id": 121,
+        "label": "Suzuki Boulevard S50",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ S50",
+        "name": "Boulevard S50",
+        "rank": 100,
+        "url_slug": "boulevard-s50"
+    },
+    {
+        "id": 120,
+        "label": "Suzuki Boulevard S83",
+        "m_id": 5,
+        "model_name_ur": "بولیورڈ S83",
+        "name": "Boulevard S83",
+        "rank": 100,
+        "url_slug": "boulevard-s83"
+    },
+    {
+        "id": 153,
+        "label": "Suzuki Burgman 400",
+        "m_id": 5,
+        "model_name_ur": "برگ مین 400",
+        "name": "Burgman 400",
+        "rank": 100,
+        "url_slug": "burgman-400"
+    },
+    {
+        "id": 154,
+        "label": "Suzuki Burgman 400 ABS",
+        "m_id": 5,
+        "model_name_ur": "برگ مین 400 ABS",
+        "name": "Burgman 400 ABS",
+        "rank": 100,
+        "url_slug": "burgman-400-abs"
+    },
+    {
+        "id": 151,
+        "label": "Suzuki Burgman 650",
+        "m_id": 5,
+        "model_name_ur": "برگ مین 650",
+        "name": "Burgman 650",
+        "rank": 100,
+        "url_slug": "burgman-650"
+    },
+    {
+        "id": 152,
+        "label": "Suzuki Burgman 650 Exec",
+        "m_id": 5,
+        "model_name_ur": "برگ مین 650 ایگزیکٹیو",
+        "name": "Burgman 650 Exec",
+        "rank": 100,
+        "url_slug": "burgman-650-exec"
+    },
+    {
+        "id": 144,
+        "label": "Suzuki DR-Z.DR-Z400E",
+        "m_id": 5,
+        "model_name_ur": "DR-Z.DR-Z400E",
+        "name": "DR-Z.DR-Z400E",
+        "rank": 100,
+        "url_slug": "dr-z-dr-z400e"
+    },
+    {
+        "id": 146,
+        "label": "Suzuki DR-Z125",
+        "m_id": 5,
+        "model_name_ur": "DR-Z125",
+        "name": "DR-Z125",
+        "rank": 100,
+        "url_slug": "dr-z125"
+    },
+    {
+        "id": 148,
+        "label": "Suzuki DR-Z125",
+        "m_id": 5,
+        "model_name_ur": "DR-Z125",
+        "name": "DR-Z125",
+        "rank": 100,
+        "url_slug": "dr-z125--2"
+    },
+    {
+        "id": 145,
+        "label": "Suzuki DR-Z125L",
+        "m_id": 5,
+        "model_name_ur": "DR-Z125L",
+        "name": "DR-Z125L",
+        "rank": 100,
+        "url_slug": "dr-z125l"
+    },
+    {
+        "id": 141,
+        "label": "Suzuki DR-Z400S",
+        "m_id": 5,
+        "model_name_ur": "DR-Z400S",
+        "name": "DR-Z400S",
+        "rank": 100,
+        "url_slug": "dr-z400s"
+    },
+    {
+        "id": 143,
+        "label": "Suzuki DR-Z400SM",
+        "m_id": 5,
+        "model_name_ur": "DR-Z400SM",
+        "name": "DR-Z400SM",
+        "rank": 100,
+        "url_slug": "dr-z400sm"
+    },
+    {
+        "id": 147,
+        "label": "Suzuki DR-Z70",
+        "m_id": 5,
+        "model_name_ur": "DR-Z70",
+        "name": "DR-Z70",
+        "rank": 100,
+        "url_slug": "dr-z70"
+    },
+    {
+        "id": 142,
+        "label": "Suzuki DR200SE",
+        "m_id": 5,
+        "model_name_ur": "DR200SE",
+        "name": "DR200SE",
+        "rank": 100,
+        "url_slug": "dr200se"
+    },
+    {
+        "id": 140,
+        "label": "Suzuki DR650SE",
+        "m_id": 5,
+        "model_name_ur": "DR650SE",
+        "name": "DR650SE",
+        "rank": 100,
+        "url_slug": "dr650se"
+    },
+    {
+        "id": 691,
+        "label": "Suzuki Gixxer 150",
+        "m_id": 5,
+        "model_name_ur": "Gixxer 150",
+        "name": "Gixxer 150",
+        "rank": 100,
+        "url_slug": "gixxer-150"
+    },
+    {
+        "id": 134,
+        "label": "Suzuki Gladius",
+        "m_id": 5,
+        "model_name_ur": "گلاڈیئس",
+        "name": "Gladius",
+        "rank": 100,
+        "url_slug": "gladius"
+    },
+    {
+        "id": 524,
+        "label": "Suzuki GN 250",
+        "m_id": 5,
+        "model_name_ur": "GN 250",
+        "name": "GN 250",
+        "rank": 100,
+        "url_slug": "gn-250"
+    },
+    {
+        "id": 536,
+        "label": "Suzuki GP 100",
+        "m_id": 5,
+        "model_name_ur": "GP 100",
+        "name": "GP 100",
+        "rank": 100,
+        "url_slug": "gp-100"
+    },
+    {
+        "id": 624,
+        "label": "Suzuki GR 150",
+        "m_id": 5,
+        "model_name_ur": "جی آر 150",
+        "name": "GR 150",
+        "rank": 100,
+        "url_slug": "gr-150"
+    },
+    {
+        "id": 95,
+        "label": "Suzuki GS-125",
+        "m_id": 5,
+        "model_name_ur": "GS-125",
+        "name": "GS-125",
+        "rank": 100,
+        "url_slug": "gs-125"
+    },
+    {
+        "id": 106,
+        "label": "Suzuki GS500F",
+        "m_id": 5,
+        "model_name_ur": "GS500F",
+        "name": "GS500F",
+        "rank": 100,
+        "url_slug": "gs500f"
+    },
+    {
+        "id": 455,
+        "label": "Suzuki GS750",
+        "m_id": 5,
+        "model_name_ur": "GS750",
+        "name": "GS750",
+        "rank": 100,
+        "url_slug": "gs750"
+    },
+    {
+        "id": 457,
+        "label": "Suzuki GSF 400",
+        "m_id": 5,
+        "model_name_ur": "GSF 400",
+        "name": "GSF 400",
+        "rank": 100,
+        "url_slug": "gsf-400"
+    },
+    {
+        "id": 564,
+        "label": "Suzuki GSF 650",
+        "m_id": 5,
+        "model_name_ur": "GSF 650",
+        "name": "GSF 650",
+        "rank": 100,
+        "url_slug": "gsf-650"
+    },
+    {
+        "id": 834,
+        "label": "Suzuki GSX 125",
+        "m_id": 5,
+        "model_name_ur": "GSX 125",
+        "name": "GSX 125",
+        "rank": 100,
+        "url_slug": "gsx-125"
+    },
+    {
+        "id": 474,
+        "label": "Suzuki GSX600F Katana",
+        "m_id": 5,
+        "model_name_ur": "GSX600F کٹانا",
+        "name": "GSX600F Katana",
+        "rank": 100,
+        "url_slug": "gsx600f-katana"
+    },
+    {
+        "id": 103,
+        "label": "Suzuki GSX650F",
+        "m_id": 5,
+        "model_name_ur": "GSX650F",
+        "name": "GSX650F",
+        "rank": 100,
+        "url_slug": "gsx650f"
+    },
+    {
+        "id": 441,
+        "label": "Suzuki Gsxr 250cc",
+        "m_id": 5,
+        "model_name_ur": "Gsxr 250cc",
+        "name": "Gsxr 250cc",
+        "rank": 100,
+        "url_slug": "gsxr-250cc"
+    },
+    {
+        "id": 135,
+        "label": "Suzuki GZ250",
+        "m_id": 5,
+        "model_name_ur": "GZ250",
+        "name": "GZ250",
+        "rank": 100,
+        "url_slug": "gz250"
+    },
+    {
+        "id": 500,
+        "label": "Suzuki Hayabusa",
+        "m_id": 5,
+        "model_name_ur": "ہایابوسا",
+        "name": "Hayabusa",
+        "rank": 100,
+        "url_slug": "hayabusa--2"
+    },
+    {
+        "id": 498,
+        "label": "Suzuki Inazuma",
+        "m_id": 5,
+        "model_name_ur": "انزوما",
+        "name": "Inazuma",
+        "rank": 100,
+        "url_slug": "inazuma"
+    },
+    {
+        "id": 605,
+        "label": "Suzuki Inazuma Aegis",
+        "m_id": 5,
+        "model_name_ur": "Inazuma Aegis",
+        "name": "Inazuma Aegis",
+        "rank": 100,
+        "url_slug": "inazuma-aegis"
+    },
+    {
+        "id": 499,
+        "label": "Suzuki Intruder",
+        "m_id": 5,
+        "model_name_ur": "انٹروڈڑ",
+        "name": "Intruder",
+        "rank": 100,
+        "url_slug": "intruder"
+    },
+    {
+        "id": 504,
+        "label": "Suzuki Lt-Z 400k9",
+        "m_id": 5,
+        "model_name_ur": "Lt-Z 400k9",
+        "name": "Lt-Z 400k9",
+        "rank": 100,
+        "url_slug": "lt-z-400k9"
+    },
+    {
+        "id": 466,
+        "label": "Suzuki Raider 110",
+        "m_id": 5,
+        "model_name_ur": "رائیڈر 110",
+        "name": "Raider 110",
+        "rank": 100,
+        "url_slug": "raider-110"
+    },
+    {
+        "id": 485,
+        "label": "Suzuki RG 125",
+        "m_id": 5,
+        "model_name_ur": "RG 125",
+        "name": "RG 125",
+        "rank": 100,
+        "url_slug": "rg-125"
+    },
+    {
+        "id": 124,
+        "label": "Suzuki RM-Z250",
+        "m_id": 5,
+        "model_name_ur": "RM-Z250",
+        "name": "RM-Z250",
+        "rank": 100,
+        "url_slug": "rm-z250"
+    },
+    {
+        "id": 123,
+        "label": "Suzuki RM-Z450",
+        "m_id": 5,
+        "model_name_ur": "RM-Z450",
+        "name": "RM-Z450",
+        "rank": 100,
+        "url_slug": "rm-z450"
+    },
+    {
+        "id": 125,
+        "label": "Suzuki RM250",
+        "m_id": 5,
+        "model_name_ur": "RM250",
+        "name": "RM250",
+        "rank": 100,
+        "url_slug": "rm250"
+    },
+    {
+        "id": 127,
+        "label": "Suzuki RM85",
+        "m_id": 5,
+        "model_name_ur": "RM85",
+        "name": "RM85",
+        "rank": 100,
+        "url_slug": "rm85"
+    },
+    {
+        "id": 126,
+        "label": "Suzuki RM85L",
+        "m_id": 5,
+        "model_name_ur": "RM85L",
+        "name": "RM85L",
+        "rank": 100,
+        "url_slug": "rm85l"
+    },
+    {
+        "id": 98,
+        "label": "Suzuki SHOGUN",
+        "m_id": 5,
+        "model_name_ur": "شوگون",
+        "name": "SHOGUN",
+        "rank": 100,
+        "url_slug": "shogun"
+    },
+    {
+        "id": 97,
+        "label": "Suzuki Sprinter ECO",
+        "m_id": 5,
+        "model_name_ur": "اسپرنٹر ECO",
+        "name": "Sprinter ECO",
+        "rank": 100,
+        "url_slug": "sprinter-eco"
+    },
+    {
+        "id": 132,
+        "label": "Suzuki SV650",
+        "m_id": 5,
+        "model_name_ur": "SV650",
+        "name": "SV650",
+        "rank": 100,
+        "url_slug": "sv650"
+    },
+    {
+        "id": 133,
+        "label": "Suzuki SV650 ABS",
+        "m_id": 5,
+        "model_name_ur": "SV650 ABS",
+        "name": "SV650 ABS",
+        "rank": 100,
+        "url_slug": "sv650-abs"
+    },
+    {
+        "id": 104,
+        "label": "Suzuki SV650SF",
+        "m_id": 5,
+        "model_name_ur": "SV650SF",
+        "name": "SV650SF",
+        "rank": 100,
+        "url_slug": "sv650sf"
+    },
+    {
+        "id": 105,
+        "label": "Suzuki SV650SF ABS",
+        "m_id": 5,
+        "model_name_ur": "SV650SF ABS",
+        "name": "SV650SF ABS",
+        "rank": 100,
+        "url_slug": "sv650sf-abs"
+    },
+    {
+        "id": 136,
+        "label": "Suzuki TU250X",
+        "m_id": 5,
+        "model_name_ur": "TU250X",
+        "name": "TU250X",
+        "rank": 100,
+        "url_slug": "tu250x"
+    },
+    {
+        "id": 137,
+        "label": "Suzuki V-Strom 1000",
+        "m_id": 5,
+        "model_name_ur": "V-اسٹور 1000",
+        "name": "V-Strom 1000",
+        "rank": 100,
+        "url_slug": "v-strom-1000"
+    },
+    {
+        "id": 138,
+        "label": "Suzuki V-Strom 650",
+        "m_id": 5,
+        "model_name_ur": "V-اسٹورم 650",
+        "name": "V-Strom 650",
+        "rank": 100,
+        "url_slug": "v-strom-650"
+    },
+    {
+        "id": 139,
+        "label": "Suzuki V-Strom 650 ABS",
+        "m_id": 5,
+        "model_name_ur": "V-اسٹورم 650 ABS",
+        "name": "V-Strom 650 ABS",
+        "rank": 100,
+        "url_slug": "v-strom-650-abs"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 6,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 157,
+        "label": "Super Power SP 70",
+        "m_id": 6,
+        "model_name_ur": "SP 70",
+        "name": "SP 70",
+        "rank": 100,
+        "url_slug": "sp-70"
+    },
+    {
+        "id": 405,
+        "label": "Super Power Other",
+        "m_id": 6,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--24"
+    },
+    {
+        "id": 619,
+        "label": "Super Power PK 150 Archi ",
+        "m_id": 6,
+        "model_name_ur": "Archi 150 ",
+        "name": "PK 150 Archi ",
+        "rank": 100,
+        "url_slug": "pk-150-archi"
+    },
+    {
+        "id": 589,
+        "label": "Super Power SP 125 Delux",
+        "m_id": 6,
+        "model_name_ur": null,
+        "name": "SP 125 Delux",
+        "rank": 100,
+        "url_slug": "sp-125-delux"
+    },
+    {
+        "id": 156,
+        "label": "Super Power SP 125",
+        "m_id": 6,
+        "model_name_ur": "SP 125",
+        "name": "SP 125",
+        "rank": 100,
+        "url_slug": "sp-125"
+    },
+    {
+        "id": 155,
+        "label": "Super Power SP-100",
+        "m_id": 6,
+        "model_name_ur": "SP-100",
+        "name": "SP-100",
+        "rank": 100,
+        "url_slug": "sp-100"
+    },
+    {
+        "id": 746,
+        "label": "Super Power Deluxe 70",
+        "m_id": 6,
+        "model_name_ur": "Deluxe 70",
+        "name": "Deluxe 70",
+        "rank": 100,
+        "url_slug": "deluxe-70--2"
+    },
+    {
+        "id": 639,
+        "label": "Super Power Leo 200",
+        "m_id": 6,
+        "model_name_ur": "Leo 200",
+        "name": "Leo 200",
+        "rank": 100,
+        "url_slug": "leo-200"
+    },
+    {
+        "id": 637,
+        "label": "Super Power SP 110 Cheetah",
+        "m_id": 6,
+        "model_name_ur": "ایس پی 110 چیتا",
+        "name": "SP 110 Cheetah",
+        "rank": 100,
+        "url_slug": "sp-110-cheetah"
+    },
+    {
+        "id": 638,
+        "label": "Super Power SP 150 Archi",
+        "m_id": 6,
+        "model_name_ur": " ایس پی 150 آرچی",
+        "name": "SP 150 Archi",
+        "rank": 100,
+        "url_slug": "sp-150-archi"
+    },
+    {
+        "id": 740,
+        "label": "Super Power SP 70 Tokyo",
+        "m_id": 6,
+        "model_name_ur": "Sp Tokyo",
+        "name": "SP 70 Tokyo",
+        "rank": 100,
+        "url_slug": "sp-70-tokyo"
+    },
+    {
+        "id": 840,
+        "label": "Super Power SP Dollar 70",
+        "m_id": 6,
+        "model_name_ur": " ایس پی ڈالر 70 ",
+        "name": "SP Dollar 70",
+        "rank": 100,
+        "url_slug": "sp-dollar-70"
+    },
+    {
+        "id": 841,
+        "label": "Super Power SP Premium 70",
+        "m_id": 6,
+        "model_name_ur": " ایس پی پریمیم 70",
+        "name": "SP Premium 70",
+        "rank": 100,
+        "url_slug": "sp-premium-70"
+    },
+    {
+        "id": 839,
+        "label": "Super Power SP Scooty",
+        "m_id": 6,
+        "model_name_ur": "ایس پی اسکویٹی",
+        "name": "SP Scooty",
+        "rank": 100,
+        "url_slug": "sp-scooty"
+    },
+    {
+        "id": 661,
+        "label": "Super Power Sultan SP 250",
+        "m_id": 6,
+        "model_name_ur": "SP250",
+        "name": "Sultan SP 250",
+        "rank": 100,
+        "url_slug": "sultan-sp-250"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 461,
+        "label": "Chinese Bikes Other",
+        "m_id": 32,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other"
+    },
+    {
+        "id": 450,
+        "label": "Chinese Bikes 150cc",
+        "m_id": 32,
+        "model_name_ur": "150cc",
+        "name": "150cc",
+        "rank": 100,
+        "url_slug": "150cc--2"
+    },
+    {
+        "id": 586,
+        "label": "Chinese Bikes 70",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "70",
+        "rank": 100,
+        "url_slug": "70--2"
+    },
+    {
+        "id": 588,
+        "label": "Chinese Bikes 125",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "125",
+        "rank": 100,
+        "url_slug": "125--2"
+    },
+    {
+        "id": 444,
+        "label": "Chinese Bikes Lifan",
+        "m_id": 32,
+        "model_name_ur": "بِک لیفان",
+        "name": "Lifan",
+        "rank": 100,
+        "url_slug": "lifan"
+    },
+    {
+        "id": 719,
+        "label": "Chinese Bikes OW Ninja 250cc",
+        "m_id": 32,
+        "model_name_ur": "OW ",
+        "name": "OW Ninja 250cc",
+        "rank": 100,
+        "url_slug": "ow-ninja-250cc"
+    },
+    {
+        "id": 720,
+        "label": "Chinese Bikes OW Ninja 300cc",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "OW Ninja 300cc",
+        "rank": 100,
+        "url_slug": "ow-ninja-300cc"
+    },
+    {
+        "id": 721,
+        "label": "Chinese Bikes OW Ninja 400cc",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "OW Ninja 400cc",
+        "rank": 100,
+        "url_slug": "ow-ninja-400cc"
+    },
+    {
+        "id": 725,
+        "label": "Chinese Bikes OW R3 250cc",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "OW R3 250cc",
+        "rank": 100,
+        "url_slug": "ow-r3-250cc"
+    },
+    {
+        "id": 726,
+        "label": "Chinese Bikes OW R3 300cc",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "OW R3 300cc",
+        "rank": 100,
+        "url_slug": "ow-r3-300cc"
+    },
+    {
+        "id": 727,
+        "label": "Chinese Bikes OW R3 400cc",
+        "m_id": 32,
+        "model_name_ur": null,
+        "name": "OW R3 400cc",
+        "rank": 100,
+        "url_slug": "ow-r3-400cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 15,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 477,
+        "label": "Kawasaki GTO 125",
+        "m_id": 15,
+        "model_name_ur": "GTO 125",
+        "name": "GTO 125",
+        "rank": 100,
+        "url_slug": "gto-125"
+    },
+    {
+        "id": 393,
+        "label": "Kawasaki Other",
+        "m_id": 15,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--16"
+    },
+    {
+        "id": 203,
+        "label": "Kawasaki Ninja ZX-10R",
+        "m_id": 15,
+        "model_name_ur": "نِنجا ZX-10R",
+        "name": "Ninja ZX-10R",
+        "rank": 100,
+        "url_slug": "ninja-zx-10r"
+    },
+    {
+        "id": 580,
+        "label": "Kawasaki Ninja ZX300",
+        "m_id": 15,
+        "model_name_ur": "نِنجا ZX300",
+        "name": "Ninja ZX300",
+        "rank": 100,
+        "url_slug": "ninja-zx300"
+    },
+    {
+        "id": 478,
+        "label": "Kawasaki GTO 100",
+        "m_id": 15,
+        "model_name_ur": "GTO 100",
+        "name": "GTO 100",
+        "rank": 100,
+        "url_slug": "gto-100"
+    },
+    {
+        "id": 476,
+        "label": "Kawasaki GTO 110",
+        "m_id": 15,
+        "model_name_ur": "GTO 110",
+        "name": "GTO 110",
+        "rank": 100,
+        "url_slug": "gto-110"
+    },
+    {
+        "id": 532,
+        "label": "Kawasaki GT 550",
+        "m_id": 15,
+        "model_name_ur": "GT 550",
+        "name": "GT 550",
+        "rank": 100,
+        "url_slug": "gt-550"
+    },
+    {
+        "id": 193,
+        "label": "Kawasaki Ninja 250R",
+        "m_id": 15,
+        "model_name_ur": "نِنجا 250R",
+        "name": "Ninja 250R",
+        "rank": 100,
+        "url_slug": "ninja-250r"
+    },
+    {
+        "id": 201,
+        "label": "Kawasaki Ninja ZX-6R",
+        "m_id": 15,
+        "model_name_ur": "نِنجا ZX-6R",
+        "name": "Ninja ZX-6R",
+        "rank": 100,
+        "url_slug": "ninja-zx-6r"
+    },
+    {
+        "id": 200,
+        "label": "Kawasaki Z1000",
+        "m_id": 15,
+        "model_name_ur": "Z1000",
+        "name": "Z1000",
+        "rank": 100,
+        "url_slug": "z1000"
+    },
+    {
+        "id": 206,
+        "label": "Kawasaki Concours 14",
+        "m_id": 15,
+        "model_name_ur": "کونکیورز 14",
+        "name": "Concours 14",
+        "rank": 100,
+        "url_slug": "concours-14"
+    },
+    {
+        "id": 209,
+        "label": "Kawasaki Eliminator 125",
+        "m_id": 15,
+        "model_name_ur": "ایلمنیٹر 125",
+        "name": "Eliminator 125",
+        "rank": 100,
+        "url_slug": "eliminator-125"
+    },
+    {
+        "id": 544,
+        "label": "Kawasaki Eliminator ZL 750 ",
+        "m_id": 15,
+        "model_name_ur": "ایلیمنیٹر ZL 750",
+        "name": "Eliminator ZL 750 ",
+        "rank": 100,
+        "url_slug": "eliminator-zl-750"
+    },
+    {
+        "id": 196,
+        "label": "Kawasaki ER-6n",
+        "m_id": 15,
+        "model_name_ur": "ER-6n",
+        "name": "ER-6n",
+        "rank": 100,
+        "url_slug": "er-6n"
+    },
+    {
+        "id": 486,
+        "label": "Kawasaki GTO 70",
+        "m_id": 15,
+        "model_name_ur": "GTO 70",
+        "name": "GTO 70",
+        "rank": 100,
+        "url_slug": "gto-70"
+    },
+    {
+        "id": 641,
+        "label": "Kawasaki KDX200",
+        "m_id": 15,
+        "model_name_ur": null,
+        "name": "KDX200",
+        "rank": 100,
+        "url_slug": "kdx200"
+    },
+    {
+        "id": 223,
+        "label": "Kawasaki KLR650",
+        "m_id": 15,
+        "model_name_ur": "KLR650",
+        "name": "KLR650",
+        "rank": 100,
+        "url_slug": "klr650"
+    },
+    {
+        "id": 232,
+        "label": "Kawasaki KLX110",
+        "m_id": 15,
+        "model_name_ur": "KLX110",
+        "name": "KLX110",
+        "rank": 100,
+        "url_slug": "klx110"
+    },
+    {
+        "id": 233,
+        "label": "Kawasaki KLX110 Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KLX110 مونسٹر اینرجی",
+        "name": "KLX110 Monster Energy",
+        "rank": 100,
+        "url_slug": "klx110-monster-energy"
+    },
+    {
+        "id": 228,
+        "label": "Kawasaki KLX140",
+        "m_id": 15,
+        "model_name_ur": "KLX140",
+        "name": "KLX140",
+        "rank": 100,
+        "url_slug": "klx140"
+    },
+    {
+        "id": 229,
+        "label": "Kawasaki KLX140 Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KLX140 مونسٹر اینرجی",
+        "name": "KLX140 Monster Energy",
+        "rank": 100,
+        "url_slug": "klx140-monster-energy"
+    },
+    {
+        "id": 230,
+        "label": "Kawasaki KLX140L",
+        "m_id": 15,
+        "model_name_ur": "KLX140L",
+        "name": "KLX140L",
+        "rank": 100,
+        "url_slug": "klx140l"
+    },
+    {
+        "id": 231,
+        "label": "Kawasaki KLX140L Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KLX140L مونسٹر اینرجی",
+        "name": "KLX140L Monster Energy",
+        "rank": 100,
+        "url_slug": "klx140l-monster-energy"
+    },
+    {
+        "id": 224,
+        "label": "Kawasaki KLX250S",
+        "m_id": 15,
+        "model_name_ur": "KLX250S",
+        "name": "KLX250S",
+        "rank": 100,
+        "url_slug": "klx250s"
+    },
+    {
+        "id": 199,
+        "label": "Kawasaki KLX250SF",
+        "m_id": 15,
+        "model_name_ur": "KLX250SF",
+        "name": "KLX250SF",
+        "rank": 100,
+        "url_slug": "klx250sf"
+    },
+    {
+        "id": 227,
+        "label": "Kawasaki KLX450R",
+        "m_id": 15,
+        "model_name_ur": "KLX450R",
+        "name": "KLX450R",
+        "rank": 100,
+        "url_slug": "klx450r"
+    },
+    {
+        "id": 238,
+        "label": "Kawasaki KX100",
+        "m_id": 15,
+        "model_name_ur": "KX100",
+        "name": "KX100",
+        "rank": 100,
+        "url_slug": "kx100"
+    },
+    {
+        "id": 239,
+        "label": "Kawasaki KX100 Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KX100 اینرجی",
+        "name": "KX100 Monster Energy",
+        "rank": 100,
+        "url_slug": "kx100-monster-energy"
+    },
+    {
+        "id": 240,
+        "label": "Kawasaki KX250F",
+        "m_id": 15,
+        "model_name_ur": "KX250F",
+        "name": "KX250F",
+        "rank": 100,
+        "url_slug": "kx250f"
+    },
+    {
+        "id": 241,
+        "label": "Kawasaki KX250F Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KX250F مونسٹر اینرجی",
+        "name": "KX250F Monster Energy",
+        "rank": 100,
+        "url_slug": "kx250f-monster-energy"
+    },
+    {
+        "id": 242,
+        "label": "Kawasaki KX450F",
+        "m_id": 15,
+        "model_name_ur": "KX450F",
+        "name": "KX450F",
+        "rank": 100,
+        "url_slug": "kx450f"
+    },
+    {
+        "id": 243,
+        "label": "Kawasaki KX450F Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KX450F مونسٹر اینرجی",
+        "name": "KX450F Monster Energy",
+        "rank": 100,
+        "url_slug": "kx450f-monster-energy"
+    },
+    {
+        "id": 234,
+        "label": "Kawasaki KX65",
+        "m_id": 15,
+        "model_name_ur": "KX65",
+        "name": "KX65",
+        "rank": 100,
+        "url_slug": "kx65"
+    },
+    {
+        "id": 235,
+        "label": "Kawasaki KX65 Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KX65 مونسٹر اینرجی",
+        "name": "KX65 Monster Energy",
+        "rank": 100,
+        "url_slug": "kx65-monster-energy"
+    },
+    {
+        "id": 236,
+        "label": "Kawasaki KX85",
+        "m_id": 15,
+        "model_name_ur": "KX85",
+        "name": "KX85",
+        "rank": 100,
+        "url_slug": "kx85"
+    },
+    {
+        "id": 237,
+        "label": "Kawasaki KX85 Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "KX85 مونسٹر اینرجی",
+        "name": "KX85 Monster Energy",
+        "rank": 100,
+        "url_slug": "kx85-monster-energy"
+    },
+    {
+        "id": 194,
+        "label": "Kawasaki Ninja 500R",
+        "m_id": 15,
+        "model_name_ur": "نِنجا 500R",
+        "name": "Ninja 500R",
+        "rank": 100,
+        "url_slug": "ninja-500r"
+    },
+    {
+        "id": 195,
+        "label": "Kawasaki Ninja 650R",
+        "m_id": 15,
+        "model_name_ur": "نِنجا 650R",
+        "name": "Ninja 650R",
+        "rank": 100,
+        "url_slug": "ninja-650r"
+    },
+    {
+        "id": 753,
+        "label": "Kawasaki Ninja H2",
+        "m_id": 15,
+        "model_name_ur": null,
+        "name": "Ninja H2",
+        "rank": 100,
+        "url_slug": "ninja-h2"
+    },
+    {
+        "id": 754,
+        "label": "Kawasaki Ninja H2 SX",
+        "m_id": 15,
+        "model_name_ur": null,
+        "name": "Ninja H2 SX",
+        "rank": 100,
+        "url_slug": "ninja-h2-sx"
+    },
+    {
+        "id": 755,
+        "label": "Kawasaki Ninja H2R",
+        "m_id": 15,
+        "model_name_ur": null,
+        "name": "Ninja H2R",
+        "rank": 100,
+        "url_slug": "ninja-h2r"
+    },
+    {
+        "id": 204,
+        "label": "Kawasaki Ninja ZX-14",
+        "m_id": 15,
+        "model_name_ur": "نِنجا ZX-14",
+        "name": "Ninja ZX-14",
+        "rank": 100,
+        "url_slug": "ninja-zx-14"
+    },
+    {
+        "id": 205,
+        "label": "Kawasaki Ninja ZX-14 Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "نِنجا ZX-14 موسٹر اینرجی",
+        "name": "Ninja ZX-14 Monster Energy",
+        "rank": 100,
+        "url_slug": "ninja-zx-14-monster-energy"
+    },
+    {
+        "id": 202,
+        "label": "Kawasaki Ninja ZX-6R Monster Energy",
+        "m_id": 15,
+        "model_name_ur": "نِنجا ZX-6R مونسٹر اینرجی",
+        "name": "Ninja ZX-6R Monster Energy",
+        "rank": 100,
+        "url_slug": "ninja-zx-6r-monster-energy"
+    },
+    {
+        "id": 226,
+        "label": "Kawasaki Super Sherpa",
+        "m_id": 15,
+        "model_name_ur": "سُپر شیپرا",
+        "name": "Super Sherpa",
+        "rank": 100,
+        "url_slug": "super-sherpa"
+    },
+    {
+        "id": 197,
+        "label": "Kawasaki Versys",
+        "m_id": 15,
+        "model_name_ur": "ورسز",
+        "name": "Versys",
+        "rank": 100,
+        "url_slug": "versys"
+    },
+    {
+        "id": 214,
+        "label": "Kawasaki Vulcan 1500 Classic",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1500 کسٹم",
+        "name": "Vulcan 1500 Classic",
+        "rank": 100,
+        "url_slug": "vulcan-1500-classic"
+    },
+    {
+        "id": 217,
+        "label": "Kawasaki Vulcan 1600 Classic",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1600 کلاسک",
+        "name": "Vulcan 1600 Classic",
+        "rank": 100,
+        "url_slug": "vulcan-1600-classic"
+    },
+    {
+        "id": 215,
+        "label": "Kawasaki Vulcan 1600 Mean Streak",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1600 مین اسٹریک",
+        "name": "Vulcan 1600 Mean Streak",
+        "rank": 100,
+        "url_slug": "vulcan-1600-mean-streak"
+    },
+    {
+        "id": 216,
+        "label": "Kawasaki Vulcan 1600 Nomad",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1600 نومیڈ",
+        "name": "Vulcan 1600 Nomad",
+        "rank": 100,
+        "url_slug": "vulcan-1600-nomad"
+    },
+    {
+        "id": 218,
+        "label": "Kawasaki Vulcan 1700 Classic",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1700 کلاسک",
+        "name": "Vulcan 1700 Classic",
+        "rank": 100,
+        "url_slug": "vulcan-1700-classic"
+    },
+    {
+        "id": 219,
+        "label": "Kawasaki Vulcan 1700 Classic LT",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1700 کلاسک LT",
+        "name": "Vulcan 1700 Classic LT",
+        "rank": 100,
+        "url_slug": "vulcan-1700-classic-lt"
+    },
+    {
+        "id": 207,
+        "label": "Kawasaki Vulcan 1700 Nomad",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1700 نومیڈ",
+        "name": "Vulcan 1700 Nomad",
+        "rank": 100,
+        "url_slug": "vulcan-1700-nomad"
+    },
+    {
+        "id": 208,
+        "label": "Kawasaki Vulcan 1700 Voyager",
+        "m_id": 15,
+        "model_name_ur": "وولکان 1700 ویاگر",
+        "name": "Vulcan 1700 Voyager",
+        "rank": 100,
+        "url_slug": "vulcan-1700-voyager"
+    },
+    {
+        "id": 220,
+        "label": "Kawasaki Vulcan 2000",
+        "m_id": 15,
+        "model_name_ur": "وولکان 2000",
+        "name": "Vulcan 2000",
+        "rank": 100,
+        "url_slug": "vulcan-2000"
+    },
+    {
+        "id": 221,
+        "label": "Kawasaki Vulcan 2000 Classic",
+        "m_id": 15,
+        "model_name_ur": "وولکان 2000 کلاسک",
+        "name": "Vulcan 2000 Classic",
+        "rank": 100,
+        "url_slug": "vulcan-2000-classic"
+    },
+    {
+        "id": 222,
+        "label": "Kawasaki Vulcan 2000 Classic LT",
+        "m_id": 15,
+        "model_name_ur": "وولکان 2000 کلاسک LT",
+        "name": "Vulcan 2000 Classic LT",
+        "rank": 100,
+        "url_slug": "vulcan-2000-classic-lt"
+    },
+    {
+        "id": 210,
+        "label": "Kawasaki Vulcan 500 LTD",
+        "m_id": 15,
+        "model_name_ur": "وولکان 500 TLD",
+        "name": "Vulcan 500 LTD",
+        "rank": 100,
+        "url_slug": "vulcan-500-ltd"
+    },
+    {
+        "id": 211,
+        "label": "Kawasaki Vulcan 900 Classic",
+        "m_id": 15,
+        "model_name_ur": "وولکان 900 کلاسک",
+        "name": "Vulcan 900 Classic",
+        "rank": 100,
+        "url_slug": "vulcan-900-classic"
+    },
+    {
+        "id": 212,
+        "label": "Kawasaki Vulcan 900 Classic LT",
+        "m_id": 15,
+        "model_name_ur": "وولکان 900 کلاسک LT",
+        "name": "Vulcan 900 Classic LT",
+        "rank": 100,
+        "url_slug": "vulcan-900-classic-lt"
+    },
+    {
+        "id": 213,
+        "label": "Kawasaki Vulcan 900 Custom",
+        "m_id": 15,
+        "model_name_ur": "وولکان 900 کسٹم",
+        "name": "Vulcan 900 Custom",
+        "rank": 100,
+        "url_slug": "vulcan-900-custom"
+    },
+    {
+        "id": 636,
+        "label": "Kawasaki ZL900 Eliminator",
+        "m_id": 15,
+        "model_name_ur": null,
+        "name": "ZL900 Eliminator",
+        "rank": 100,
+        "url_slug": "zl900-eliminator"
+    },
+    {
+        "id": 537,
+        "label": "Kawasaki ZZR-250",
+        "m_id": 15,
+        "model_name_ur": "ZZR-250",
+        "name": "ZZR-250",
+        "rank": 100,
+        "url_slug": "zzr-250"
+    },
+    {
+        "id": 198,
+        "label": "Kawasaki ZZR600",
+        "m_id": 15,
+        "model_name_ur": "ZZR600",
+        "name": "ZZR600",
+        "rank": 100,
+        "url_slug": "zzr600"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 10,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 164,
+        "label": "Road Prince 70 Passion Plus",
+        "m_id": 10,
+        "model_name_ur": "70 جوش پلس",
+        "name": "70 Passion Plus",
+        "rank": 100,
+        "url_slug": "70-passion-plus"
+    },
+    {
+        "id": 590,
+        "label": "Road Prince 150 Wego",
+        "m_id": 10,
+        "model_name_ur": "150 ویگو",
+        "name": "150 Wego",
+        "rank": 100,
+        "url_slug": "150-wego"
+    },
+    {
+        "id": 591,
+        "label": "Road Prince 125",
+        "m_id": 10,
+        "model_name_ur": "125",
+        "name": "125",
+        "rank": 100,
+        "url_slug": "125--4"
+    },
+    {
+        "id": 519,
+        "label": "Road Prince 110 Jack Pot",
+        "m_id": 10,
+        "model_name_ur": "110 جیک پاٹ",
+        "name": "110 Jack Pot",
+        "rank": 100,
+        "url_slug": "110-jack-pot"
+    },
+    {
+        "id": 596,
+        "label": "Road Prince 150 Robinson",
+        "m_id": 10,
+        "model_name_ur": "150 رابنسن",
+        "name": "150 Robinson",
+        "rank": 100,
+        "url_slug": "150-robinson"
+    },
+    {
+        "id": 409,
+        "label": "Road Prince Other",
+        "m_id": 10,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--28"
+    },
+    {
+        "id": 595,
+        "label": "Road Prince 125 Twister",
+        "m_id": 10,
+        "model_name_ur": "125 Twister",
+        "name": "125 Twister",
+        "rank": 100,
+        "url_slug": "125-twister"
+    },
+    {
+        "id": 531,
+        "label": "Road Prince Bullet",
+        "m_id": 10,
+        "model_name_ur": "بُلٹ",
+        "name": "Bullet",
+        "rank": 100,
+        "url_slug": "bullet"
+    },
+    {
+        "id": 808,
+        "label": "Road Prince 100 Front Portion",
+        "m_id": 10,
+        "model_name_ur": "100 Front Portion Alloy Rim",
+        "name": "100 Front Portion",
+        "rank": 100,
+        "url_slug": "100-front-portion"
+    },
+    {
+        "id": 807,
+        "label": "Road Prince 100 Front Portion Alloy Rim",
+        "m_id": 10,
+        "model_name_ur": "100 Front Portion Alloy Rim",
+        "name": "100 Front Portion Alloy Rim",
+        "rank": 100,
+        "url_slug": "100-front-portion-alloy-rim"
+    },
+    {
+        "id": 806,
+        "label": "Road Prince 100 Front Portion Multan Model",
+        "m_id": 10,
+        "model_name_ur": "100 Front Portion Multan Model",
+        "name": "100 Front Portion Multan Model",
+        "rank": 100,
+        "url_slug": "100-front-portion-multan-model"
+    },
+    {
+        "id": 805,
+        "label": "Road Prince 100 Power Plus",
+        "m_id": 10,
+        "model_name_ur": "100 پاور پلس",
+        "name": "100 Power Plus",
+        "rank": 100,
+        "url_slug": "100-power-plus"
+    },
+    {
+        "id": 803,
+        "label": "Road Prince 110 Front Portion Alloy Rim",
+        "m_id": 10,
+        "model_name_ur": null,
+        "name": "110 Front Portion Alloy Rim",
+        "rank": 100,
+        "url_slug": "110-front-portion-alloy-rim"
+    },
+    {
+        "id": 804,
+        "label": "Road Prince 110 Front Portion Multan Model",
+        "m_id": 10,
+        "model_name_ur": null,
+        "name": "110 Front Portion Multan Model",
+        "rank": 100,
+        "url_slug": "110-front-portion-multan-model"
+    },
+    {
+        "id": 802,
+        "label": "Road Prince 110 Front Portion Special",
+        "m_id": 10,
+        "model_name_ur": null,
+        "name": "110 Front Portion Special",
+        "rank": 100,
+        "url_slug": "110-front-portion-special"
+    },
+    {
+        "id": 800,
+        "label": "Road Prince 110 Power Plus",
+        "m_id": 10,
+        "model_name_ur": "110 پاور پلس",
+        "name": "110 Power Plus",
+        "rank": 100,
+        "url_slug": "110-power-plus"
+    },
+    {
+        "id": 809,
+        "label": "Road Prince 250",
+        "m_id": 10,
+        "model_name_ur": "250",
+        "name": "250",
+        "rank": 100,
+        "url_slug": "250--2"
+    },
+    {
+        "id": 835,
+        "label": "Road Prince Bella",
+        "m_id": 10,
+        "model_name_ur": "بیلا",
+        "name": "Bella",
+        "rank": 100,
+        "url_slug": "bella"
+    },
+    {
+        "id": 837,
+        "label": "Road Prince Classic 70",
+        "m_id": 10,
+        "model_name_ur": "Classic 70",
+        "name": "Classic 70",
+        "rank": 100,
+        "url_slug": "classic-70"
+    },
+    {
+        "id": 634,
+        "label": "Road Prince RX3",
+        "m_id": 10,
+        "model_name_ur": "RX3",
+        "name": "RX3",
+        "rank": 100,
+        "url_slug": "rx3"
+    },
+    {
+        "id": 868,
+        "label": "Road Prince Zeus",
+        "m_id": 10,
+        "model_name_ur": "Zeus",
+        "name": "Zeus",
+        "rank": 100,
+        "url_slug": "zeus"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 3,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 78,
+        "label": "Unique Xtreme UD 70",
+        "m_id": 3,
+        "model_name_ur": "UD 70",
+        "name": "Xtreme UD 70",
+        "rank": 100,
+        "url_slug": "xtreme-ud-70"
+    },
+    {
+        "id": 452,
+        "label": "Unique UD 100",
+        "m_id": 3,
+        "model_name_ur": "UD 100",
+        "name": "UD 100",
+        "rank": 100,
+        "url_slug": "ud-100"
+    },
+    {
+        "id": 402,
+        "label": "Unique Other",
+        "m_id": 3,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--22"
+    },
+    {
+        "id": 501,
+        "label": "Unique UD 125",
+        "m_id": 3,
+        "model_name_ur": "UD 125",
+        "name": "UD 125",
+        "rank": 100,
+        "url_slug": "ud-125"
+    },
+    {
+        "id": 622,
+        "label": "Unique Crazer UD-150",
+        "m_id": 3,
+        "model_name_ur": "Crazer ",
+        "name": "Crazer UD-150",
+        "rank": 100,
+        "url_slug": "crazer-ud-150"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 35,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 458,
+        "label": "United US 70",
+        "m_id": 35,
+        "model_name_ur": "US 70",
+        "name": "US 70",
+        "rank": 100,
+        "url_slug": "us-70"
+    },
+    {
+        "id": 518,
+        "label": "United US 100",
+        "m_id": 35,
+        "model_name_ur": "US 100",
+        "name": "US 100",
+        "rank": 100,
+        "url_slug": "us-100"
+    },
+    {
+        "id": 459,
+        "label": "United US 125 Euro II",
+        "m_id": 35,
+        "model_name_ur": "US 125 یورو II",
+        "name": "US 125 Euro II",
+        "rank": 100,
+        "url_slug": "us-125-euro-ii"
+    },
+    {
+        "id": 602,
+        "label": "United US 100 Jazba",
+        "m_id": 35,
+        "model_name_ur": "US 100 Jazba",
+        "name": "US 100 Jazba",
+        "rank": 100,
+        "url_slug": "us-100-jazba"
+    },
+    {
+        "id": 665,
+        "label": "United US 125 Deluxe",
+        "m_id": 35,
+        "model_name_ur": "US 125 Deluxe",
+        "name": "US 125 Deluxe",
+        "rank": 100,
+        "url_slug": "us-125-deluxe"
+    },
+    {
+        "id": 635,
+        "label": "United US 150 Ultimate Thrill",
+        "m_id": 35,
+        "model_name_ur": "US 150 الٹیمیٹ تھرل",
+        "name": "US 150 Ultimate Thrill",
+        "rank": 100,
+        "url_slug": "us-150-ultimate-thrill"
+    },
+    {
+        "id": 664,
+        "label": "United US Scooty 100",
+        "m_id": 35,
+        "model_name_ur": "US Scooty 100",
+        "name": "US Scooty 100",
+        "rank": 100,
+        "url_slug": "us-scooty-100"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 81,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 870,
+        "label": "Ali Khan Auto Company Thunder Bird EV ",
+        "m_id": 81,
+        "model_name_ur": "Thunder Bird EV ",
+        "name": "Thunder Bird EV ",
+        "rank": 100,
+        "url_slug": "thunder-bird-ev"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 28,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 427,
+        "label": "Aprilia Other",
+        "m_id": 28,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--12"
+    },
+    {
+        "id": 363,
+        "label": "Aprilia MANA 850",
+        "m_id": 28,
+        "model_name_ur": "مانا 850",
+        "name": "MANA 850",
+        "rank": 100,
+        "url_slug": "mana-850"
+    },
+    {
+        "id": 364,
+        "label": "Aprilia MANA 850 ABS",
+        "m_id": 28,
+        "model_name_ur": "مانا 850 ABS",
+        "name": "MANA 850 ABS",
+        "rank": 100,
+        "url_slug": "mana-850-abs"
+    },
+    {
+        "id": 387,
+        "label": "Aprilia SPORTCITY CUBE 125 - 200 - 300",
+        "m_id": 28,
+        "model_name_ur": "اسپورٹ سٹی کیوب 125 - 200- 300",
+        "name": "SPORTCITY CUBE 125 - 200 - 300",
+        "rank": 100,
+        "url_slug": "sportcity-cube-125-200-300"
+    },
+    {
+        "id": 372,
+        "label": "Aprilia RS 125",
+        "m_id": 28,
+        "model_name_ur": "RS 125",
+        "name": "RS 125",
+        "rank": 100,
+        "url_slug": "rs-125"
+    },
+    {
+        "id": 360,
+        "label": "Aprilia RSV4 Factory",
+        "m_id": 28,
+        "model_name_ur": "RSV4 فیکٹری",
+        "name": "RSV4 Factory",
+        "rank": 100,
+        "url_slug": "rsv4-factory"
+    },
+    {
+        "id": 366,
+        "label": "Aprilia DORSODURO 750",
+        "m_id": 28,
+        "model_name_ur": "ڈورسوڈیورو 750",
+        "name": "DORSODURO 750",
+        "rank": 100,
+        "url_slug": "dorsoduro-750"
+    },
+    {
+        "id": 367,
+        "label": "Aprilia DORSODURO 750 ABS",
+        "m_id": 28,
+        "model_name_ur": "ڈورسوڈیورو 750 ABS",
+        "name": "DORSODURO 750 ABS",
+        "rank": 100,
+        "url_slug": "dorsoduro-750-abs"
+    },
+    {
+        "id": 373,
+        "label": "Aprilia RS 50",
+        "m_id": 28,
+        "model_name_ur": "RS 50",
+        "name": "RS 50",
+        "rank": 100,
+        "url_slug": "rs-50"
+    },
+    {
+        "id": 711,
+        "label": "Aprilia DORSODURO-900",
+        "m_id": 28,
+        "model_name_ur": "DORSODURO",
+        "name": "DORSODURO-900",
+        "rank": 100,
+        "url_slug": "dorsoduro-900"
+    },
+    {
+        "id": 365,
+        "label": "Aprilia MANA 850 GT ABS",
+        "m_id": 28,
+        "model_name_ur": "مانا 850 GT ABS",
+        "name": "MANA 850 GT ABS",
+        "rank": 100,
+        "url_slug": "mana-850-gt-abs"
+    },
+    {
+        "id": 380,
+        "label": "Aprilia MXV 4.5",
+        "m_id": 28,
+        "model_name_ur": "MXV 4.5",
+        "name": "MXV 4.5",
+        "rank": 100,
+        "url_slug": "mxv-4-5"
+    },
+    {
+        "id": 374,
+        "label": "Aprilia PEGASO 650",
+        "m_id": 28,
+        "model_name_ur": "پیگاسو 650",
+        "name": "PEGASO 650",
+        "rank": 100,
+        "url_slug": "pegaso-650"
+    },
+    {
+        "id": 375,
+        "label": "Aprilia PEGASO 650 FACTORY",
+        "m_id": 28,
+        "model_name_ur": "پیگاسو 650 فیکٹری",
+        "name": "PEGASO 650 FACTORY",
+        "rank": 100,
+        "url_slug": "pegaso-650-factory"
+    },
+    {
+        "id": 376,
+        "label": "Aprilia PEGASO 650 TRAIL",
+        "m_id": 28,
+        "model_name_ur": "پیگاسو 650 ٹریل",
+        "name": "PEGASO 650 TRAIL",
+        "rank": 100,
+        "url_slug": "pegaso-650-trail"
+    },
+    {
+        "id": 748,
+        "label": "Aprilia RS 660",
+        "m_id": 28,
+        "model_name_ur": "RS 660",
+        "name": "RS 660",
+        "rank": 100,
+        "url_slug": "rs-660"
+    },
+    {
+        "id": 708,
+        "label": "Aprilia RSV4",
+        "m_id": 28,
+        "model_name_ur": "RSV4",
+        "name": "RSV4",
+        "rank": 100,
+        "url_slug": "rsv4"
+    },
+    {
+        "id": 378,
+        "label": "Aprilia RX 125",
+        "m_id": 28,
+        "model_name_ur": "RX 125",
+        "name": "RX 125",
+        "rank": 100,
+        "url_slug": "rx-125"
+    },
+    {
+        "id": 379,
+        "label": "Aprilia RX 50",
+        "m_id": 28,
+        "model_name_ur": "RX 50",
+        "name": "RX 50",
+        "rank": 100,
+        "url_slug": "rx-50"
+    },
+    {
+        "id": 377,
+        "label": "Aprilia RXV 4.5 - 5.5",
+        "m_id": 28,
+        "model_name_ur": "RXV 4.5 - 5.5",
+        "name": "RXV 4.5 - 5.5",
+        "rank": 100,
+        "url_slug": "rxv-4-5-5-5"
+    },
+    {
+        "id": 368,
+        "label": "Aprilia SHIVER 750",
+        "m_id": 28,
+        "model_name_ur": "شیور 750",
+        "name": "SHIVER 750",
+        "rank": 100,
+        "url_slug": "shiver-750"
+    },
+    {
+        "id": 369,
+        "label": "Aprilia SHIVER 750 ABS",
+        "m_id": 28,
+        "model_name_ur": "شیور 750 ABS",
+        "name": "SHIVER 750 ABS",
+        "rank": 100,
+        "url_slug": "shiver-750-abs"
+    },
+    {
+        "id": 370,
+        "label": "Aprilia SHIVER 750 GT",
+        "m_id": 28,
+        "model_name_ur": "شیور 750 GT",
+        "name": "SHIVER 750 GT",
+        "rank": 100,
+        "url_slug": "shiver-750-gt"
+    },
+    {
+        "id": 371,
+        "label": "Aprilia SHIVER 750 GT ABS",
+        "m_id": 28,
+        "model_name_ur": "شیور 750 GT ABS",
+        "name": "SHIVER 750 GT ABS",
+        "rank": 100,
+        "url_slug": "shiver-750-gt-abs"
+    },
+    {
+        "id": 710,
+        "label": "Aprilia SHIVER 900",
+        "m_id": 28,
+        "model_name_ur": "شیور 900",
+        "name": "SHIVER 900",
+        "rank": 100,
+        "url_slug": "shiver-900"
+    },
+    {
+        "id": 388,
+        "label": "Aprilia SPORTCITY ONE 50 4t - 125 4t",
+        "m_id": 28,
+        "model_name_ur": "اسپورٹ سٹی وَن 50 4t - 125 4t",
+        "name": "SPORTCITY ONE 50 4t - 125 4t",
+        "rank": 100,
+        "url_slug": "sportcity-one-50-4t-125-4t"
+    },
+    {
+        "id": 389,
+        "label": "Aprilia SPORTCITY ONE 50 STREET",
+        "m_id": 28,
+        "model_name_ur": "اسپورٹ سٹی وَن 50 اسٹریٹ",
+        "name": "SPORTCITY ONE 50 STREET",
+        "rank": 100,
+        "url_slug": "sportcity-one-50-street"
+    },
+    {
+        "id": 384,
+        "label": "Aprilia SR 50 R",
+        "m_id": 28,
+        "model_name_ur": "SR 50 R",
+        "name": "SR 50 R",
+        "rank": 100,
+        "url_slug": "sr-50-r"
+    },
+    {
+        "id": 385,
+        "label": "Aprilia SR 50 R FACTORY",
+        "m_id": 28,
+        "model_name_ur": "SR 50 R فیکٹری",
+        "name": "SR 50 R FACTORY",
+        "rank": 100,
+        "url_slug": "sr-50-r-factory"
+    },
+    {
+        "id": 386,
+        "label": "Aprilia SR 50 STREET",
+        "m_id": 28,
+        "model_name_ur": "SR 50 اسٹریٹ",
+        "name": "SR 50 STREET",
+        "rank": 100,
+        "url_slug": "sr-50-street"
+    },
+    {
+        "id": 382,
+        "label": "Aprilia SX 125",
+        "m_id": 28,
+        "model_name_ur": "SX 125",
+        "name": "SX 125",
+        "rank": 100,
+        "url_slug": "sx-125"
+    },
+    {
+        "id": 383,
+        "label": "Aprilia SX 50",
+        "m_id": 28,
+        "model_name_ur": "SX 50",
+        "name": "SX 50",
+        "rank": 100,
+        "url_slug": "sx-50"
+    },
+    {
+        "id": 381,
+        "label": "Aprilia SXV 4.5 - 5.5",
+        "m_id": 28,
+        "model_name_ur": "SXV 4.5 - 5.5",
+        "name": "SXV 4.5 - 5.5",
+        "rank": 100,
+        "url_slug": "sxv-4-5-5-5"
+    },
+    {
+        "id": 362,
+        "label": "Aprilia TUONO 1000 R",
+        "m_id": 28,
+        "model_name_ur": "ٹوؤنو 1000 R",
+        "name": "TUONO 1000 R",
+        "rank": 100,
+        "url_slug": "tuono-1000-r"
+    },
+    {
+        "id": 361,
+        "label": "Aprilia TUONO 1000 R FACTORY",
+        "m_id": 28,
+        "model_name_ur": "ٹوؤنو 1000 R فیکٹری",
+        "name": "TUONO 1000 R FACTORY",
+        "rank": 100,
+        "url_slug": "tuono-1000-r-factory"
+    },
+    {
+        "id": 709,
+        "label": "Aprilia TUONO 1100",
+        "m_id": 28,
+        "model_name_ur": "TUONO 1100",
+        "name": "TUONO 1100",
+        "rank": 100,
+        "url_slug": "tuono-1100"
+    },
+    {
+        "id": 844,
+        "label": "Aprilia TUONO 660",
+        "m_id": 28,
+        "model_name_ur": "ٹونو 660",
+        "name": "TUONO 660",
+        "rank": 100,
+        "url_slug": "tuono-660"
+    },
+    {
+        "id": 845,
+        "label": "Aprilia TUONO 660 Factory",
+        "m_id": 28,
+        "model_name_ur": "TUONO 660 فیکٹری",
+        "name": "TUONO 660 Factory",
+        "rank": 100,
+        "url_slug": "tuono-660-factory"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 44,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 502,
+        "label": "Asia Hero  CDI 70",
+        "m_id": 44,
+        "model_name_ur": "CDI 70",
+        "name": "CDI 70",
+        "rank": 100,
+        "url_slug": "cdi-70"
+    },
+    {
+        "id": 511,
+        "label": "Asia Hero  125cc Self Start",
+        "m_id": 44,
+        "model_name_ur": "125 سیلف اسٹارٹ",
+        "name": "125cc Self Start",
+        "rank": 100,
+        "url_slug": "125cc-self-start"
+    },
+    {
+        "id": 507,
+        "label": "Asia Hero  125",
+        "m_id": 44,
+        "model_name_ur": "125",
+        "name": "125",
+        "rank": 100,
+        "url_slug": "125"
+    },
+    {
+        "id": 506,
+        "label": "Asia Hero  Deluxe 70",
+        "m_id": 44,
+        "model_name_ur": "ڈیلکس 70",
+        "name": "Deluxe 70",
+        "rank": 100,
+        "url_slug": "deluxe-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 27,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 609,
+        "label": "Benelli TNT 25 ",
+        "m_id": 27,
+        "model_name_ur": "TNT 25",
+        "name": "TNT 25 ",
+        "rank": 100,
+        "url_slug": "tnt-25"
+    },
+    {
+        "id": 426,
+        "label": "Benelli Other",
+        "m_id": 27,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--11"
+    },
+    {
+        "id": 350,
+        "label": "Benelli 2ue 756",
+        "m_id": 27,
+        "model_name_ur": "2ue 756",
+        "name": "2ue 756",
+        "rank": 100,
+        "url_slug": "2ue-756"
+    },
+    {
+        "id": 351,
+        "label": "Benelli Cafe Racer 1130",
+        "m_id": 27,
+        "model_name_ur": "کیفے ریسر 1130",
+        "name": "Cafe Racer 1130",
+        "rank": 100,
+        "url_slug": "cafe-racer-1130"
+    },
+    {
+        "id": 735,
+        "label": "Benelli 180S",
+        "m_id": 27,
+        "model_name_ur": "180S",
+        "name": "180S",
+        "rank": 100,
+        "url_slug": "180s"
+    },
+    {
+        "id": 768,
+        "label": "Benelli 251s",
+        "m_id": 27,
+        "model_name_ur": null,
+        "name": "251s",
+        "rank": 100,
+        "url_slug": "251s"
+    },
+    {
+        "id": 626,
+        "label": "Benelli 302 R",
+        "m_id": 27,
+        "model_name_ur": "302 R",
+        "name": "302 R",
+        "rank": 100,
+        "url_slug": "302-r"
+    },
+    {
+        "id": 771,
+        "label": "Benelli 302S",
+        "m_id": 27,
+        "model_name_ur": "302S",
+        "name": "302S",
+        "rank": 100,
+        "url_slug": "302s"
+    },
+    {
+        "id": 770,
+        "label": "Benelli 502C",
+        "m_id": 27,
+        "model_name_ur": "502C",
+        "name": "502C",
+        "rank": 100,
+        "url_slug": "502c"
+    },
+    {
+        "id": 769,
+        "label": "Benelli 752S",
+        "m_id": 27,
+        "model_name_ur": "752S",
+        "name": "752S",
+        "rank": 100,
+        "url_slug": "752s"
+    },
+    {
+        "id": 347,
+        "label": "Benelli BX 449 Cross",
+        "m_id": 27,
+        "model_name_ur": "BX 449 کراس",
+        "name": "BX 449 Cross",
+        "rank": 100,
+        "url_slug": "bx-449-cross"
+    },
+    {
+        "id": 348,
+        "label": "Benelli BX 505 Enduro",
+        "m_id": 27,
+        "model_name_ur": "BX 505 اینڈیورو",
+        "name": "BX 505 Enduro",
+        "rank": 100,
+        "url_slug": "bx-505-enduro"
+    },
+    {
+        "id": 349,
+        "label": "Benelli BX 570 Motard",
+        "m_id": 27,
+        "model_name_ur": "BX 570 موٹارڈ",
+        "name": "BX 570 Motard",
+        "rank": 100,
+        "url_slug": "bx-570-motard"
+    },
+    {
+        "id": 724,
+        "label": "Benelli Imperiale 400",
+        "m_id": 27,
+        "model_name_ur": "امپیریل 400",
+        "name": "Imperiale 400",
+        "rank": 100,
+        "url_slug": "imperiale-400"
+    },
+    {
+        "id": 772,
+        "label": "Benelli Leoncino 500",
+        "m_id": 27,
+        "model_name_ur": "لیونکنو 500",
+        "name": "Leoncino 500",
+        "rank": 100,
+        "url_slug": "leoncino-500"
+    },
+    {
+        "id": 352,
+        "label": "Benelli Titanium 07",
+        "m_id": 27,
+        "model_name_ur": "ٹائی ٹینیئم 07",
+        "name": "Titanium 07",
+        "rank": 100,
+        "url_slug": "titanium-07"
+    },
+    {
+        "id": 640,
+        "label": "Benelli TNT 150i",
+        "m_id": 27,
+        "model_name_ur": "TNT 150i",
+        "name": "TNT 150i",
+        "rank": 100,
+        "url_slug": "tnt-150i"
+    },
+    {
+        "id": 625,
+        "label": "Benelli TNT 600",
+        "m_id": 27,
+        "model_name_ur": "TNT 600",
+        "name": "TNT 600",
+        "rank": 100,
+        "url_slug": "tnt-600"
+    },
+    {
+        "id": 767,
+        "label": "Benelli TNT 600i",
+        "m_id": 27,
+        "model_name_ur": null,
+        "name": "TNT 600i",
+        "rank": 100,
+        "url_slug": "tnt-600i"
+    },
+    {
+        "id": 353,
+        "label": "Benelli Tornado Naked Tree 1130 Sport Evo",
+        "m_id": 27,
+        "model_name_ur": "ٹورناڈو نیکڈ ٹری 1130 اسپورٹ ایوو",
+        "name": "Tornado Naked Tree 1130 Sport Evo",
+        "rank": 100,
+        "url_slug": "tornado-naked-tree-1130-sport-evo"
+    },
+    {
+        "id": 354,
+        "label": "Benelli Tornado Naked Tree 899",
+        "m_id": 27,
+        "model_name_ur": "ٹورناڈو نیکڈ ٹری 8899",
+        "name": "Tornado Naked Tree 899",
+        "rank": 100,
+        "url_slug": "tornado-naked-tree-899"
+    },
+    {
+        "id": 355,
+        "label": "Benelli Tornado Naked Tree 899 S",
+        "m_id": 27,
+        "model_name_ur": "ٹورناڈو نیکڈ ٹری 899 S",
+        "name": "Tornado Naked Tree 899 S",
+        "rank": 100,
+        "url_slug": "tornado-naked-tree-899-s"
+    },
+    {
+        "id": 356,
+        "label": "Benelli Tornado Tree 1130",
+        "m_id": 27,
+        "model_name_ur": "ٹورناڈو ٹری 1130",
+        "name": "Tornado Tree 1130",
+        "rank": 100,
+        "url_slug": "tornado-tree-1130"
+    },
+    {
+        "id": 358,
+        "label": "Benelli Tre 1130 K",
+        "m_id": 27,
+        "model_name_ur": "ٹری 1130 K",
+        "name": "Tre 1130 K",
+        "rank": 100,
+        "url_slug": "tre-1130-k"
+    },
+    {
+        "id": 359,
+        "label": "Benelli Tre 1130 K Amazonas",
+        "m_id": 27,
+        "model_name_ur": "ٹری 1130 K امیزوناز",
+        "name": "Tre 1130 K Amazonas",
+        "rank": 100,
+        "url_slug": "tre-1130-k-amazonas"
+    },
+    {
+        "id": 357,
+        "label": "Benelli Tre 899 K",
+        "m_id": 27,
+        "model_name_ur": "ٹری 899 K",
+        "name": "Tre 899 K",
+        "rank": 100,
+        "url_slug": "tre-899-k"
+    },
+    {
+        "id": 723,
+        "label": "Benelli TRK 251",
+        "m_id": 27,
+        "model_name_ur": "TRK 251",
+        "name": "TRK 251",
+        "rank": 100,
+        "url_slug": "trk-251"
+    },
+    {
+        "id": 662,
+        "label": "Benelli TRK 502",
+        "m_id": 27,
+        "model_name_ur": "TRK 502",
+        "name": "TRK 502",
+        "rank": 100,
+        "url_slug": "trk-502"
+    },
+    {
+        "id": 722,
+        "label": "Benelli TRK 502X",
+        "m_id": 27,
+        "model_name_ur": "TRK 502X",
+        "name": "TRK 502X",
+        "rank": 100,
+        "url_slug": "trk-502x"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 26,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 343,
+        "label": "Bimota DB5R",
+        "m_id": 26,
+        "model_name_ur": "DB5R",
+        "name": "DB5R",
+        "rank": 100,
+        "url_slug": "db5r"
+    },
+    {
+        "id": 342,
+        "label": "Bimota DB5S",
+        "m_id": 26,
+        "model_name_ur": "DB5S",
+        "name": "DB5S",
+        "rank": 100,
+        "url_slug": "db5s"
+    },
+    {
+        "id": 344,
+        "label": "Bimota DB6 Delirio",
+        "m_id": 26,
+        "model_name_ur": "DB6 Delirio",
+        "name": "DB6 Delirio",
+        "rank": 100,
+        "url_slug": "db6-delirio"
+    },
+    {
+        "id": 345,
+        "label": "Bimota DB6 R",
+        "m_id": 26,
+        "model_name_ur": "DB6 R",
+        "name": "DB6 R",
+        "rank": 100,
+        "url_slug": "db6-r"
+    },
+    {
+        "id": 346,
+        "label": "Bimota DB7",
+        "m_id": 26,
+        "model_name_ur": "DB7",
+        "name": "DB7",
+        "rank": 100,
+        "url_slug": "db7"
+    },
+    {
+        "id": 425,
+        "label": "Bimota Other",
+        "m_id": 26,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--10"
+    },
+    {
+        "id": 341,
+        "label": "Bimota Tesi3D",
+        "m_id": 26,
+        "model_name_ur": "Tesi3D",
+        "name": "Tesi3D",
+        "rank": 100,
+        "url_slug": "tesi3d"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 25,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 340,
+        "label": "Blue Star BS 70",
+        "m_id": 25,
+        "model_name_ur": "BS 70",
+        "name": "BS 70",
+        "rank": 100,
+        "url_slug": "bs-70"
+    },
+    {
+        "id": 424,
+        "label": "Blue Star Other",
+        "m_id": 25,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--8"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 46,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 517,
+        "label": "BML BM 100",
+        "m_id": 46,
+        "model_name_ur": "BM 100",
+        "name": "BM 100",
+        "rank": 100,
+        "url_slug": "bm-100"
+    },
+    {
+        "id": 516,
+        "label": "BML BM 70",
+        "m_id": 46,
+        "model_name_ur": "BM 70",
+        "name": "BM 70",
+        "rank": 100,
+        "url_slug": "bm-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 330,
+        "label": "BMW F 800 GS",
+        "m_id": 24,
+        "model_name_ur": "F 800 GS",
+        "name": "F 800 GS",
+        "rank": 100,
+        "url_slug": "f-800-gs"
+    },
+    {
+        "id": 581,
+        "label": "BMW S1000RR",
+        "m_id": 24,
+        "model_name_ur": "S1000RR",
+        "name": "S1000RR",
+        "rank": 100,
+        "url_slug": "s1000rr"
+    },
+    {
+        "id": 612,
+        "label": "BMW F 700 GS",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "F 700 GS",
+        "rank": 100,
+        "url_slug": "f-700-gs"
+    },
+    {
+        "id": 335,
+        "label": "BMW K 1300 S",
+        "m_id": 24,
+        "model_name_ur": "K 1300 S",
+        "name": "K 1300 S",
+        "rank": 100,
+        "url_slug": "k-1300-s"
+    },
+    {
+        "id": 332,
+        "label": "BMW R 1200 GS Adventure",
+        "m_id": 24,
+        "model_name_ur": "R 1200 GS ایڈوینچر",
+        "name": "R 1200 GS Adventure",
+        "rank": 100,
+        "url_slug": "r-1200-gs-adventure"
+    },
+    {
+        "id": 390,
+        "label": "BMW Other",
+        "m_id": 24,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--13"
+    },
+    {
+        "id": 329,
+        "label": "BMW F 650 GS",
+        "m_id": 24,
+        "model_name_ur": "F 650 GS",
+        "name": "F 650 GS",
+        "rank": 100,
+        "url_slug": "f-650-gs"
+    },
+    {
+        "id": 328,
+        "label": "BMW G 650 GS",
+        "m_id": 24,
+        "model_name_ur": "G 650 GS",
+        "name": "G 650 GS",
+        "rank": 100,
+        "url_slug": "g-650-gs"
+    },
+    {
+        "id": 583,
+        "label": "BMW HP 4 ",
+        "m_id": 24,
+        "model_name_ur": "HP 4",
+        "name": "HP 4 ",
+        "rank": 100,
+        "url_slug": "hp-4"
+    },
+    {
+        "id": 331,
+        "label": "BMW R 1200 GS",
+        "m_id": 24,
+        "model_name_ur": "R 1200 GS",
+        "name": "R 1200 GS",
+        "rank": 100,
+        "url_slug": "r-1200-gs"
+    },
+    {
+        "id": 336,
+        "label": "BMW F 800 ST",
+        "m_id": 24,
+        "model_name_ur": "F 800 ST",
+        "name": "F 800 ST",
+        "rank": 100,
+        "url_slug": "f-800-st"
+    },
+    {
+        "id": 749,
+        "label": "BMW F 850 GS",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "F 850 GS",
+        "rank": 100,
+        "url_slug": "f-850-gs"
+    },
+    {
+        "id": 327,
+        "label": "BMW G 450 X",
+        "m_id": 24,
+        "model_name_ur": "G 450 X",
+        "name": "G 450 X",
+        "rank": 100,
+        "url_slug": "g-450-x"
+    },
+    {
+        "id": 333,
+        "label": "BMW G 650 Xcountry",
+        "m_id": 24,
+        "model_name_ur": "G 650 X کنٹری",
+        "name": "G 650 Xcountry",
+        "rank": 100,
+        "url_slug": "g-650-xcountry"
+    },
+    {
+        "id": 325,
+        "label": "BMW HP 2 Megamoto",
+        "m_id": 24,
+        "model_name_ur": "HP 2 موگا موٹو",
+        "name": "HP 2 Megamoto",
+        "rank": 100,
+        "url_slug": "hp-2-megamoto"
+    },
+    {
+        "id": 326,
+        "label": "BMW HP 2 Sport",
+        "m_id": 24,
+        "model_name_ur": "HP 2 اسپورٹ",
+        "name": "HP 2 Sport",
+        "rank": 100,
+        "url_slug": "hp-2-sport"
+    },
+    {
+        "id": 582,
+        "label": "BMW HP 4 COMPETITION",
+        "m_id": 24,
+        "model_name_ur": "HP 4 کومپٹیشن",
+        "name": "HP 4 COMPETITION",
+        "rank": 100,
+        "url_slug": "hp-4-competition"
+    },
+    {
+        "id": 338,
+        "label": "BMW K 1200 LT",
+        "m_id": 24,
+        "model_name_ur": "K 1200 LT",
+        "name": "K 1200 LT",
+        "rank": 100,
+        "url_slug": "k-1200-lt"
+    },
+    {
+        "id": 339,
+        "label": "BMW K 1300 GT",
+        "m_id": 24,
+        "model_name_ur": "K 1300 GT",
+        "name": "K 1300 GT",
+        "rank": 100,
+        "url_slug": "k-1300-gt"
+    },
+    {
+        "id": 751,
+        "label": "BMW K 1600 GT",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "K 1600 GT",
+        "rank": 100,
+        "url_slug": "k-1600-gt"
+    },
+    {
+        "id": 752,
+        "label": "BMW K 1600 GTL",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "K 1600 GTL",
+        "rank": 100,
+        "url_slug": "k-1600-gtl"
+    },
+    {
+        "id": 533,
+        "label": "BMW R 1100 GS",
+        "m_id": 24,
+        "model_name_ur": "R 1100 GS",
+        "name": "R 1100 GS",
+        "rank": 100,
+        "url_slug": "r-1100-gs"
+    },
+    {
+        "id": 334,
+        "label": "BMW R 1200 R",
+        "m_id": 24,
+        "model_name_ur": "R 1200 R",
+        "name": "R 1200 R",
+        "rank": 100,
+        "url_slug": "r-1200-r"
+    },
+    {
+        "id": 337,
+        "label": "BMW R 1200 RT",
+        "m_id": 24,
+        "model_name_ur": "R 1200 RT",
+        "name": "R 1200 RT",
+        "rank": 100,
+        "url_slug": "r-1200-rt"
+    },
+    {
+        "id": 750,
+        "label": "BMW R 1250 GS Adventure",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "R 1250 GS Adventure",
+        "rank": 100,
+        "url_slug": "r-1250-gs-adventure"
+    },
+    {
+        "id": 611,
+        "label": "BMW R NINE T",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "R NINE T",
+        "rank": 100,
+        "url_slug": "r-nine-t"
+    },
+    {
+        "id": 613,
+        "label": "BMW R1200 GS Adventure",
+        "m_id": 24,
+        "model_name_ur": null,
+        "name": "R1200 GS Adventure",
+        "rank": 100,
+        "url_slug": "r1200-gs-adventure"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 52,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 559,
+        "label": "BSA A 10",
+        "m_id": 52,
+        "model_name_ur": "A 10",
+        "name": "A 10",
+        "rank": 100,
+        "url_slug": "a-10"
+    },
+    {
+        "id": 558,
+        "label": "BSA B 20",
+        "m_id": 52,
+        "model_name_ur": "B 20",
+        "name": "B 20",
+        "rank": 100,
+        "url_slug": "b-20"
+    },
+    {
+        "id": 560,
+        "label": "BSA REGAL CLUBMAN SR",
+        "m_id": 52,
+        "model_name_ur": "ریگل کلب مین SR",
+        "name": "REGAL CLUBMAN SR",
+        "rank": 100,
+        "url_slug": "regal-clubman-sr"
+    },
+    {
+        "id": 561,
+        "label": "BSA REGAL G40SR",
+        "m_id": 52,
+        "model_name_ur": "ریگل G40SR",
+        "name": "REGAL G40SR",
+        "rank": 100,
+        "url_slug": "regal-g40sr"
+    },
+    {
+        "id": 562,
+        "label": "BSA REGAl Gold SR",
+        "m_id": 52,
+        "model_name_ur": "ریگل گولڈ SR",
+        "name": "REGAl Gold SR",
+        "rank": 100,
+        "url_slug": "regal-gold-sr"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 23,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 321,
+        "label": "Buell 1125CR",
+        "m_id": 23,
+        "model_name_ur": "1125CR",
+        "name": "1125CR",
+        "rank": 100,
+        "url_slug": "1125cr"
+    },
+    {
+        "id": 317,
+        "label": "Buell 1125R",
+        "m_id": 23,
+        "model_name_ur": "1125R",
+        "name": "1125R",
+        "rank": 100,
+        "url_slug": "1125r"
+    },
+    {
+        "id": 318,
+        "label": "Buell Firebolt XB12R",
+        "m_id": 23,
+        "model_name_ur": "فائر بولٹ XB12X",
+        "name": "Firebolt XB12R",
+        "rank": 100,
+        "url_slug": "firebolt-xb12r"
+    },
+    {
+        "id": 422,
+        "label": "Buell Other",
+        "m_id": 23,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--9"
+    },
+    {
+        "id": 319,
+        "label": "Buell Ulysses XB12X",
+        "m_id": 23,
+        "model_name_ur": "الایسِس XB12X",
+        "name": "Ulysses XB12X",
+        "rank": 100,
+        "url_slug": "ulysses-xb12x"
+    },
+    {
+        "id": 320,
+        "label": "Buell Ulysses XB12XT",
+        "m_id": 23,
+        "model_name_ur": "الایسِس XB12XT",
+        "name": "Ulysses XB12XT",
+        "rank": 100,
+        "url_slug": "ulysses-xb12xt"
+    },
+    {
+        "id": 323,
+        "label": "Buell XB12Scg",
+        "m_id": 23,
+        "model_name_ur": "XB12Scg",
+        "name": "XB12Scg",
+        "rank": 100,
+        "url_slug": "xb12scg"
+    },
+    {
+        "id": 322,
+        "label": "Buell XB12Ss",
+        "m_id": 23,
+        "model_name_ur": "XB12Ss",
+        "name": "XB12Ss",
+        "rank": 100,
+        "url_slug": "xb12ss"
+    },
+    {
+        "id": 324,
+        "label": "Buell XB9SX",
+        "m_id": 23,
+        "model_name_ur": "XB9SX",
+        "name": "XB9SX",
+        "rank": 100,
+        "url_slug": "xb9sx"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 56,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 601,
+        "label": "Can-am spyder RS SM5",
+        "m_id": 56,
+        "model_name_ur": null,
+        "name": "RS SM5",
+        "rank": 100,
+        "url_slug": "rs-sm5"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 22,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 513,
+        "label": "Crown CR 70 HD Plus",
+        "m_id": 22,
+        "model_name_ur": "CR 70 HD Plus",
+        "name": "CR 70 HD Plus",
+        "rank": 100,
+        "url_slug": "cr-70-hd-plus"
+    },
+    {
+        "id": 565,
+        "label": "Crown CR 125 Euro II",
+        "m_id": 22,
+        "model_name_ur": "CR 125 یورو II",
+        "name": "CR 125 Euro II",
+        "rank": 100,
+        "url_slug": "cr-125-euro-ii"
+    },
+    {
+        "id": 566,
+        "label": "Crown CR 125 Euro II",
+        "m_id": 22,
+        "model_name_ur": "CR 125 یورو II",
+        "name": "CR 125 Euro II",
+        "rank": 100,
+        "url_slug": "cr-125-euro-ii--2"
+    },
+    {
+        "id": 316,
+        "label": "Crown CRLF 70",
+        "m_id": 22,
+        "model_name_ur": "CRLF 70",
+        "name": "CRLF 70",
+        "rank": 100,
+        "url_slug": "crlf-70"
+    },
+    {
+        "id": 421,
+        "label": "Crown Other",
+        "m_id": 22,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--7"
+    },
+    {
+        "id": 515,
+        "label": "Crown CR 100 Excellence",
+        "m_id": 22,
+        "model_name_ur": "CRLF 100",
+        "name": "CR 100 Excellence",
+        "rank": 100,
+        "url_slug": "cr-100-excellence"
+    },
+    {
+        "id": 512,
+        "label": "Crown CRLF 70cc Euro ll",
+        "m_id": 22,
+        "model_name_ur": "CRLF 70cc یورو II",
+        "name": "CRLF 70cc Euro ll",
+        "rank": 100,
+        "url_slug": "crlf-70cc-euro-ll"
+    },
+    {
+        "id": 399,
+        "label": "Crown RF 70",
+        "m_id": 22,
+        "model_name_ur": "RF 70",
+        "name": "RF 70",
+        "rank": 100,
+        "url_slug": "rf-70--3"
+    },
+    {
+        "id": 563,
+        "label": "Crown CR 70 Jazba",
+        "m_id": 22,
+        "model_name_ur": "جذبہ 70",
+        "name": "CR 70 Jazba",
+        "rank": 100,
+        "url_slug": "cr-70-jazba"
+    },
+    {
+        "id": 663,
+        "label": "Crown CR 70 Self Start",
+        "m_id": 22,
+        "model_name_ur": "Cr 70 selfstart",
+        "name": "CR 70 Self Start",
+        "rank": 100,
+        "url_slug": "cr-70-self-start"
+    },
+    {
+        "id": 514,
+        "label": "Crown CRLF Spoke Wheel",
+        "m_id": 22,
+        "model_name_ur": "CRLF اسپوک ویل",
+        "name": "CRLF Spoke Wheel",
+        "rank": 100,
+        "url_slug": "crlf-spoke-wheel"
+    },
+    {
+        "id": 692,
+        "label": "Crown FIT 150 Fighter",
+        "m_id": 22,
+        "model_name_ur": "فٹ ١٥٠ فائٹر",
+        "name": "FIT 150 Fighter",
+        "rank": 100,
+        "url_slug": "fit-150-fighter"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 59,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 617,
+        "label": "Derbi Aprilla",
+        "m_id": 59,
+        "model_name_ur": null,
+        "name": "Aprilla",
+        "rank": 100,
+        "url_slug": "aprilla"
+    },
+    {
+        "id": 616,
+        "label": "Derbi ETX 150",
+        "m_id": 59,
+        "model_name_ur": "Derbi",
+        "name": "ETX 150",
+        "rank": 100,
+        "url_slug": "etx-150"
+    },
+    {
+        "id": 615,
+        "label": "Derbi STX 150",
+        "m_id": 59,
+        "model_name_ur": "Derbi",
+        "name": "STX 150",
+        "rank": 100,
+        "url_slug": "stx-150"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 21,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 420,
+        "label": "Diamond Other",
+        "m_id": 21,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--6"
+    },
+    {
+        "id": 315,
+        "label": "Diamond SD 70",
+        "m_id": 21,
+        "model_name_ur": "SD 70",
+        "name": "SD 70",
+        "rank": 100,
+        "url_slug": "sd-70--3"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 20,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 398,
+        "label": "Ducati Other",
+        "m_id": 20,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--21"
+    },
+    {
+        "id": 307,
+        "label": "Ducati Sports 1000 S",
+        "m_id": 20,
+        "model_name_ur": "اسپورٹس 1000 S",
+        "name": "Sports 1000 S",
+        "rank": 100,
+        "url_slug": "sports-1000-s"
+    },
+    {
+        "id": 310,
+        "label": "Ducati 1098 R Bayliss LE",
+        "m_id": 20,
+        "model_name_ur": "1098 R بائیلس LE",
+        "name": "1098 R Bayliss LE",
+        "rank": 100,
+        "url_slug": "1098-r-bayliss-le"
+    },
+    {
+        "id": 304,
+        "label": "Ducati GT 1000",
+        "m_id": 20,
+        "model_name_ur": "GT 1000",
+        "name": "GT 1000",
+        "rank": 100,
+        "url_slug": "gt-1000"
+    },
+    {
+        "id": 308,
+        "label": "Ducati Streetfighter 848",
+        "m_id": 20,
+        "model_name_ur": "اسٹریٹ فائٹر",
+        "name": "Streetfighter 848",
+        "rank": 100,
+        "url_slug": "streetfighter-848"
+    },
+    {
+        "id": 311,
+        "label": "Ducati 1198",
+        "m_id": 20,
+        "model_name_ur": "1198",
+        "name": "1198",
+        "rank": 100,
+        "url_slug": "1198"
+    },
+    {
+        "id": 302,
+        "label": "Ducati 696",
+        "m_id": 20,
+        "model_name_ur": "696",
+        "name": "696",
+        "rank": 100,
+        "url_slug": "696"
+    },
+    {
+        "id": 313,
+        "label": "Ducati 848",
+        "m_id": 20,
+        "model_name_ur": "848",
+        "name": "848",
+        "rank": 100,
+        "url_slug": "848"
+    },
+    {
+        "id": 303,
+        "label": "Ducati 1100 S",
+        "m_id": 20,
+        "model_name_ur": "1100 S",
+        "name": "1100 S",
+        "rank": 100,
+        "url_slug": "1100-s"
+    },
+    {
+        "id": 312,
+        "label": "Ducati 1198 S",
+        "m_id": 20,
+        "model_name_ur": "1198 S",
+        "name": "1198 S",
+        "rank": 100,
+        "url_slug": "1198-s"
+    },
+    {
+        "id": 314,
+        "label": "Ducati 848 Nicky Hayden",
+        "m_id": 20,
+        "model_name_ur": "848 نکی ہیڈن",
+        "name": "848 Nicky Hayden",
+        "rank": 100,
+        "url_slug": "848-nicky-hayden"
+    },
+    {
+        "id": 299,
+        "label": "Ducati Desmosedici RR",
+        "m_id": 20,
+        "model_name_ur": "ڈیسوسیڈیچی RR",
+        "name": "Desmosedici RR",
+        "rank": 100,
+        "url_slug": "desmosedici-rr"
+    },
+    {
+        "id": 305,
+        "label": "Ducati GT 1000 Touring",
+        "m_id": 20,
+        "model_name_ur": "GT 1000 ٹوؤرنگ",
+        "name": "GT 1000 Touring",
+        "rank": 100,
+        "url_slug": "gt-1000-touring"
+    },
+    {
+        "id": 300,
+        "label": "Ducati Scrambler 1100",
+        "m_id": 20,
+        "model_name_ur": "1100",
+        "name": "Scrambler 1100",
+        "rank": 100,
+        "url_slug": "scrambler-1100"
+    },
+    {
+        "id": 306,
+        "label": "Ducati Sport 1000 Biposto",
+        "m_id": 20,
+        "model_name_ur": "اسپورٹ 1000 بائیپوسٹو",
+        "name": "Sport 1000 Biposto",
+        "rank": 100,
+        "url_slug": "sport-1000-biposto"
+    },
+    {
+        "id": 309,
+        "label": "Ducati Streetfighter S",
+        "m_id": 20,
+        "model_name_ur": "اسٹریٹ فائٹر S",
+        "name": "Streetfighter S",
+        "rank": 100,
+        "url_slug": "streetfighter-s"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 33,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 573,
+        "label": "DYL Dhoom YD-70",
+        "m_id": 33,
+        "model_name_ur": "دھوم YD-70",
+        "name": "Dhoom YD-70",
+        "rank": 100,
+        "url_slug": "dhoom-yd-70--2"
+    },
+    {
+        "id": 445,
+        "label": "DYL YB 100 ",
+        "m_id": 33,
+        "model_name_ur": "YB 100",
+        "name": "YB 100 ",
+        "rank": 100,
+        "url_slug": "yb-100"
+    },
+    {
+        "id": 572,
+        "label": "DYL Junoon YD-100",
+        "m_id": 33,
+        "model_name_ur": "جنون YD-100",
+        "name": "Junoon YD-100",
+        "rank": 100,
+        "url_slug": "junoon-yd-100"
+    },
+    {
+        "id": 446,
+        "label": "DYL Yama 4",
+        "m_id": 33,
+        "model_name_ur": "یاما 4",
+        "name": "Yama 4",
+        "rank": 100,
+        "url_slug": "yama-4"
+    },
+    {
+        "id": 549,
+        "label": "DYL YD-125 ",
+        "m_id": 33,
+        "model_name_ur": "YD-125",
+        "name": "YD-125 ",
+        "rank": 100,
+        "url_slug": "yd-125--2"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 19,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 503,
+        "label": "Eagle ES 70",
+        "m_id": 19,
+        "model_name_ur": "ES 70",
+        "name": "ES 70",
+        "rank": 100,
+        "url_slug": "es-70"
+    },
+    {
+        "id": 418,
+        "label": "Eagle Other",
+        "m_id": 19,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--5"
+    },
+    {
+        "id": 539,
+        "label": "Eagle Fire Bolt ES70",
+        "m_id": 19,
+        "model_name_ur": "فائر بولٹ ES70",
+        "name": "Fire Bolt ES70",
+        "rank": 100,
+        "url_slug": "fire-bolt-es70"
+    },
+    {
+        "id": 510,
+        "label": "Eagle Super Speed 70 cc",
+        "m_id": 19,
+        "model_name_ur": "سُپر اسپیڈ 70cc",
+        "name": "Super Speed 70 cc",
+        "rank": 100,
+        "url_slug": "super-speed-70-cc"
+    },
+    {
+        "id": 508,
+        "label": "Eagle Challenger 70cc",
+        "m_id": 19,
+        "model_name_ur": "چیلنجر 70cc",
+        "name": "Challenger 70cc",
+        "rank": 100,
+        "url_slug": "challenger-70cc"
+    },
+    {
+        "id": 298,
+        "label": "Eagle Fire Bird DG70",
+        "m_id": 19,
+        "model_name_ur": "فائر برڈ DG70",
+        "name": "Fire Bird DG70",
+        "rank": 100,
+        "url_slug": "fire-bird-dg70"
+    },
+    {
+        "id": 509,
+        "label": "Eagle Vicky 70cc",
+        "m_id": 19,
+        "model_name_ur": "وکی 70cc",
+        "name": "Vicky 70cc",
+        "rank": 100,
+        "url_slug": "vicky-70cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 80,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 867,
+        "label": "Evee C1",
+        "m_id": 80,
+        "model_name_ur": "C1",
+        "name": "C1",
+        "rank": 100,
+        "url_slug": "c1"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 70,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 716,
+        "label": "FUEGO SCRAMBLER 250",
+        "m_id": 70,
+        "model_name_ur": "Scrambler",
+        "name": "SCRAMBLER 250",
+        "rank": 100,
+        "url_slug": "scrambler-250"
+    },
+    {
+        "id": 715,
+        "label": "FUEGO TEKKEN 250",
+        "m_id": 70,
+        "model_name_ur": "Tekken",
+        "name": "TEKKEN 250",
+        "rank": 100,
+        "url_slug": "tekken-250"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 36,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 538,
+        "label": "Geo Motorcyles SI 70",
+        "m_id": 36,
+        "model_name_ur": "SI 70",
+        "name": "SI 70",
+        "rank": 100,
+        "url_slug": "si-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 55,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 598,
+        "label": "Ghani Gi 70",
+        "m_id": 55,
+        "model_name_ur": "Gi 70",
+        "name": "Gi 70",
+        "rank": 100,
+        "url_slug": "gi-70--2"
+    },
+    {
+        "id": 599,
+        "label": "Ghani Gi 70 Self Start",
+        "m_id": 55,
+        "model_name_ur": "Gi 70 Self Start",
+        "name": "Gi 70 Self Start",
+        "rank": 100,
+        "url_slug": "gi-70-self-start"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 48,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 521,
+        "label": "Gold Star 70 cc",
+        "m_id": 48,
+        "model_name_ur": "70 cc",
+        "name": "70 cc",
+        "rank": 100,
+        "url_slug": "70-cc--3"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 18,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 297,
+        "label": "Habib HB 70",
+        "m_id": 18,
+        "model_name_ur": "HB 70",
+        "name": "HB 70",
+        "rank": 100,
+        "url_slug": "hb-70"
+    },
+    {
+        "id": 417,
+        "label": "Habib Other",
+        "m_id": 18,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--4"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 17,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 285,
+        "label": "Harley Davidson V-Rod Muscle",
+        "m_id": 17,
+        "model_name_ur": "V-راڈ مسل",
+        "name": "V-Rod Muscle",
+        "rank": 100,
+        "url_slug": "v-rod-muscle"
+    },
+    {
+        "id": 268,
+        "label": "Harley Davidson 1200 Custom",
+        "m_id": 17,
+        "model_name_ur": "1200 کسٹم",
+        "name": "1200 Custom",
+        "rank": 100,
+        "url_slug": "1200-custom"
+    },
+    {
+        "id": 263,
+        "label": "Harley Davidson 883 Low",
+        "m_id": 17,
+        "model_name_ur": "883 لو",
+        "name": "883 Low",
+        "rank": 100,
+        "url_slug": "883-low"
+    },
+    {
+        "id": 283,
+        "label": "Harley Davidson V-Rod",
+        "m_id": 17,
+        "model_name_ur": "V-راڈ",
+        "name": "V-Rod",
+        "rank": 100,
+        "url_slug": "v-rod"
+    },
+    {
+        "id": 264,
+        "label": "Harley Davidson 883 Custom",
+        "m_id": 17,
+        "model_name_ur": "883 کسٹم",
+        "name": "883 Custom",
+        "rank": 100,
+        "url_slug": "883-custom"
+    },
+    {
+        "id": 265,
+        "label": "Harley Davidson Iron 883",
+        "m_id": 17,
+        "model_name_ur": "آئرن 883",
+        "name": "Iron 883",
+        "rank": 100,
+        "url_slug": "iron-883"
+    },
+    {
+        "id": 274,
+        "label": "Harley Davidson Fat Bob",
+        "m_id": 17,
+        "model_name_ur": "فیٹ بوب",
+        "name": "Fat Bob",
+        "rank": 100,
+        "url_slug": "fat-bob"
+    },
+    {
+        "id": 277,
+        "label": "Harley Davidson Fat Boy",
+        "m_id": 17,
+        "model_name_ur": "فیٹ بوائے",
+        "name": "Fat Boy",
+        "rank": 100,
+        "url_slug": "fat-boy"
+    },
+    {
+        "id": 284,
+        "label": "Harley Davidson Night Rod Special",
+        "m_id": 17,
+        "model_name_ur": "نائٹ راڈ اسپیشل",
+        "name": "Night Rod Special",
+        "rank": 100,
+        "url_slug": "night-rod-special"
+    },
+    {
+        "id": 397,
+        "label": "Harley Davidson Other",
+        "m_id": 17,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--20"
+    },
+    {
+        "id": 276,
+        "label": "Harley Davidson Softail Custom",
+        "m_id": 17,
+        "model_name_ur": "سوفٹیل کسٹم",
+        "name": "Softail Custom",
+        "rank": 100,
+        "url_slug": "softail-custom"
+    },
+    {
+        "id": 267,
+        "label": "Harley Davidson 1200 Low",
+        "m_id": 17,
+        "model_name_ur": "1200 لو",
+        "name": "1200 Low",
+        "rank": 100,
+        "url_slug": "1200-low"
+    },
+    {
+        "id": 282,
+        "label": "Harley Davidson Cross Bones",
+        "m_id": 17,
+        "model_name_ur": "کراس بونز",
+        "name": "Cross Bones",
+        "rank": 100,
+        "url_slug": "cross-bones"
+    },
+    {
+        "id": 291,
+        "label": "Harley Davidson Electra Glide Classic",
+        "m_id": 17,
+        "model_name_ur": "الیکٹرا گلائیڈ کلاسک",
+        "name": "Electra Glide Classic",
+        "rank": 100,
+        "url_slug": "electra-glide-classic"
+    },
+    {
+        "id": 290,
+        "label": "Harley Davidson Electra Glide Standard",
+        "m_id": 17,
+        "model_name_ur": "الیکٹرا گلائیڈ اسپیشل",
+        "name": "Electra Glide Standard",
+        "rank": 100,
+        "url_slug": "electra-glide-standard"
+    },
+    {
+        "id": 279,
+        "label": "Harley Davidson Heritage Softail Classic",
+        "m_id": 17,
+        "model_name_ur": "ہیریٹیج سوفٹیل کلاسک",
+        "name": "Heritage Softail Classic",
+        "rank": 100,
+        "url_slug": "heritage-softail-classic"
+    },
+    {
+        "id": 273,
+        "label": "Harley Davidson Low Rider",
+        "m_id": 17,
+        "model_name_ur": "لو رائیڈر",
+        "name": "Low Rider",
+        "rank": 100,
+        "url_slug": "low-rider"
+    },
+    {
+        "id": 275,
+        "label": "Harley Davidson Night Train",
+        "m_id": 17,
+        "model_name_ur": "نائٹ ٹرین",
+        "name": "Night Train",
+        "rank": 100,
+        "url_slug": "night-train"
+    },
+    {
+        "id": 266,
+        "label": "Harley Davidson Nightster",
+        "m_id": 17,
+        "model_name_ur": "نائٹسٹر",
+        "name": "Nightster",
+        "rank": 100,
+        "url_slug": "nightster"
+    },
+    {
+        "id": 295,
+        "label": "Harley Davidson Road Glide",
+        "m_id": 17,
+        "model_name_ur": "روڈ گلائیڈ",
+        "name": "Road Glide",
+        "rank": 100,
+        "url_slug": "road-glide"
+    },
+    {
+        "id": 286,
+        "label": "Harley Davidson Road King",
+        "m_id": 17,
+        "model_name_ur": "روڈ کنگ",
+        "name": "Road King",
+        "rank": 100,
+        "url_slug": "road-king"
+    },
+    {
+        "id": 287,
+        "label": "Harley Davidson Road King Classic",
+        "m_id": 17,
+        "model_name_ur": "روڈ کنگ کلاسک",
+        "name": "Road King Classic",
+        "rank": 100,
+        "url_slug": "road-king-classic"
+    },
+    {
+        "id": 280,
+        "label": "Harley Davidson Rocker",
+        "m_id": 17,
+        "model_name_ur": "راکر",
+        "name": "Rocker",
+        "rank": 100,
+        "url_slug": "rocker"
+    },
+    {
+        "id": 281,
+        "label": "Harley Davidson Rocker C",
+        "m_id": 17,
+        "model_name_ur": "راکر C",
+        "name": "Rocker C",
+        "rank": 100,
+        "url_slug": "rocker-c"
+    },
+    {
+        "id": 278,
+        "label": "Harley Davidson Softail Deluxe",
+        "m_id": 17,
+        "model_name_ur": "سوفٹیل ڈیلکس",
+        "name": "Softail Deluxe",
+        "rank": 100,
+        "url_slug": "softail-deluxe"
+    },
+    {
+        "id": 294,
+        "label": "Harley Davidson Softail Springer",
+        "m_id": 17,
+        "model_name_ur": "سوفٹیل اسپرنگر",
+        "name": "Softail Springer",
+        "rank": 100,
+        "url_slug": "softail-springer"
+    },
+    {
+        "id": 272,
+        "label": "Harley Davidson Street Bob",
+        "m_id": 17,
+        "model_name_ur": "اسٹریٹ بوب",
+        "name": "Street Bob",
+        "rank": 100,
+        "url_slug": "street-bob"
+    },
+    {
+        "id": 288,
+        "label": "Harley Davidson Street Glide",
+        "m_id": 17,
+        "model_name_ur": "اسٹریٹ گلائیڈ",
+        "name": "Street Glide",
+        "rank": 100,
+        "url_slug": "street-glide"
+    },
+    {
+        "id": 271,
+        "label": "Harley Davidson Super Glide Custom",
+        "m_id": 17,
+        "model_name_ur": "سُپر گلائیڈ کسٹم",
+        "name": "Super Glide Custom",
+        "rank": 100,
+        "url_slug": "super-glide-custom"
+    },
+    {
+        "id": 293,
+        "label": "Harley Davidson Tri Glide Ultra Classic",
+        "m_id": 17,
+        "model_name_ur": "ٹرائی گلائیڈ الٹرا کلاسک",
+        "name": "Tri Glide Ultra Classic",
+        "rank": 100,
+        "url_slug": "tri-glide-ultra-classic"
+    },
+    {
+        "id": 292,
+        "label": "Harley Davidson Ultra Classic Electra Glide",
+        "m_id": 17,
+        "model_name_ur": "الٹرا کلاسک الیکٹرا گلائیڈ",
+        "name": "Ultra Classic Electra Glide",
+        "rank": 100,
+        "url_slug": "ultra-classic-electra-glide"
+    },
+    {
+        "id": 269,
+        "label": "Harley Davidson XR 1200",
+        "m_id": 17,
+        "model_name_ur": "XR 120",
+        "name": "XR 1200",
+        "rank": 100,
+        "url_slug": "xr-1200"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 29,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 431,
+        "label": "Hero RF 70",
+        "m_id": 29,
+        "model_name_ur": "RF 70",
+        "name": "RF 70",
+        "rank": 100,
+        "url_slug": "rf-70--2"
+    },
+    {
+        "id": 396,
+        "label": "Hero Other",
+        "m_id": 29,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--19"
+    },
+    {
+        "id": 454,
+        "label": "Hero RF 125",
+        "m_id": 29,
+        "model_name_ur": "RF 125",
+        "name": "RF 125",
+        "rank": 100,
+        "url_slug": "rf-125"
+    },
+    {
+        "id": 606,
+        "label": "Hero Plus 90",
+        "m_id": 29,
+        "model_name_ur": "Plus 90",
+        "name": "Plus 90",
+        "rank": 100,
+        "url_slug": "plus-90"
+    },
+    {
+        "id": 607,
+        "label": "Hero Splander 100",
+        "m_id": 29,
+        "model_name_ur": "Splandor",
+        "name": "Splander 100",
+        "rank": 100,
+        "url_slug": "splander-100"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 51,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 575,
+        "label": "Hi Speed CDI SR-70CC EURO-2",
+        "m_id": 51,
+        "model_name_ur": "CDI SR-70CC یورو-2",
+        "name": "CDI SR-70CC EURO-2",
+        "rank": 100,
+        "url_slug": "cdi-sr-70cc-euro-2"
+    },
+    {
+        "id": 621,
+        "label": "Hi Speed Infinity 150",
+        "m_id": 51,
+        "model_name_ur": "Infinity",
+        "name": "Infinity 150",
+        "rank": 100,
+        "url_slug": "infinity-150"
+    },
+    {
+        "id": 832,
+        "label": "Hi Speed SR 200",
+        "m_id": 51,
+        "model_name_ur": "SR 200",
+        "name": "SR 200",
+        "rank": 100,
+        "url_slug": "sr-200"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 75,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 766,
+        "label": "Indian Motorcycle Manufacturing  Chief Vintage",
+        "m_id": 75,
+        "model_name_ur": null,
+        "name": "Chief Vintage",
+        "rank": 100,
+        "url_slug": "chief-vintage"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 76,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 799,
+        "label": "Jolta JE-70D",
+        "m_id": 76,
+        "model_name_ur": "Jolta ",
+        "name": "JE-70D",
+        "rank": 100,
+        "url_slug": "je-70d"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 68,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 706,
+        "label": "KEEWAY K-Light ",
+        "m_id": 68,
+        "model_name_ur": "k-light",
+        "name": "K-Light ",
+        "rank": 100,
+        "url_slug": "k-light"
+    },
+    {
+        "id": 707,
+        "label": "KEEWAY Super Light",
+        "m_id": 68,
+        "model_name_ur": "Keeway",
+        "name": "Super Light",
+        "rank": 100,
+        "url_slug": "super-light"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 14,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 177,
+        "label": "KTM 250 SX F",
+        "m_id": 14,
+        "model_name_ur": "250 SX F",
+        "name": "250 SX F",
+        "rank": 100,
+        "url_slug": "250-sx-f"
+    },
+    {
+        "id": 173,
+        "label": "KTM 105 SX",
+        "m_id": 14,
+        "model_name_ur": "105 SX",
+        "name": "105 SX",
+        "rank": 100,
+        "url_slug": "105-sx"
+    },
+    {
+        "id": 186,
+        "label": "KTM 1190 RC8",
+        "m_id": 14,
+        "model_name_ur": "1190 RC8",
+        "name": "1190 RC8",
+        "rank": 100,
+        "url_slug": "1190-rc8"
+    },
+    {
+        "id": 174,
+        "label": "KTM 125 SX 2010",
+        "m_id": 14,
+        "model_name_ur": "125 SX 2010",
+        "name": "125 SX 2010",
+        "rank": 100,
+        "url_slug": "125-sx-2010"
+    },
+    {
+        "id": 765,
+        "label": "KTM 1290 Super Adventure ",
+        "m_id": 14,
+        "model_name_ur": null,
+        "name": "1290 Super Adventure ",
+        "rank": 100,
+        "url_slug": "1290-super-adventure"
+    },
+    {
+        "id": 175,
+        "label": "KTM 150 SX 2010",
+        "m_id": 14,
+        "model_name_ur": "150 SX 2010",
+        "name": "150 SX 2010",
+        "rank": 100,
+        "url_slug": "150-sx-2010"
+    },
+    {
+        "id": 176,
+        "label": "KTM 250 SX 2010",
+        "m_id": 14,
+        "model_name_ur": "250 SX 2010",
+        "name": "250 SX 2010",
+        "rank": 100,
+        "url_slug": "250-sx-2010"
+    },
+    {
+        "id": 169,
+        "label": "KTM 450 EXC",
+        "m_id": 14,
+        "model_name_ur": "450 XEC",
+        "name": "450 EXC",
+        "rank": 100,
+        "url_slug": "450-exc"
+    },
+    {
+        "id": 178,
+        "label": "KTM 450 SX F",
+        "m_id": 14,
+        "model_name_ur": "450 SX F",
+        "name": "450 SX F",
+        "rank": 100,
+        "url_slug": "450-sx-f"
+    },
+    {
+        "id": 179,
+        "label": "KTM 50 SX",
+        "m_id": 14,
+        "model_name_ur": "50 SX",
+        "name": "50 SX",
+        "rank": 100,
+        "url_slug": "50-sx"
+    },
+    {
+        "id": 181,
+        "label": "KTM 50 SX Junior",
+        "m_id": 14,
+        "model_name_ur": "50 SX جونیئر",
+        "name": "50 SX Junior",
+        "rank": 100,
+        "url_slug": "50-sx-junior"
+    },
+    {
+        "id": 180,
+        "label": "KTM 50 SX Mini",
+        "m_id": 14,
+        "model_name_ur": "50 SX مِنی",
+        "name": "50 SX Mini",
+        "rank": 100,
+        "url_slug": "50-sx-mini"
+    },
+    {
+        "id": 170,
+        "label": "KTM 530 EXC",
+        "m_id": 14,
+        "model_name_ur": "530 EXC",
+        "name": "530 EXC",
+        "rank": 100,
+        "url_slug": "530-exc"
+    },
+    {
+        "id": 182,
+        "label": "KTM 65 SX",
+        "m_id": 14,
+        "model_name_ur": "65 SX",
+        "name": "65 SX",
+        "rank": 100,
+        "url_slug": "65-sx"
+    },
+    {
+        "id": 183,
+        "label": "KTM 65 XC",
+        "m_id": 14,
+        "model_name_ur": "65 XC",
+        "name": "65 XC",
+        "rank": 100,
+        "url_slug": "65-xc"
+    },
+    {
+        "id": 189,
+        "label": "KTM 690 Duke",
+        "m_id": 14,
+        "model_name_ur": "690 ڈیوک",
+        "name": "690 Duke",
+        "rank": 100,
+        "url_slug": "690-duke"
+    },
+    {
+        "id": 171,
+        "label": "KTM 690 Enduro R",
+        "m_id": 14,
+        "model_name_ur": "690 اینڈیورو R",
+        "name": "690 Enduro R",
+        "rank": 100,
+        "url_slug": "690-enduro-r"
+    },
+    {
+        "id": 192,
+        "label": "KTM 690 SMC",
+        "m_id": 14,
+        "model_name_ur": "690 SMC",
+        "name": "690 SMC",
+        "rank": 100,
+        "url_slug": "690-smc"
+    },
+    {
+        "id": 184,
+        "label": "KTM 85 SX",
+        "m_id": 14,
+        "model_name_ur": "85 SX",
+        "name": "85 SX",
+        "rank": 100,
+        "url_slug": "85-sx"
+    },
+    {
+        "id": 185,
+        "label": "KTM 85 XC",
+        "m_id": 14,
+        "model_name_ur": "85 XC",
+        "name": "85 XC",
+        "rank": 100,
+        "url_slug": "85-xc"
+    },
+    {
+        "id": 172,
+        "label": "KTM 950 Super Enduro",
+        "m_id": 14,
+        "model_name_ur": "950 سُپر اینڈیورو",
+        "name": "950 Super Enduro",
+        "rank": 100,
+        "url_slug": "950-super-enduro"
+    },
+    {
+        "id": 187,
+        "label": "KTM 990 Adventure",
+        "m_id": 14,
+        "model_name_ur": "990 ایڈوینچر",
+        "name": "990 Adventure",
+        "rank": 100,
+        "url_slug": "990-adventure"
+    },
+    {
+        "id": 188,
+        "label": "KTM 990 Adventure R",
+        "m_id": 14,
+        "model_name_ur": "990 ایڈوینچر R",
+        "name": "990 Adventure R",
+        "rank": 100,
+        "url_slug": "990-adventure-r"
+    },
+    {
+        "id": 190,
+        "label": "KTM 990 Super Duke",
+        "m_id": 14,
+        "model_name_ur": "990 سُپر ڈیوک",
+        "name": "990 Super Duke",
+        "rank": 100,
+        "url_slug": "990-super-duke"
+    },
+    {
+        "id": 191,
+        "label": "KTM 990 SuperDuke R",
+        "m_id": 14,
+        "model_name_ur": "990 سُپر ڈیوک R",
+        "name": "990 SuperDuke R",
+        "rank": 100,
+        "url_slug": "990-superduke-r"
+    },
+    {
+        "id": 413,
+        "label": "KTM Other",
+        "m_id": 14,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--3"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 63,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 668,
+        "label": "Lifan 150",
+        "m_id": 63,
+        "model_name_ur": null,
+        "name": "150",
+        "rank": 100,
+        "url_slug": "150--2"
+    },
+    {
+        "id": 670,
+        "label": "Lifan 250",
+        "m_id": 63,
+        "model_name_ur": null,
+        "name": "250",
+        "rank": 100,
+        "url_slug": "250"
+    },
+    {
+        "id": 671,
+        "label": "Lifan 350",
+        "m_id": 63,
+        "model_name_ur": null,
+        "name": "350",
+        "rank": 100,
+        "url_slug": "350"
+    },
+    {
+        "id": 672,
+        "label": "Lifan 400",
+        "m_id": 63,
+        "model_name_ur": null,
+        "name": "400",
+        "rank": 100,
+        "url_slug": "400"
+    },
+    {
+        "id": 673,
+        "label": "Lifan 500",
+        "m_id": 63,
+        "model_name_ur": null,
+        "name": "500",
+        "rank": 100,
+        "url_slug": "500"
+    },
+    {
+        "id": 669,
+        "label": "Lifan KPR 200",
+        "m_id": 63,
+        "model_name_ur": "Lifan KPR",
+        "name": "KPR 200",
+        "rank": 100,
+        "url_slug": "kpr-200"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 677,
+        "label": "Loncin GP 150",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "GP 150",
+        "rank": 100,
+        "url_slug": "gp-150"
+    },
+    {
+        "id": 676,
+        "label": "Loncin GP 200",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "GP 200",
+        "rank": 100,
+        "url_slug": "gp-200"
+    },
+    {
+        "id": 675,
+        "label": "Loncin GP 250",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "GP 250",
+        "rank": 100,
+        "url_slug": "gp-250"
+    },
+    {
+        "id": 674,
+        "label": "Loncin GP 300",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "GP 300",
+        "rank": 100,
+        "url_slug": "gp-300"
+    },
+    {
+        "id": 678,
+        "label": "Loncin GP 400",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "GP 400",
+        "rank": 100,
+        "url_slug": "gp-400"
+    },
+    {
+        "id": 679,
+        "label": "Loncin GP 500",
+        "m_id": 64,
+        "model_name_ur": null,
+        "name": "GP 500",
+        "rank": 100,
+        "url_slug": "gp-500"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 30,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 434,
+        "label": "Metro MR 70",
+        "m_id": 30,
+        "model_name_ur": "MR 70",
+        "name": "MR 70",
+        "rank": 100,
+        "url_slug": "mr-70"
+    },
+    {
+        "id": 472,
+        "label": "Metro Boom 70",
+        "m_id": 30,
+        "model_name_ur": "بوم 70",
+        "name": "Boom 70",
+        "rank": 100,
+        "url_slug": "boom-70"
+    },
+    {
+        "id": 604,
+        "label": "Metro TEZ RAFTAR 70",
+        "m_id": 30,
+        "model_name_ur": "TEZ RAFTAR 70",
+        "name": "TEZ RAFTAR 70",
+        "rank": 100,
+        "url_slug": "tez-raftar-70"
+    },
+    {
+        "id": 471,
+        "label": "Metro Dabang Euro ll 70",
+        "m_id": 30,
+        "model_name_ur": "دبنگ یورو II 70",
+        "name": "Dabang Euro ll 70",
+        "rank": 100,
+        "url_slug": "dabang-euro-ll-70"
+    },
+    {
+        "id": 490,
+        "label": "Metro Jeet 70",
+        "m_id": 30,
+        "model_name_ur": "جیٹ 70",
+        "name": "Jeet 70",
+        "rank": 100,
+        "url_slug": "jeet-70"
+    },
+    {
+        "id": 448,
+        "label": "Metro MR 125 ",
+        "m_id": 30,
+        "model_name_ur": "MR 125",
+        "name": "MR 125 ",
+        "rank": 100,
+        "url_slug": "mr-125"
+    },
+    {
+        "id": 460,
+        "label": "Metro MR-70 Limited Edition",
+        "m_id": 30,
+        "model_name_ur": "MR-70 لمیٹڈ ایڈیشن",
+        "name": "MR-70 Limited Edition",
+        "rank": 100,
+        "url_slug": "mr-70-limited-edition"
+    },
+    {
+        "id": 603,
+        "label": "Metro MR 100 Self Start",
+        "m_id": 30,
+        "model_name_ur": "MR 100 Self Start",
+        "name": "MR 100 Self Start",
+        "rank": 100,
+        "url_slug": "mr-100-self-start"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 82,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 872,
+        "label": "MS Jaguar E-125",
+        "m_id": 82,
+        "model_name_ur": "E-125",
+        "name": "E-125",
+        "rank": 100,
+        "url_slug": "e-125"
+    },
+    {
+        "id": 871,
+        "label": "MS Jaguar E-70",
+        "m_id": 82,
+        "model_name_ur": "ای 70",
+        "name": "E-70",
+        "rank": 100,
+        "url_slug": "e-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 79,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 866,
+        "label": "New Asia Ramza 100cc",
+        "m_id": 79,
+        "model_name_ur": "Ramza 100cc",
+        "name": "Ramza 100cc",
+        "rank": 100,
+        "url_slug": "ramza-100cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 819,
+        "label": "NPTC Bull 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Bull 400CC",
+        "rank": 100,
+        "url_slug": "bull-400cc"
+    },
+    {
+        "id": 822,
+        "label": "NPTC Cyguns GR 125CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Cyguns GR 125CC",
+        "rank": 100,
+        "url_slug": "cyguns-gr-125cc"
+    },
+    {
+        "id": 821,
+        "label": "NPTC Cyguns Z 125CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Cyguns Z 125CC",
+        "rank": 100,
+        "url_slug": "cyguns-z-125cc"
+    },
+    {
+        "id": 823,
+        "label": "NPTC Desire 125CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Desire 125CC",
+        "rank": 100,
+        "url_slug": "desire-125cc"
+    },
+    {
+        "id": 869,
+        "label": "NPTC Desire EZI",
+        "m_id": 67,
+        "model_name_ur": "Desire EZI",
+        "name": "Desire EZI",
+        "rank": 100,
+        "url_slug": "desire-ezi"
+    },
+    {
+        "id": 816,
+        "label": "NPTC Dominator 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Dominator 400CC",
+        "rank": 100,
+        "url_slug": "dominator-400cc"
+    },
+    {
+        "id": 814,
+        "label": "NPTC H6 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "H6 400CC",
+        "rank": 100,
+        "url_slug": "h6-400cc"
+    },
+    {
+        "id": 824,
+        "label": "NPTC Jeep 110CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Jeep 110CC",
+        "rank": 100,
+        "url_slug": "jeep-110cc"
+    },
+    {
+        "id": 825,
+        "label": "NPTC Jeep 125CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Jeep 125CC",
+        "rank": 100,
+        "url_slug": "jeep-125cc"
+    },
+    {
+        "id": 826,
+        "label": "NPTC Jeep 150CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Jeep 150CC",
+        "rank": 100,
+        "url_slug": "jeep-150cc"
+    },
+    {
+        "id": 827,
+        "label": "NPTC Jeep 350CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Jeep 350CC",
+        "rank": 100,
+        "url_slug": "jeep-350cc"
+    },
+    {
+        "id": 830,
+        "label": "NPTC JMS 350",
+        "m_id": 67,
+        "model_name_ur": "JMS 350",
+        "name": "JMS 350",
+        "rank": 100,
+        "url_slug": "jms-350"
+    },
+    {
+        "id": 829,
+        "label": "NPTC JMS 650 ",
+        "m_id": 67,
+        "model_name_ur": "JMS 650 ",
+        "name": "JMS 650 ",
+        "rank": 100,
+        "url_slug": "jms-650"
+    },
+    {
+        "id": 810,
+        "label": "NPTC Knight 250cc",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Knight 250cc",
+        "rank": 100,
+        "url_slug": "knight-250cc"
+    },
+    {
+        "id": 811,
+        "label": "NPTC Knight 300CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Knight 300CC",
+        "rank": 100,
+        "url_slug": "knight-300cc"
+    },
+    {
+        "id": 820,
+        "label": "NPTC N19 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "N19 400CC",
+        "rank": 100,
+        "url_slug": "n19-400cc"
+    },
+    {
+        "id": 812,
+        "label": "NPTC N6 300CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "N6 300CC",
+        "rank": 100,
+        "url_slug": "n6-300cc"
+    },
+    {
+        "id": 818,
+        "label": "NPTC R1 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "R1 400CC",
+        "rank": 100,
+        "url_slug": "r1-400cc"
+    },
+    {
+        "id": 813,
+        "label": "NPTC Rebllion  400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Rebllion  400CC",
+        "rank": 100,
+        "url_slug": "rebllion-400cc"
+    },
+    {
+        "id": 828,
+        "label": "NPTC Reptor 250CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Reptor 250CC",
+        "rank": 100,
+        "url_slug": "reptor-250cc"
+    },
+    {
+        "id": 815,
+        "label": "NPTC Venom 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Venom 400CC",
+        "rank": 100,
+        "url_slug": "venom-400cc"
+    },
+    {
+        "id": 817,
+        "label": "NPTC Z1000 400CC",
+        "m_id": 67,
+        "model_name_ur": null,
+        "name": "Z1000 400CC",
+        "rank": 100,
+        "url_slug": "z1000-400cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 49,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 542,
+        "label": "Osaka AF 125",
+        "m_id": 49,
+        "model_name_ur": "AF 125",
+        "name": "AF 125",
+        "rank": 100,
+        "url_slug": "af-125"
+    },
+    {
+        "id": 541,
+        "label": "Osaka AF 70",
+        "m_id": 49,
+        "model_name_ur": "AF 70",
+        "name": "AF 70",
+        "rank": 100,
+        "url_slug": "af-70"
+    },
+    {
+        "id": 543,
+        "label": "Osaka  Thunder AF 70",
+        "m_id": 49,
+        "model_name_ur": "تھنڈر AF 70",
+        "name": " Thunder AF 70",
+        "rank": 100,
+        "url_slug": "thunder-af-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 71,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 717,
+        "label": "OVERDRIVE COUGAR",
+        "m_id": 71,
+        "model_name_ur": "Cougar",
+        "name": "COUGAR",
+        "rank": 100,
+        "url_slug": "cougar"
+    },
+    {
+        "id": 838,
+        "label": "OVERDRIVE Hyusong GV650 Pro ",
+        "m_id": 71,
+        "model_name_ur": "Hyusong GV650 Pro ",
+        "name": "Hyusong GV650 Pro ",
+        "rank": 100,
+        "url_slug": "hyusong-gv650-pro"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 73,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 741,
+        "label": "OW Ducatin 250cc",
+        "m_id": 73,
+        "model_name_ur": null,
+        "name": "Ducatin 250cc",
+        "rank": 100,
+        "url_slug": "ducatin-250cc"
+    },
+    {
+        "id": 742,
+        "label": "OW Ducatin 400cc",
+        "m_id": 73,
+        "model_name_ur": "Ducati 400",
+        "name": "Ducatin 400cc",
+        "rank": 100,
+        "url_slug": "ducatin-400cc"
+    },
+    {
+        "id": 743,
+        "label": "OW Jackpot 300cc",
+        "m_id": 73,
+        "model_name_ur": "Jackpot",
+        "name": "Jackpot 300cc",
+        "rank": 100,
+        "url_slug": "jackpot-300cc"
+    },
+    {
+        "id": 744,
+        "label": "OW Jackpot 400cc",
+        "m_id": 73,
+        "model_name_ur": "Jackpot ",
+        "name": "Jackpot 400cc",
+        "rank": 100,
+        "url_slug": "jackpot-400cc"
+    },
+    {
+        "id": 793,
+        "label": "OW Jupiter Scooter 110cc",
+        "m_id": 73,
+        "model_name_ur": "Scooter",
+        "name": "Jupiter Scooter 110cc",
+        "rank": 100,
+        "url_slug": "jupiter-scooter-110cc"
+    },
+    {
+        "id": 794,
+        "label": "OW Jupiter Scooter 125cc",
+        "m_id": 73,
+        "model_name_ur": "Jupiter 125",
+        "name": "Jupiter Scooter 125cc",
+        "rank": 100,
+        "url_slug": "jupiter-scooter-125cc"
+    },
+    {
+        "id": 795,
+        "label": "OW Jupiter Scooter 150cc",
+        "m_id": 73,
+        "model_name_ur": "Scooter",
+        "name": "Jupiter Scooter 150cc",
+        "rank": 100,
+        "url_slug": "jupiter-scooter-150cc"
+    },
+    {
+        "id": 729,
+        "label": "OW Ninja 250cc",
+        "m_id": 73,
+        "model_name_ur": "Ninja 250",
+        "name": "Ninja 250cc",
+        "rank": 100,
+        "url_slug": "ninja-250cc"
+    },
+    {
+        "id": 730,
+        "label": "OW Ninja 300cc",
+        "m_id": 73,
+        "model_name_ur": "Ninja 300",
+        "name": "Ninja 300cc",
+        "rank": 100,
+        "url_slug": "ninja-300cc"
+    },
+    {
+        "id": 731,
+        "label": "OW Ninja 400cc",
+        "m_id": 73,
+        "model_name_ur": "Ninja 400",
+        "name": "Ninja 400cc",
+        "rank": 100,
+        "url_slug": "ninja-400cc"
+    },
+    {
+        "id": 732,
+        "label": "OW R3 250cc",
+        "m_id": 73,
+        "model_name_ur": "R3",
+        "name": "R3 250cc",
+        "rank": 100,
+        "url_slug": "r3-250cc"
+    },
+    {
+        "id": 733,
+        "label": "OW R3 300cc",
+        "m_id": 73,
+        "model_name_ur": "R3 300",
+        "name": "R3 300cc",
+        "rank": 100,
+        "url_slug": "r3-300cc"
+    },
+    {
+        "id": 734,
+        "label": "OW R3 400cc",
+        "m_id": 73,
+        "model_name_ur": "Chinese R3",
+        "name": "R3 400cc",
+        "rank": 100,
+        "url_slug": "r3-400cc"
+    },
+    {
+        "id": 736,
+        "label": "OW S1000RR 250cc",
+        "m_id": 73,
+        "model_name_ur": "RR 250cc",
+        "name": "S1000RR 250cc",
+        "rank": 100,
+        "url_slug": "s1000rr-250cc"
+    },
+    {
+        "id": 737,
+        "label": "OW S1000RR 300cc",
+        "m_id": 73,
+        "model_name_ur": "S1000RR",
+        "name": "S1000RR 300cc",
+        "rank": 100,
+        "url_slug": "s1000rr-300cc"
+    },
+    {
+        "id": 738,
+        "label": "OW S1000RR 400cc",
+        "m_id": 73,
+        "model_name_ur": "S1000RR",
+        "name": "S1000RR 400cc",
+        "rank": 100,
+        "url_slug": "s1000rr-400cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 13,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 168,
+        "label": "Pak Hero PH 70",
+        "m_id": 13,
+        "model_name_ur": "PH 70",
+        "name": "PH 70",
+        "rank": 100,
+        "url_slug": "ph-70"
+    },
+    {
+        "id": 262,
+        "label": "Pak Hero RF 70",
+        "m_id": 13,
+        "model_name_ur": "RF 70",
+        "name": "RF 70",
+        "rank": 100,
+        "url_slug": "rf-70"
+    },
+    {
+        "id": 412,
+        "label": "Pak Hero Other",
+        "m_id": 13,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--2"
+    },
+    {
+        "id": 449,
+        "label": "Pak Hero PK125",
+        "m_id": 13,
+        "model_name_ur": "PK125",
+        "name": "PK125",
+        "rank": 100,
+        "url_slug": "pk125"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 54,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 592,
+        "label": "Power PK 70",
+        "m_id": 54,
+        "model_name_ur": "PK 70",
+        "name": "PK 70",
+        "rank": 100,
+        "url_slug": "pk-70"
+    },
+    {
+        "id": 594,
+        "label": "Power PK DELUXE ",
+        "m_id": 54,
+        "model_name_ur": null,
+        "name": "PK DELUXE ",
+        "rank": 100,
+        "url_slug": "pk-deluxe"
+    },
+    {
+        "id": 593,
+        "label": "Power PK 125",
+        "m_id": 54,
+        "model_name_ur": null,
+        "name": "PK 125",
+        "rank": 100,
+        "url_slug": "pk-125"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 39,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 481,
+        "label": "Prince 150",
+        "m_id": 39,
+        "model_name_ur": "150",
+        "name": "150",
+        "rank": 100,
+        "url_slug": "150"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 41,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 495,
+        "label": "QINGQI 100cc",
+        "m_id": 41,
+        "model_name_ur": "100cc",
+        "name": "100cc",
+        "rank": 100,
+        "url_slug": "100cc"
+    },
+    {
+        "id": 551,
+        "label": "QINGQI QM 70",
+        "m_id": 41,
+        "model_name_ur": "QM 70",
+        "name": "QM 70",
+        "rank": 100,
+        "url_slug": "qm-70"
+    },
+    {
+        "id": 552,
+        "label": "QINGQI QM 70",
+        "m_id": 41,
+        "model_name_ur": "QM 70",
+        "name": "QM 70",
+        "rank": 100,
+        "url_slug": "qm-70--2"
+    },
+    {
+        "id": 630,
+        "label": "QINGQI Electric bike sporty",
+        "m_id": 41,
+        "model_name_ur": null,
+        "name": "Electric bike sporty",
+        "rank": 100,
+        "url_slug": "electric-bike-sporty"
+    },
+    {
+        "id": 627,
+        "label": "QINGQI MT 150",
+        "m_id": 41,
+        "model_name_ur": "MT 150",
+        "name": "MT 150",
+        "rank": 100,
+        "url_slug": "mt-150"
+    },
+    {
+        "id": 628,
+        "label": "QINGQI QM 150",
+        "m_id": 41,
+        "model_name_ur": "QM 150",
+        "name": "QM 150",
+        "rank": 100,
+        "url_slug": "qm-150"
+    },
+    {
+        "id": 629,
+        "label": "QINGQI Shuttle Eco 150",
+        "m_id": 41,
+        "model_name_ur": "Shuttle Eco",
+        "name": "Shuttle Eco 150",
+        "rank": 100,
+        "url_slug": "shuttle-eco-150"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 78,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 847,
+        "label": "QJ Motor 22T",
+        "m_id": 78,
+        "model_name_ur": "22T",
+        "name": "22T",
+        "rank": 100,
+        "url_slug": "22t"
+    },
+    {
+        "id": 854,
+        "label": "QJ Motor NX 150",
+        "m_id": 78,
+        "model_name_ur": "NX 150",
+        "name": "NX 150",
+        "rank": 100,
+        "url_slug": "nx-150"
+    },
+    {
+        "id": 859,
+        "label": "QJ Motor QJ125",
+        "m_id": 78,
+        "model_name_ur": "QJ125",
+        "name": "QJ125",
+        "rank": 100,
+        "url_slug": "qj125"
+    },
+    {
+        "id": 858,
+        "label": "QJ Motor QJ250",
+        "m_id": 78,
+        "model_name_ur": "QJ250",
+        "name": "QJ250",
+        "rank": 100,
+        "url_slug": "qj250"
+    },
+    {
+        "id": 849,
+        "label": "QJ Motor SRC250 Turismo",
+        "m_id": 78,
+        "model_name_ur": "SRC250 Turismo",
+        "name": "SRC250 Turismo",
+        "rank": 100,
+        "url_slug": "src250-turismo"
+    },
+    {
+        "id": 850,
+        "label": "QJ Motor SRC500",
+        "m_id": 78,
+        "model_name_ur": "SRC500",
+        "name": "SRC500",
+        "rank": 100,
+        "url_slug": "src500"
+    },
+    {
+        "id": 862,
+        "label": "QJ Motor SRK 250RS",
+        "m_id": 78,
+        "model_name_ur": "SRK 250RS",
+        "name": "SRK 250RS",
+        "rank": 100,
+        "url_slug": "srk-250rs"
+    },
+    {
+        "id": 861,
+        "label": "QJ Motor SRK 400RR",
+        "m_id": 78,
+        "model_name_ur": "SRK 400RR",
+        "name": "SRK 400RR",
+        "rank": 100,
+        "url_slug": "srk-400rr"
+    },
+    {
+        "id": 856,
+        "label": "QJ Motor SRK600 RR",
+        "m_id": 78,
+        "model_name_ur": "SRK600 RR",
+        "name": "SRK600 RR",
+        "rank": 100,
+        "url_slug": "srk600-rr"
+    },
+    {
+        "id": 860,
+        "label": "QJ Motor SRK700",
+        "m_id": 78,
+        "model_name_ur": "SRK700",
+        "name": "SRK700",
+        "rank": 100,
+        "url_slug": "srk700"
+    },
+    {
+        "id": 848,
+        "label": "QJ Motor SRT 550",
+        "m_id": 78,
+        "model_name_ur": "SRT 550",
+        "name": "SRT 550",
+        "rank": 100,
+        "url_slug": "srt-550"
+    },
+    {
+        "id": 853,
+        "label": "QJ Motor SRT550X",
+        "m_id": 78,
+        "model_name_ur": "SRT550X",
+        "name": "SRT550X",
+        "rank": 100,
+        "url_slug": "srt550x"
+    },
+    {
+        "id": 852,
+        "label": "QJ Motor SRT800",
+        "m_id": 78,
+        "model_name_ur": "SRT800",
+        "name": "SRT800",
+        "rank": 100,
+        "url_slug": "srt800"
+    },
+    {
+        "id": 851,
+        "label": "QJ Motor SRT800X",
+        "m_id": 78,
+        "model_name_ur": "SRT800X",
+        "name": "SRT800X",
+        "rank": 100,
+        "url_slug": "srt800x"
+    },
+    {
+        "id": 857,
+        "label": "QJ Motor SRV500",
+        "m_id": 78,
+        "model_name_ur": "SRV500",
+        "name": "SRV500",
+        "rank": 100,
+        "url_slug": "srv500"
+    },
+    {
+        "id": 855,
+        "label": "QJ Motor SRV550",
+        "m_id": 78,
+        "model_name_ur": "SRV550",
+        "name": "SRV550",
+        "rank": 100,
+        "url_slug": "srv550"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 12,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 166,
+        "label": "Ravi Piaggio Storm 125",
+        "m_id": 12,
+        "model_name_ur": "پیاگیو اسٹورم 125",
+        "name": "Piaggio Storm 125",
+        "rank": 100,
+        "url_slug": "piaggio-storm-125"
+    },
+    {
+        "id": 463,
+        "label": "Ravi Humsafar 70",
+        "m_id": 12,
+        "model_name_ur": "ہمسفر 70",
+        "name": "Humsafar 70",
+        "rank": 100,
+        "url_slug": "humsafar-70"
+    },
+    {
+        "id": 464,
+        "label": "Ravi Humsafar Plus",
+        "m_id": 12,
+        "model_name_ur": "ہمسفر پلس",
+        "name": "Humsafar Plus",
+        "rank": 100,
+        "url_slug": "humsafar-plus"
+    },
+    {
+        "id": 411,
+        "label": "Ravi Other",
+        "m_id": 12,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--27"
+    },
+    {
+        "id": 167,
+        "label": "Ravi Premium R1",
+        "m_id": 12,
+        "model_name_ur": "پرمیئم R1",
+        "name": "Premium R1",
+        "rank": 100,
+        "url_slug": "premium-r1"
+    },
+    {
+        "id": 833,
+        "label": "Ravi Hamsafar SE",
+        "m_id": 12,
+        "model_name_ur": "Hamsafar SE",
+        "name": "Hamsafar SE",
+        "rank": 100,
+        "url_slug": "hamsafar-se"
+    },
+    {
+        "id": 836,
+        "label": "Ravi Premium RX",
+        "m_id": 12,
+        "model_name_ur": "پریمیم آر ایکس",
+        "name": "Premium RX",
+        "rank": 100,
+        "url_slug": "premium-rx"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 11,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 410,
+        "label": "Razy Motors Other",
+        "m_id": 11,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--29"
+    },
+    {
+        "id": 165,
+        "label": "Razy Motors SR 70",
+        "m_id": 11,
+        "model_name_ur": "SR 70",
+        "name": "SR 70",
+        "rank": 100,
+        "url_slug": "sr-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 66,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 689,
+        "label": "Royal Enfield Bullet 350",
+        "m_id": 66,
+        "model_name_ur": null,
+        "name": "Bullet 350",
+        "rank": 100,
+        "url_slug": "bullet-350"
+    },
+    {
+        "id": 690,
+        "label": "Royal Enfield Bullet 350 ES",
+        "m_id": 66,
+        "model_name_ur": null,
+        "name": "Bullet 350 ES",
+        "rank": 100,
+        "url_slug": "bullet-350-es"
+    },
+    {
+        "id": 688,
+        "label": "Royal Enfield Bullet 500",
+        "m_id": 66,
+        "model_name_ur": null,
+        "name": "Bullet 500",
+        "rank": 100,
+        "url_slug": "bullet-500"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 45,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 505,
+        "label": "Royal Star RS 70",
+        "m_id": 45,
+        "model_name_ur": "RS 70",
+        "name": "RS 70",
+        "rank": 100,
+        "url_slug": "rs-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 43,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 497,
+        "label": "Safari SD 70",
+        "m_id": 43,
+        "model_name_ur": "SD 70",
+        "name": "SD 70",
+        "rank": 100,
+        "url_slug": "sd-70--2"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 781,
+        "label": "Shelby Blue Bird 250",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "Blue Bird 250",
+        "rank": 100,
+        "url_slug": "blue-bird-250"
+    },
+    {
+        "id": 782,
+        "label": "Shelby Blue Bird 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "Blue Bird 350",
+        "rank": 100,
+        "url_slug": "blue-bird-350"
+    },
+    {
+        "id": 792,
+        "label": "Shelby CAFE RACER 200",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "CAFE RACER 200",
+        "rank": 100,
+        "url_slug": "cafe-racer-200"
+    },
+    {
+        "id": 774,
+        "label": "Shelby CBR BULL 500",
+        "m_id": 74,
+        "model_name_ur": "CBR BULL 500",
+        "name": "CBR BULL 500",
+        "rank": 100,
+        "url_slug": "cbr-bull-500"
+    },
+    {
+        "id": 790,
+        "label": "Shelby H2 250",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "H2 250",
+        "rank": 100,
+        "url_slug": "h2-250"
+    },
+    {
+        "id": 791,
+        "label": "Shelby H2 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "H2 350",
+        "rank": 100,
+        "url_slug": "h2-350"
+    },
+    {
+        "id": 786,
+        "label": "Shelby IRON 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "IRON 350",
+        "rank": 100,
+        "url_slug": "iron-350"
+    },
+    {
+        "id": 777,
+        "label": "Shelby NINJA 200",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "NINJA 200",
+        "rank": 100,
+        "url_slug": "ninja-200"
+    },
+    {
+        "id": 778,
+        "label": "Shelby NINJA 250",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "NINJA 250",
+        "rank": 100,
+        "url_slug": "ninja-250"
+    },
+    {
+        "id": 779,
+        "label": "Shelby NINJA 300",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "NINJA 300",
+        "rank": 100,
+        "url_slug": "ninja-300"
+    },
+    {
+        "id": 780,
+        "label": "Shelby NINJA 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "NINJA 350",
+        "rank": 100,
+        "url_slug": "ninja-350"
+    },
+    {
+        "id": 785,
+        "label": "Shelby R2 250",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "R2 250",
+        "rank": 100,
+        "url_slug": "r2-250"
+    },
+    {
+        "id": 773,
+        "label": "Shelby R3 250",
+        "m_id": 74,
+        "model_name_ur": "R3 250",
+        "name": "R3 250",
+        "rank": 100,
+        "url_slug": "r3-250"
+    },
+    {
+        "id": 758,
+        "label": "Shelby R3 300cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "R3 300cc",
+        "rank": 100,
+        "url_slug": "r3-300cc--2"
+    },
+    {
+        "id": 775,
+        "label": "Shelby R3 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "R3 350",
+        "rank": 100,
+        "url_slug": "r3-350"
+    },
+    {
+        "id": 756,
+        "label": "Shelby R5V 250cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "R5V 250cc",
+        "rank": 100,
+        "url_slug": "r5v-250cc"
+    },
+    {
+        "id": 783,
+        "label": "Shelby R5V 300",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "R5V 300",
+        "rank": 100,
+        "url_slug": "r5v-300"
+    },
+    {
+        "id": 757,
+        "label": "Shelby R5V 350cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "R5V 350cc",
+        "rank": 100,
+        "url_slug": "r5v-350cc"
+    },
+    {
+        "id": 760,
+        "label": "Shelby RE 250cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "RE 250cc",
+        "rank": 100,
+        "url_slug": "re-250cc"
+    },
+    {
+        "id": 759,
+        "label": "Shelby RE 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "RE 350",
+        "rank": 100,
+        "url_slug": "re-350"
+    },
+    {
+        "id": 787,
+        "label": "Shelby SCORPION 250",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "SCORPION 250",
+        "rank": 100,
+        "url_slug": "scorpion-250"
+    },
+    {
+        "id": 788,
+        "label": "Shelby SCORPION 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "SCORPION 350",
+        "rank": 100,
+        "url_slug": "scorpion-350"
+    },
+    {
+        "id": 761,
+        "label": "Shelby V6 250cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "V6 250cc",
+        "rank": 100,
+        "url_slug": "v6-250cc"
+    },
+    {
+        "id": 762,
+        "label": "Shelby V6 300cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "V6 300cc",
+        "rank": 100,
+        "url_slug": "v6-300cc"
+    },
+    {
+        "id": 784,
+        "label": "Shelby V6 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "V6 350",
+        "rank": 100,
+        "url_slug": "v6-350"
+    },
+    {
+        "id": 776,
+        "label": "Shelby V7250",
+        "m_id": 74,
+        "model_name_ur": "V72502",
+        "name": "V7250",
+        "rank": 100,
+        "url_slug": "v7250"
+    },
+    {
+        "id": 763,
+        "label": "Shelby YCR Boom 400cc",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "YCR Boom 400cc",
+        "rank": 100,
+        "url_slug": "ycr-boom-400cc"
+    },
+    {
+        "id": 764,
+        "label": "Shelby Z 250cc",
+        "m_id": 74,
+        "model_name_ur": "Z 250",
+        "name": "Z 250cc",
+        "rank": 100,
+        "url_slug": "z-250cc"
+    },
+    {
+        "id": 789,
+        "label": "Shelby Z 350",
+        "m_id": 74,
+        "model_name_ur": null,
+        "name": "Z 350",
+        "rank": 100,
+        "url_slug": "z-350"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 704,
+        "label": "Sigma CLASSIC 200CC",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "CLASSIC 200CC",
+        "rank": 100,
+        "url_slug": "classic-200cc"
+    },
+    {
+        "id": 649,
+        "label": "Sigma Desire 150",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Desire 150",
+        "rank": 100,
+        "url_slug": "desire-150"
+    },
+    {
+        "id": 648,
+        "label": "Sigma Desire 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Desire 250",
+        "rank": 100,
+        "url_slug": "desire-250"
+    },
+    {
+        "id": 703,
+        "label": "Sigma ELIGATOR 250CC",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "ELIGATOR 250CC",
+        "rank": 100,
+        "url_slug": "eligator-250cc"
+    },
+    {
+        "id": 657,
+        "label": "Sigma Enduro 450",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Enduro 450",
+        "rank": 100,
+        "url_slug": "enduro-450"
+    },
+    {
+        "id": 659,
+        "label": "Sigma Fighter 150",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Fighter 150",
+        "rank": 100,
+        "url_slug": "fighter-150"
+    },
+    {
+        "id": 651,
+        "label": "Sigma Gladiator 200",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Gladiator 200",
+        "rank": 100,
+        "url_slug": "gladiator-200"
+    },
+    {
+        "id": 701,
+        "label": "Sigma Hawk 150cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Hawk 150cc",
+        "rank": 100,
+        "url_slug": "hawk-150cc"
+    },
+    {
+        "id": 650,
+        "label": "Sigma Hawk 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Hawk 250",
+        "rank": 100,
+        "url_slug": "hawk-250"
+    },
+    {
+        "id": 647,
+        "label": "Sigma Hurricane 150",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Hurricane 150",
+        "rank": 100,
+        "url_slug": "hurricane-150"
+    },
+    {
+        "id": 646,
+        "label": "Sigma Hurricane 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Hurricane 250",
+        "rank": 100,
+        "url_slug": "hurricane-250"
+    },
+    {
+        "id": 695,
+        "label": "Sigma NEUNE 150cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "NEUNE 150cc",
+        "rank": 100,
+        "url_slug": "neune-150cc"
+    },
+    {
+        "id": 658,
+        "label": "Sigma Neune 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Neune 250",
+        "rank": 100,
+        "url_slug": "neune-250"
+    },
+    {
+        "id": 699,
+        "label": "Sigma Rokk 200cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Rokk 200cc",
+        "rank": 100,
+        "url_slug": "rokk-200cc"
+    },
+    {
+        "id": 696,
+        "label": "Sigma SCORPION 150 cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "SCORPION 150 cc",
+        "rank": 100,
+        "url_slug": "scorpion-150-cc"
+    },
+    {
+        "id": 698,
+        "label": "Sigma SCORPION 350 RR",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "SCORPION 350 RR",
+        "rank": 100,
+        "url_slug": "scorpion-350-rr"
+    },
+    {
+        "id": 702,
+        "label": "Sigma SKYLINE 150cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "SKYLINE 150cc",
+        "rank": 100,
+        "url_slug": "skyline-150cc"
+    },
+    {
+        "id": 655,
+        "label": "Sigma Skyline 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Skyline 250",
+        "rank": 100,
+        "url_slug": "skyline-250"
+    },
+    {
+        "id": 656,
+        "label": "Sigma Skyline 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Skyline 250",
+        "rank": 100,
+        "url_slug": "skyline-250--2"
+    },
+    {
+        "id": 654,
+        "label": "Sigma Skyline 350",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Skyline 350",
+        "rank": 100,
+        "url_slug": "skyline-350"
+    },
+    {
+        "id": 660,
+        "label": "Sigma Storm 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Storm 250",
+        "rank": 100,
+        "url_slug": "storm-250"
+    },
+    {
+        "id": 652,
+        "label": "Sigma Thunder 150",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Thunder 150",
+        "rank": 100,
+        "url_slug": "thunder-150"
+    },
+    {
+        "id": 653,
+        "label": "Sigma Thunder 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Thunder 250",
+        "rank": 100,
+        "url_slug": "thunder-250"
+    },
+    {
+        "id": 697,
+        "label": "Sigma VALENTINO 150cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "VALENTINO 150cc",
+        "rank": 100,
+        "url_slug": "valentino-150cc"
+    },
+    {
+        "id": 645,
+        "label": "Sigma Valentino 250",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Valentino 250",
+        "rank": 100,
+        "url_slug": "valentino-250"
+    },
+    {
+        "id": 644,
+        "label": "Sigma Valentino 350",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Valentino 350",
+        "rank": 100,
+        "url_slug": "valentino-350"
+    },
+    {
+        "id": 643,
+        "label": "Sigma Warrior 350",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Warrior 350",
+        "rank": 100,
+        "url_slug": "warrior-350"
+    },
+    {
+        "id": 700,
+        "label": "Sigma Wing 150cc",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Wing 150cc",
+        "rank": 100,
+        "url_slug": "wing-150cc"
+    },
+    {
+        "id": 705,
+        "label": "Sigma Zongshen RX3S 400cc ",
+        "m_id": 62,
+        "model_name_ur": null,
+        "name": "Zongshen RX3S 400cc ",
+        "rank": 100,
+        "url_slug": "zongshen-rx3s-400cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 9,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 162,
+        "label": "Sohrab JS 70",
+        "m_id": 9,
+        "model_name_ur": "JS 70",
+        "name": "JS 70",
+        "rank": 100,
+        "url_slug": "js-70"
+    },
+    {
+        "id": 163,
+        "label": "Sohrab SD 70",
+        "m_id": 9,
+        "model_name_ur": "SD 70",
+        "name": "SD 70",
+        "rank": 100,
+        "url_slug": "sd-70"
+    },
+    {
+        "id": 408,
+        "label": "Sohrab Other",
+        "m_id": 9,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--30"
+    },
+    {
+        "id": 526,
+        "label": "Sohrab 125cc",
+        "m_id": 9,
+        "model_name_ur": "125cc",
+        "name": "125cc",
+        "rank": 100,
+        "url_slug": "125cc--129"
+    },
+    {
+        "id": 395,
+        "label": "Sohrab Other",
+        "m_id": 9,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--18"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 50,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 534,
+        "label": "Sonica SM 70",
+        "m_id": 50,
+        "model_name_ur": "SM 70",
+        "name": "SM 70",
+        "rank": 100,
+        "url_slug": "sm-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 8,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 161,
+        "label": "Star DS 70",
+        "m_id": 8,
+        "model_name_ur": "DS 70",
+        "name": "DS 70",
+        "rank": 100,
+        "url_slug": "ds-70"
+    },
+    {
+        "id": 493,
+        "label": "Star 125cc",
+        "m_id": 8,
+        "model_name_ur": "125cc",
+        "name": "125cc",
+        "rank": 100,
+        "url_slug": "125cc--126"
+    },
+    {
+        "id": 160,
+        "label": "Star DL 70",
+        "m_id": 8,
+        "model_name_ur": "DL 70",
+        "name": "DL 70",
+        "rank": 100,
+        "url_slug": "dl-70"
+    },
+    {
+        "id": 407,
+        "label": "Star Other",
+        "m_id": 8,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--26"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 7,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 158,
+        "label": "Super Asia SA 70",
+        "m_id": 7,
+        "model_name_ur": "SA 70",
+        "name": "SA 70",
+        "rank": 100,
+        "url_slug": "sa-70"
+    },
+    {
+        "id": 406,
+        "label": "Super Asia Other",
+        "m_id": 7,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--25"
+    },
+    {
+        "id": 159,
+        "label": "Super Asia VIKING",
+        "m_id": 7,
+        "model_name_ur": "وائی کنگ",
+        "name": "VIKING",
+        "rank": 100,
+        "url_slug": "viking"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 47,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 520,
+        "label": "Super Speed 70 cc",
+        "m_id": 47,
+        "model_name_ur": "70 cc",
+        "name": "70 cc",
+        "rank": 100,
+        "url_slug": "70-cc--2"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 34,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 475,
+        "label": "Super Star CD 70",
+        "m_id": 34,
+        "model_name_ur": "CD 70",
+        "name": "CD 70",
+        "rank": 100,
+        "url_slug": "cd-70--2"
+    },
+    {
+        "id": 525,
+        "label": "Super Star 100 cc",
+        "m_id": 34,
+        "model_name_ur": "100 cc",
+        "name": "100 cc",
+        "rank": 100,
+        "url_slug": "100-cc--3"
+    },
+    {
+        "id": 451,
+        "label": "Super Star 125cc",
+        "m_id": 34,
+        "model_name_ur": "125cc",
+        "name": "125cc",
+        "rank": 100,
+        "url_slug": "125cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 60,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 618,
+        "label": "Supreme  SP 70 Plus",
+        "m_id": 60,
+        "model_name_ur": null,
+        "name": "SP 70 Plus",
+        "rank": 100,
+        "url_slug": "sp-70-plus"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 37,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 465,
+        "label": "SUTLEJ 70",
+        "m_id": 37,
+        "model_name_ur": "70",
+        "name": "70",
+        "rank": 100,
+        "url_slug": "70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 42,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 496,
+        "label": "Toyo 70cc",
+        "m_id": 42,
+        "model_name_ur": "70cc",
+        "name": "70cc",
+        "rank": 100,
+        "url_slug": "70cc--71"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 53,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 585,
+        "label": "Treet EURO II TR 70",
+        "m_id": 53,
+        "model_name_ur": null,
+        "name": "EURO II TR 70",
+        "rank": 100,
+        "url_slug": "euro-ii-tr-70"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 4,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 403,
+        "label": "Triumph Other",
+        "m_id": 4,
+        "model_name_ur": "دیگر",
+        "name": "Other",
+        "rank": 100,
+        "url_slug": "other--23"
+    },
+    {
+        "id": 92,
+        "label": "Triumph America",
+        "m_id": 4,
+        "model_name_ur": "امریکا",
+        "name": "America",
+        "rank": 100,
+        "url_slug": "america"
+    },
+    {
+        "id": 87,
+        "label": "Triumph Bonneville T100",
+        "m_id": 4,
+        "model_name_ur": "بون ویل T100",
+        "name": "Bonneville T100",
+        "rank": 100,
+        "url_slug": "bonneville-t100"
+    },
+    {
+        "id": 79,
+        "label": "Triumph Daytona 675",
+        "m_id": 4,
+        "model_name_ur": "ڈیٹونا 675",
+        "name": "Daytona 675",
+        "rank": 100,
+        "url_slug": "daytona-675"
+    },
+    {
+        "id": 83,
+        "label": "Triumph Sprint ST",
+        "m_id": 4,
+        "model_name_ur": "اسپرنٹ ST",
+        "name": "Sprint ST",
+        "rank": 100,
+        "url_slug": "sprint-st"
+    },
+    {
+        "id": 93,
+        "label": "Triumph Speedmaster",
+        "m_id": 4,
+        "model_name_ur": "اسپیڈ ماسٹر",
+        "name": "Speedmaster",
+        "rank": 100,
+        "url_slug": "speedmaster"
+    },
+    {
+        "id": 85,
+        "label": "Triumph Thruxton",
+        "m_id": 4,
+        "model_name_ur": "تھرکسٹن",
+        "name": "Thruxton",
+        "rank": 100,
+        "url_slug": "thruxton"
+    },
+    {
+        "id": 82,
+        "label": "Triumph Tiger",
+        "m_id": 4,
+        "model_name_ur": "ٹائگر",
+        "name": "Tiger",
+        "rank": 100,
+        "url_slug": "tiger"
+    },
+    {
+        "id": 453,
+        "label": "Triumph Tiger",
+        "m_id": 4,
+        "model_name_ur": "ٹائیگر",
+        "name": "Tiger",
+        "rank": 100,
+        "url_slug": "tiger--2"
+    },
+    {
+        "id": 88,
+        "label": "Triumph New Bonneville",
+        "m_id": 4,
+        "model_name_ur": "نیو بون ویل",
+        "name": "New Bonneville",
+        "rank": 100,
+        "url_slug": "new-bonneville"
+    },
+    {
+        "id": 86,
+        "label": "Triumph New Bonneville SE",
+        "m_id": 4,
+        "model_name_ur": "نیو بون ویل SE",
+        "name": "New Bonneville SE",
+        "rank": 100,
+        "url_slug": "new-bonneville-se"
+    },
+    {
+        "id": 89,
+        "label": "Triumph Rocket III",
+        "m_id": 4,
+        "model_name_ur": "راکٹ III",
+        "name": "Rocket III",
+        "rank": 100,
+        "url_slug": "rocket-iii"
+    },
+    {
+        "id": 91,
+        "label": "Triumph Rocket III Classic",
+        "m_id": 4,
+        "model_name_ur": "راکٹ III کلاسک",
+        "name": "Rocket III Classic",
+        "rank": 100,
+        "url_slug": "rocket-iii-classic"
+    },
+    {
+        "id": 90,
+        "label": "Triumph Rocket III Touring",
+        "m_id": 4,
+        "model_name_ur": "راکٹ III ٹوؤرنگ",
+        "name": "Rocket III Touring",
+        "rank": 100,
+        "url_slug": "rocket-iii-touring"
+    },
+    {
+        "id": 84,
+        "label": "Triumph Scrambler",
+        "m_id": 4,
+        "model_name_ur": "اسکرمبلر",
+        "name": "Scrambler",
+        "rank": 100,
+        "url_slug": "scrambler"
+    },
+    {
+        "id": 80,
+        "label": "Triumph Street Triple",
+        "m_id": 4,
+        "model_name_ur": "اسٹریٹ ٹرپل",
+        "name": "Street Triple",
+        "rank": 100,
+        "url_slug": "street-triple"
+    },
+    {
+        "id": 81,
+        "label": "Triumph Street Triple R",
+        "m_id": 4,
+        "model_name_ur": "اسٹریٹ ٹرپل R",
+        "name": "Street Triple R",
+        "rank": 100,
+        "url_slug": "street-triple-r"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 69,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 712,
+        "label": "U.M CLASSIC",
+        "m_id": 69,
+        "model_name_ur": "Clalssis 300",
+        "name": "CLASSIC",
+        "rank": 100,
+        "url_slug": "classic"
+    },
+    {
+        "id": 713,
+        "label": "U.M COMMANDO",
+        "m_id": 69,
+        "model_name_ur": "Commando ",
+        "name": "COMMANDO",
+        "rank": 100,
+        "url_slug": "commando"
+    },
+    {
+        "id": 714,
+        "label": "U.M COMMANDO SPORTS",
+        "m_id": 69,
+        "model_name_ur": "Commando Sports",
+        "name": "COMMANDO SPORTS",
+        "rank": 100,
+        "url_slug": "commando-sports"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 40,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 667,
+        "label": "Union Star 125",
+        "m_id": 40,
+        "model_name_ur": null,
+        "name": "125",
+        "rank": 100,
+        "url_slug": "125--3"
+    },
+    {
+        "id": 666,
+        "label": "Union Star 70 Deluxe",
+        "m_id": 40,
+        "model_name_ur": null,
+        "name": "70 Deluxe",
+        "rank": 100,
+        "url_slug": "70-deluxe"
+    },
+    {
+        "id": 489,
+        "label": "Union Star 70cc",
+        "m_id": 40,
+        "model_name_ur": "70cc",
+        "name": "70cc",
+        "rank": 100,
+        "url_slug": "70cc"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 31,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 437,
+        "label": "Vespa 150cc",
+        "m_id": 31,
+        "model_name_ur": "150cc",
+        "name": "150cc",
+        "rank": 100,
+        "url_slug": "150cc"
+    },
+    {
+        "id": 439,
+        "label": "Vespa  PIAGGIO",
+        "m_id": 31,
+        "model_name_ur": "پیاگو",
+        "name": " PIAGGIO",
+        "rank": 100,
+        "url_slug": "piaggio"
+    },
+    {
+        "id": 440,
+        "label": "Vespa P150x ",
+        "m_id": 31,
+        "model_name_ur": "P150x",
+        "name": "P150x ",
+        "rank": 100,
+        "url_slug": "p150x"
+    },
+    {
+        "id": 438,
+        "label": "Vespa 160cc",
+        "m_id": 31,
+        "model_name_ur": "160cc",
+        "name": "160cc",
+        "rank": 100,
+        "url_slug": "160cc"
+    },
+    {
+        "id": 633,
+        "label": "Vespa Primavera 150",
+        "m_id": 31,
+        "model_name_ur": "Vespa",
+        "name": "Primavera 150",
+        "rank": 100,
+        "url_slug": "primavera-150"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 77,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 843,
+        "label": "Vlektra Bolt ",
+        "m_id": 77,
+        "model_name_ur": "Bolt",
+        "name": "Bolt ",
+        "rank": 100,
+        "url_slug": "bolt"
+    },
+    {
+        "id": 842,
+        "label": "Vlektra Retro 1969",
+        "m_id": 77,
+        "model_name_ur": "Retro 1969",
+        "name": "Retro 1969",
+        "rank": 100,
+        "url_slug": "retro-1969"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 680,
+        "label": "Zongshen 150",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "150",
+        "rank": 100,
+        "url_slug": "150--3"
+    },
+    {
+        "id": 681,
+        "label": "Zongshen 200",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "200",
+        "rank": 100,
+        "url_slug": "200--2"
+    },
+    {
+        "id": 683,
+        "label": "Zongshen 300",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "300",
+        "rank": 100,
+        "url_slug": "300"
+    },
+    {
+        "id": 686,
+        "label": "Zongshen 350",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "350",
+        "rank": 100,
+        "url_slug": "350--2"
+    },
+    {
+        "id": 684,
+        "label": "Zongshen 400",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "400",
+        "rank": 100,
+        "url_slug": "400--2"
+    },
+    {
+        "id": 685,
+        "label": "Zongshen 500",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "500",
+        "rank": 100,
+        "url_slug": "500--2"
+    },
+    {
+        "id": 831,
+        "label": "Zongshen H6",
+        "m_id": 65,
+        "model_name_ur": "H6",
+        "name": "H6",
+        "rank": 100,
+        "url_slug": "h6"
+    },
+    {
+        "id": 682,
+        "label": "Zongshen RC3",
+        "m_id": 65,
+        "model_name_ur": null,
+        "name": "RC3",
+        "rank": 100,
+        "url_slug": "rc3"
+    },
+    {
+        "id": 718,
+        "label": "Zongshen RX1",
+        "m_id": 65,
+        "model_name_ur": "RX1  Touring ",
+        "name": "RX1",
+        "rank": 100,
+        "url_slug": "rx1"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 61,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 642,
+        "label": "Zontes ZT310-R",
+        "m_id": 61,
+        "model_name_ur": "Zontes 310R",
+        "name": "ZT310-R",
+        "rank": 100,
+        "url_slug": "zt310-r"
+    },
+    {
+        "id": 687,
+        "label": "Zontes ZT310-X",
+        "m_id": 61,
+        "model_name_ur": null,
+        "name": "ZT310-X",
+        "rank": 100,
+        "url_slug": "zt310-x"
+    },
+    {
+        "id": -1,
+        "label": "",
+        "m_id": 1,
+        "model_name_ur": null,
+        "name": "All Models",
+        "rank": 100,
+        "url_slug": ""
+    },
+    {
+        "id": 614,
+        "label": "ZXMCO KPR 200 Cruise",
+        "m_id": 1,
+        "model_name_ur": null,
+        "name": "KPR 200 Cruise",
+        "rank": 100,
+        "url_slug": "kpr-200-cruise"
+    },
+    {
+        "id": 570,
+        "label": "ZXMCO ZX 100 Shahsawar",
+        "m_id": 1,
+        "model_name_ur": "ZX 100 شہسوار",
+        "name": "ZX 100 Shahsawar",
+        "rank": 100,
+        "url_slug": "zx-100-shahsawar"
+    },
+    {
+        "id": 1,
+        "label": "ZXMCO ZX 70 City Rider",
+        "m_id": 1,
+        "model_name_ur": "ZX 70 سٹی رائیڈر",
+        "name": "ZX 70 City Rider",
+        "rank": 100,
+        "url_slug": "zx-70-city-rider"
+    },
+    {
+        "id": 547,
+        "label": "ZXMCO ZX 125",
+        "m_id": 1,
+        "model_name_ur": "ZX 125",
+        "name": "ZX 125",
+        "rank": 100,
+        "url_slug": "zx-125"
+    },
+    {
+        "id": 571,
+        "label": "ZXMCO ZX 125 Stallion",
+        "m_id": 1,
+        "model_name_ur": "ZX 125 اسٹالیون",
+        "name": "ZX 125 Stallion",
+        "rank": 100,
+        "url_slug": "zx-125-stallion"
+    },
+    {
+        "id": 569,
+        "label": "ZXMCO ZX 70 Thunder Plus",
+        "m_id": 1,
+        "model_name_ur": "ZX 70 تھنڈر پلس",
+        "name": "ZX 70 Thunder Plus",
+        "rank": 100,
+        "url_slug": "zx-70-thunder-plus"
+    },
+    {
+        "id": 620,
+        "label": "ZXMCO Monster ZX 250-D",
+        "m_id": 1,
+        "model_name_ur": "ZX 250-D",
+        "name": "Monster ZX 250-D",
+        "rank": 100,
+        "url_slug": "monster-zx-250-d"
+    },
+    {
+        "id": 568,
+        "label": "ZXMCO ZX 100 Power Max",
+        "m_id": 1,
+        "model_name_ur": "ZX 100 پاور میکس",
+        "name": "ZX 100 Power Max",
+        "rank": 100,
+        "url_slug": "zx-100-power-max"
+    },
+    {
+        "id": 567,
+        "label": "ZXMCO ZX 70 City Rider Euro-II",
+        "m_id": 1,
+        "model_name_ur": "ZX 70 سٹی رائیڈر یورو-II",
+        "name": "ZX 70 City Rider Euro-II",
+        "rank": 100,
+        "url_slug": "zx-70-city-rider-euro-ii"
+    }
+]

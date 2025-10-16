@@ -1,0 +1,18 @@
+:root {
+    --primary-color: #6200ea;
+    --secondary-color: #03dac6;
+
+    --font-primary: "Poppins", sans-serif;
+    --icon-color: #616161;
+    --placeholder-color: #49454f;
+    --text-color: #333333;
+    --small: 10px;
+    --medium: 14px;
+    --large: 18px;
+  }
+  
+  body {
+    font-family: var(--font-primary);
+    color: var(--text-color);
+  }
+  

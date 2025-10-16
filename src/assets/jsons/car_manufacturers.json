@@ -1,0 +1,659 @@
+[
+    {
+        "carsure_enabled": 1,
+        "id": 3,
+        "is_published": 1,
+        "manufacturer_name_ur": "BMW / بی ایم ڈبلیو",
+        "name": "BMW",
+        "position": 5,
+        "url_slug": "bmw"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 4,
+        "is_published": 1,
+        "manufacturer_name_ur": "کیڈیلک",
+        "name": "Cadillac",
+        "position": 5,
+        "url_slug": "cadillac"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 5,
+        "is_published": 1,
+        "manufacturer_name_ur": "شیورلیٹ",
+        "name": "Chevrolet",
+        "position": 5,
+        "url_slug": "chevrolet"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 7,
+        "is_published": 1,
+        "manufacturer_name_ur": "ڈیوو",
+        "name": "Daewoo",
+        "position": 5,
+        "url_slug": "daewoo"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 8,
+        "is_published": 1,
+        "manufacturer_name_ur": "ڈائی ہاٹسو",
+        "name": "Daihatsu",
+        "position": 4,
+        "url_slug": "daihatsu"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 11,
+        "is_published": 1,
+        "manufacturer_name_ur": "فیات",
+        "name": "Fiat",
+        "position": 5,
+        "url_slug": "fiat"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 13,
+        "is_published": 1,
+        "manufacturer_name_ur": "GMC / جی ایم سی",
+        "name": "GMC",
+        "position": 5,
+        "url_slug": "gmc"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 14,
+        "is_published": 1,
+        "manufacturer_name_ur": "ہونڈا",
+        "name": "Honda",
+        "position": 3,
+        "url_slug": "honda"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 16,
+        "is_published": 1,
+        "manufacturer_name_ur": "ہیونڈائی",
+        "name": "Hyundai",
+        "position": 5,
+        "url_slug": "hyundai"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 18,
+        "is_published": 1,
+        "manufacturer_name_ur": "آئی سوزو",
+        "name": "Isuzu",
+        "position": 5,
+        "url_slug": "isuzu"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 19,
+        "is_published": 1,
+        "manufacturer_name_ur": "جیگوار",
+        "name": "Jaguar",
+        "position": 5,
+        "url_slug": "jaguar"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 20,
+        "is_published": 1,
+        "manufacturer_name_ur": "جیپ",
+        "name": "Jeep",
+        "position": 5,
+        "url_slug": "jeep"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 21,
+        "is_published": 1,
+        "manufacturer_name_ur": "کِیا ",
+        "name": "KIA",
+        "position": 5,
+        "url_slug": "kia"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 23,
+        "is_published": 1,
+        "manufacturer_name_ur": "لینڈ روور",
+        "name": "Land Rover",
+        "position": 5,
+        "url_slug": "land-rover"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 24,
+        "is_published": 1,
+        "manufacturer_name_ur": "لیکسز",
+        "name": "Lexus",
+        "position": 5,
+        "url_slug": "lexus"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 26,
+        "is_published": 1,
+        "manufacturer_name_ur": "مزدا",
+        "name": "Mazda",
+        "position": 5,
+        "url_slug": "mazda"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 27,
+        "is_published": 1,
+        "manufacturer_name_ur": "مرسڈیز بینز",
+        "name": "Mercedes Benz",
+        "position": 5,
+        "url_slug": "mercedes-benz"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 28,
+        "is_published": 1,
+        "manufacturer_name_ur": "مِنی",
+        "name": "MINI",
+        "position": 5,
+        "url_slug": "mini"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 29,
+        "is_published": 1,
+        "manufacturer_name_ur": "مٹسوبشی",
+        "name": "Mitsubishi",
+        "position": 5,
+        "url_slug": "mitsubishi"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 30,
+        "is_published": 1,
+        "manufacturer_name_ur": "نسان",
+        "name": "Nissan",
+        "position": 5,
+        "url_slug": "nissan"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 31,
+        "is_published": 1,
+        "manufacturer_name_ur": "اوپل",
+        "name": "Opel",
+        "position": 5,
+        "url_slug": "opel"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 32,
+        "is_published": 1,
+        "manufacturer_name_ur": "پیجیوٹ",
+        "name": "Peugeot",
+        "position": 5,
+        "url_slug": "peugeot"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 33,
+        "is_published": 1,
+        "manufacturer_name_ur": "پونٹیاک",
+        "name": "Pontiac",
+        "position": 5,
+        "url_slug": "pontiac"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 35,
+        "is_published": 1,
+        "manufacturer_name_ur": "رینالٹ",
+        "name": "Renault",
+        "position": 5,
+        "url_slug": "renault"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 39,
+        "is_published": 1,
+        "manufacturer_name_ur": "اسکوڈا",
+        "name": "Skoda",
+        "position": 5,
+        "url_slug": "skoda"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 40,
+        "is_published": 1,
+        "manufacturer_name_ur": "سوبارو",
+        "name": "Subaru",
+        "position": 5,
+        "url_slug": "subaru"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 41,
+        "is_published": 1,
+        "manufacturer_name_ur": "سوزوکی ",
+        "name": "Suzuki",
+        "position": 2,
+        "url_slug": "suzuki"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 42,
+        "is_published": 1,
+        "manufacturer_name_ur": "ٹویوٹا",
+        "name": "Toyota",
+        "position": 1,
+        "url_slug": "toyota"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 43,
+        "is_published": 1,
+        "manufacturer_name_ur": "ووکس ویگن",
+        "name": "Volkswagen",
+        "position": 5,
+        "url_slug": "volkswagen"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 49,
+        "is_published": 1,
+        "manufacturer_name_ur": "رینج روو",
+        "name": "Range Rover",
+        "position": 5,
+        "url_slug": "range-rover"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 50,
+        "is_published": 1,
+        "manufacturer_name_ur": "الفا رومیو",
+        "name": "Alfa Romeo",
+        "position": 5,
+        "url_slug": "alfa-romeo"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 51,
+        "is_published": 1,
+        "manufacturer_name_ur": "وولوو",
+        "name": "Volvo",
+        "position": 5,
+        "url_slug": "volvo"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 52,
+        "is_published": 1,
+        "manufacturer_name_ur": "ڈاج",
+        "name": "Dodge",
+        "position": 5,
+        "url_slug": "dodge"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 53,
+        "is_published": 1,
+        "manufacturer_name_ur": "آوڈی",
+        "name": "Audi",
+        "position": 5,
+        "url_slug": "audi"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 54,
+        "is_published": 1,
+        "manufacturer_name_ur": "بیوک",
+        "name": "Buick",
+        "position": 5,
+        "url_slug": "buick"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 56,
+        "is_published": 1,
+        "manufacturer_name_ur": "کرایسلر",
+        "name": "Chrysler",
+        "position": 5,
+        "url_slug": "chrysler"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 57,
+        "is_published": 1,
+        "manufacturer_name_ur": "ڈاٹسن",
+        "name": "Datsun",
+        "position": 5,
+        "url_slug": "datsun"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 58,
+        "is_published": 1,
+        "manufacturer_name_ur": "فورڈ",
+        "name": "Ford",
+        "position": 5,
+        "url_slug": "ford"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 60,
+        "is_published": 1,
+        "manufacturer_name_ur": "ایم جی",
+        "name": "MG",
+        "position": 5,
+        "url_slug": "mg"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 66,
+        "is_published": 1,
+        "manufacturer_name_ur": "آدم",
+        "name": "Adam",
+        "position": 5,
+        "url_slug": "adam"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 68,
+        "is_published": 1,
+        "manufacturer_name_ur": "چانگ آن",
+        "name": "Changan",
+        "position": 5,
+        "url_slug": "changan"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 69,
+        "is_published": 1,
+        "manufacturer_name_ur": "چیری",
+        "name": "Chery",
+        "position": 5,
+        "url_slug": "chery"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 70,
+        "is_published": 1,
+        "manufacturer_name_ur": "پورش",
+        "name": "Porsche",
+        "position": 5,
+        "url_slug": "porsche"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 71,
+        "is_published": 1,
+        "manufacturer_name_ur": "سانگ یونگ",
+        "name": "SsangYong",
+        "position": 5,
+        "url_slug": "ssangyong"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 72,
+        "is_published": 1,
+        "manufacturer_name_ur": "ہینو",
+        "name": "Hino",
+        "position": 5,
+        "url_slug": "hino"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 78,
+        "is_published": 1,
+        "manufacturer_name_ur": "ہمر",
+        "name": "Hummer",
+        "position": 5,
+        "url_slug": "hummer"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 80,
+        "is_published": 1,
+        "manufacturer_name_ur": "پروٹون",
+        "name": "Proton",
+        "position": 5,
+        "url_slug": "proton"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 87,
+        "is_published": 1,
+        "manufacturer_name_ur": "لامبورگینی",
+        "name": "Lamborghini",
+        "position": 5,
+        "url_slug": "lamborghini"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 88,
+        "is_published": 1,
+        "manufacturer_name_ur": "بینٹلی",
+        "name": "Bentley",
+        "position": 5,
+        "url_slug": "bentley"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 90,
+        "is_published": 1,
+        "manufacturer_name_ur": "سوگو",
+        "name": "Sogo",
+        "position": 5,
+        "url_slug": "sogo"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 93,
+        "is_published": 1,
+        "manufacturer_name_ur": "فا (FAW)",
+        "name": "FAW",
+        "position": 5,
+        "url_slug": "faw"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 98,
+        "is_published": 1,
+        "manufacturer_name_ur": "رولز رائس",
+        "name": "Rolls Royce",
+        "position": 5,
+        "url_slug": "rolls-royce"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 102,
+        "is_published": 1,
+        "manufacturer_name_ur": "ڈی۔ ایف۔ ایس۔ کے (DFSK)",
+        "name": "DFSK",
+        "position": 5,
+        "url_slug": "dfsk"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 104,
+        "is_published": 1,
+        "manufacturer_name_ur": "مازیراتی",
+        "name": "Maserati",
+        "position": 5,
+        "url_slug": "maserati"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 108,
+        "is_published": 1,
+        "manufacturer_name_ur": "JAC",
+        "name": "JAC",
+        "position": 5,
+        "url_slug": "jac"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 110,
+        "is_published": 1,
+        "manufacturer_name_ur": "ٹیسلا",
+        "name": "Tesla",
+        "position": 5,
+        "url_slug": "tesla"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 111,
+        "is_published": 1,
+        "manufacturer_name_ur": "Daehan",
+        "name": "Daehan",
+        "position": 5,
+        "url_slug": "daehan"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 112,
+        "is_published": 1,
+        "manufacturer_name_ur": "JW Forland",
+        "name": "JW Forland",
+        "position": 5,
+        "url_slug": "jw-forland"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 113,
+        "is_published": 1,
+        "manufacturer_name_ur": "یونائیٹڈ",
+        "name": "United",
+        "position": 5,
+        "url_slug": "united"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 114,
+        "is_published": 1,
+        "manufacturer_name_ur": "JMC",
+        "name": "JMC",
+        "position": 5,
+        "url_slug": "jmc"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 115,
+        "is_published": 1,
+        "manufacturer_name_ur": "پرنس",
+        "name": "Prince",
+        "position": 5,
+        "url_slug": "prince"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 116,
+        "is_published": 1,
+        "manufacturer_name_ur": "McLaren",
+        "name": "McLaren",
+        "position": 5,
+        "url_slug": "mclaren"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 117,
+        "is_published": 1,
+        "manufacturer_name_ur": "Jinbei",
+        "name": "Jinbei",
+        "position": 5,
+        "url_slug": "jinbei"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 118,
+        "is_published": 1,
+        "manufacturer_name_ur": "Mushtaq",
+        "name": "Mushtaq",
+        "position": 5,
+        "url_slug": "mushtaq"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 119,
+        "is_published": 1,
+        "manufacturer_name_ur": "ZOTYE",
+        "name": "ZOTYE",
+        "position": 5,
+        "url_slug": "zotye"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 120,
+        "is_published": 1,
+        "manufacturer_name_ur": "BAIC",
+        "name": "BAIC",
+        "position": 5,
+        "url_slug": "baic"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 121,
+        "is_published": 1,
+        "manufacturer_name_ur": "Haval",
+        "name": "Haval",
+        "position": 5,
+        "url_slug": "haval"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 122,
+        "is_published": 1,
+        "manufacturer_name_ur": "GAC",
+        "name": "GAC",
+        "position": 5,
+        "url_slug": "gac"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 123,
+        "is_published": 1,
+        "manufacturer_name_ur": "بگاٹی",
+        "name": "Bugatti",
+        "position": 5,
+        "url_slug": "bugatti"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 125,
+        "is_published": 1,
+        "manufacturer_name_ur": "رینکو",
+        "name": "Rinco",
+        "position": 5,
+        "url_slug": "rinco"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 126,
+        "is_published": 1,
+        "manufacturer_name_ur": "گگو",
+        "name": "GUGU ",
+        "position": 5,
+        "url_slug": "gugu"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 127,
+        "is_published": 1,
+        "manufacturer_name_ur": "Jaxeri",
+        "name": "Jaxeri",
+        "position": 5,
+        "url_slug": "jaxeri"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 128,
+        "is_published": 1,
+        "manufacturer_name_ur": "پاور",
+        "name": "Power ",
+        "position": 5,
+        "url_slug": "power"
+    }
+]

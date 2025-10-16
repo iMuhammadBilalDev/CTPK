@@ -1,0 +1,200 @@
+[
+    {
+        "carsure_enabled": 1,
+        "id": 3,
+        "is_published": 1,
+        "manufacturer_name_ur": "BMW / بی ایم ڈبلیو",
+        "name": "BMW",
+        "position": 5,
+        "url_slug": "bmw"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 14,
+        "is_published": 1,
+        "manufacturer_name_ur": "ہونڈا",
+        "name": "Honda",
+        "position": 3,
+        "url_slug": "honda"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 16,
+        "is_published": 1,
+        "manufacturer_name_ur": "ہیونڈائی",
+        "name": "Hyundai",
+        "position": 5,
+        "url_slug": "hyundai"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 18,
+        "is_published": 1,
+        "manufacturer_name_ur": "آئی سوزو",
+        "name": "Isuzu",
+        "position": 5,
+        "url_slug": "isuzu"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 21,
+        "is_published": 1,
+        "manufacturer_name_ur": "کِیا ",
+        "name": "KIA",
+        "position": 5,
+        "url_slug": "kia"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 27,
+        "is_published": 1,
+        "manufacturer_name_ur": "مرسڈیز بینز",
+        "name": "Mercedes Benz",
+        "position": 5,
+        "url_slug": "mercedes-benz"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 32,
+        "is_published": 1,
+        "manufacturer_name_ur": "پیجیوٹ",
+        "name": "Peugeot",
+        "position": 5,
+        "url_slug": "peugeot"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 41,
+        "is_published": 1,
+        "manufacturer_name_ur": "سوزوکی ",
+        "name": "Suzuki",
+        "position": 2,
+        "url_slug": "suzuki"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 42,
+        "is_published": 1,
+        "manufacturer_name_ur": "ٹویوٹا",
+        "name": "Toyota",
+        "position": 1,
+        "url_slug": "toyota"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 53,
+        "is_published": 1,
+        "manufacturer_name_ur": "آوڈی",
+        "name": "Audi",
+        "position": 5,
+        "url_slug": "audi"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 60,
+        "is_published": 1,
+        "manufacturer_name_ur": "ایم جی",
+        "name": "MG",
+        "position": 5,
+        "url_slug": "mg"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 68,
+        "is_published": 1,
+        "manufacturer_name_ur": "چانگ آن",
+        "name": "Changan",
+        "position": 5,
+        "url_slug": "changan"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 69,
+        "is_published": 1,
+        "manufacturer_name_ur": "چیری",
+        "name": "Chery",
+        "position": 5,
+        "url_slug": "chery"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 80,
+        "is_published": 1,
+        "manufacturer_name_ur": "پروٹون",
+        "name": "Proton",
+        "position": 5,
+        "url_slug": "proton"
+    },
+    {
+        "carsure_enabled": 1,
+        "id": 102,
+        "is_published": 1,
+        "manufacturer_name_ur": "ڈی۔ ایف۔ ایس۔ کے (DFSK)",
+        "name": "DFSK",
+        "position": 5,
+        "url_slug": "dfsk"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 111,
+        "is_published": 1,
+        "manufacturer_name_ur": "Daehan",
+        "name": "Daehan",
+        "position": 5,
+        "url_slug": "daehan"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 113,
+        "is_published": 1,
+        "manufacturer_name_ur": "یونائیٹڈ",
+        "name": "United",
+        "position": 5,
+        "url_slug": "united"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 114,
+        "is_published": 1,
+        "manufacturer_name_ur": "JMC",
+        "name": "JMC",
+        "position": 5,
+        "url_slug": "jmc"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 115,
+        "is_published": 1,
+        "manufacturer_name_ur": "پرنس",
+        "name": "Prince",
+        "position": 5,
+        "url_slug": "prince"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 120,
+        "is_published": 1,
+        "manufacturer_name_ur": "BAIC",
+        "name": "BAIC",
+        "position": 5,
+        "url_slug": "baic"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 121,
+        "is_published": 1,
+        "manufacturer_name_ur": "Haval",
+        "name": "Haval",
+        "position": 5,
+        "url_slug": "haval"
+    },
+    {
+        "carsure_enabled": 0,
+        "id": 126,
+        "is_published": 1,
+        "manufacturer_name_ur": "گگو",
+        "name": "GUGU ",
+        "position": 5,
+        "url_slug": "gugu"
+    }
+]

@@ -1,0 +1,587 @@
+[
+    {
+        "category_name": "Accessories",
+        "id": 2,
+        "name": "Car GPS"
+    },
+    {
+        "category_name": "Accessories",
+        "id": 3,
+        "name": "Steering Wheel"
+    },
+    {
+        "category_name": "Accessories",
+        "id": 4,
+        "name": "Shift Knob"
+    },
+    {
+        "category_name": "Accessories",
+        "id": 5,
+        "name": "Gauges"
+    },
+    {
+        "category_name": "Accessories",
+        "id": 6,
+        "name": "Cassette"
+    },
+    {
+        "category_name": "Accessories",
+        "id": 7,
+        "name": "Rear Camera"
+    },
+    {
+        "category_name": "Accessories",
+        "id": 8,
+        "name": "Helmet"
+    },
+    {
+        "category_name": "Battery",
+        "id": 10,
+        "name": "Wet Cell"
+    },
+    {
+        "category_name": "Battery",
+        "id": 11,
+        "name": "Hybird"
+    },
+    {
+        "category_name": "Battery",
+        "id": 12,
+        "name": "Sealed"
+    },
+    {
+        "category_name": "Battery",
+        "id": 13,
+        "name": "Recharge"
+    },
+    {
+        "category_name": "Battery",
+        "id": 14,
+        "name": "Battery cables"
+    },
+    {
+        "category_name": "Battery",
+        "id": 15,
+        "name": "Dry Cell"
+    },
+    {
+        "category_name": "Body",
+        "id": 17,
+        "name": "Paint"
+    },
+    {
+        "category_name": "Body",
+        "id": 18,
+        "name": "Plumbing"
+    },
+    {
+        "category_name": "Body",
+        "id": 19,
+        "name": "Side Skirts"
+    },
+    {
+        "category_name": "Body",
+        "id": 20,
+        "name": "Spoiler"
+    },
+    {
+        "category_name": "Body",
+        "id": 21,
+        "name": "Bumper"
+    },
+    {
+        "category_name": "Body",
+        "id": 22,
+        "name": "Doors"
+    },
+    {
+        "category_name": "Body",
+        "id": 23,
+        "name": "Mud Gaurds"
+    },
+    {
+        "category_name": "Body",
+        "id": 24,
+        "name": "Front Mirrors"
+    },
+    {
+        "category_name": "Body",
+        "id": 25,
+        "name": "Car Vipers"
+    },
+    {
+        "category_name": "Engine",
+        "id": 27,
+        "name": "Oxygen Sensor"
+    },
+    {
+        "category_name": "Engine",
+        "id": 28,
+        "name": "Air-flow Sensor"
+    },
+    {
+        "category_name": "Engine",
+        "id": 29,
+        "name": "Sparks Plugs"
+    },
+    {
+        "category_name": "Engine",
+        "id": 30,
+        "name": "Fuel Cap"
+    },
+    {
+        "category_name": "Engine",
+        "id": 31,
+        "name": "Catalytic Converter"
+    },
+    {
+        "category_name": "Engine",
+        "id": 32,
+        "name": "Fluid Leak"
+    },
+    {
+        "category_name": "popular",
+        "id": 34,
+        "name": "Air Filter"
+    },
+    {
+        "category_name": "Filters",
+        "id": 35,
+        "name": "Fuel Filter"
+    },
+    {
+        "category_name": "Filters",
+        "id": 36,
+        "name": "Diesel Filter"
+    },
+    {
+        "category_name": "Filters",
+        "id": 37,
+        "name": "Pollen Filter"
+    },
+    {
+        "category_name": "Filters",
+        "id": 38,
+        "name": "Car Filter"
+    },
+    {
+        "category_name": "Filters",
+        "id": 39,
+        "name": "Performance Air Filter"
+    },
+    {
+        "category_name": "Fines",
+        "id": 41,
+        "name": "Traffic Speeding"
+    },
+    {
+        "category_name": "Fines",
+        "id": 42,
+        "name": "Signal Break"
+    },
+    {
+        "category_name": "Fines",
+        "id": 43,
+        "name": "Safety Measures"
+    },
+    {
+        "category_name": "Fines",
+        "id": 44,
+        "name": "Front Light Dysfunction"
+    },
+    {
+        "category_name": "Fines",
+        "id": 45,
+        "name": "Indicators"
+    },
+    {
+        "category_name": "Fines",
+        "id": 46,
+        "name": "Lane Break"
+    },
+    {
+        "category_name": "popular",
+        "id": 48,
+        "name": "Petrol"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 49,
+        "name": "Diesel"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 50,
+        "name": "LPG Gas(Liquid Petroleum)"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 51,
+        "name": "Unleaded Petrol"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 52,
+        "name": "Super Unleaded & Diesel"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 53,
+        "name": "Leaded Petrol"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 54,
+        "name": "Biofuel"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 55,
+        "name": "Bio-diesel"
+    },
+    {
+        "category_name": "Fuel",
+        "id": 56,
+        "name": "Bio-enthanol"
+    },
+    {
+        "category_name": "Gear",
+        "id": 58,
+        "name": "Fluid leak"
+    },
+    {
+        "category_name": "Gear",
+        "id": 59,
+        "name": "Torque converter"
+    },
+    {
+        "category_name": "Gear",
+        "id": 60,
+        "name": "Solenoid"
+    },
+    {
+        "category_name": "Gear",
+        "id": 61,
+        "name": "Stub Axels"
+    },
+    {
+        "category_name": "Gear",
+        "id": 62,
+        "name": "Syncro Parts"
+    },
+    {
+        "category_name": "Gear",
+        "id": 63,
+        "name": "Axle Bushes"
+    },
+    {
+        "category_name": "Gear",
+        "id": 64,
+        "name": "Joints"
+    },
+    {
+        "category_name": "Gear",
+        "id": 65,
+        "name": "Clutch Hydraulics"
+    },
+    {
+        "category_name": "Gear",
+        "id": 66,
+        "name": "Clutch Dampers"
+    },
+    {
+        "category_name": "Gear",
+        "id": 67,
+        "name": "Clutch Covers"
+    },
+    {
+        "category_name": "Gear",
+        "id": 68,
+        "name": "Clutch Cables"
+    },
+    {
+        "category_name": "Gear",
+        "id": 69,
+        "name": "Flywheels"
+    },
+    {
+        "category_name": "Interior",
+        "id": 71,
+        "name": "Arm Rest"
+    },
+    {
+        "category_name": "Interior",
+        "id": 72,
+        "name": "Floor Mats"
+    },
+    {
+        "category_name": "Interior",
+        "id": 73,
+        "name": "Pedals"
+    },
+    {
+        "category_name": "Interior",
+        "id": 74,
+        "name": "Seat Covers"
+    },
+    {
+        "category_name": "Interior",
+        "id": 75,
+        "name": "Dash Covers"
+    },
+    {
+        "category_name": "Interior",
+        "id": 76,
+        "name": "Shift Boots"
+    },
+    {
+        "category_name": "Interior",
+        "id": 77,
+        "name": "Side Curtains"
+    },
+    {
+        "category_name": "Interior",
+        "id": 78,
+        "name": "Back Curtains"
+    },
+    {
+        "category_name": "Interior",
+        "id": 79,
+        "name": "Door Lights"
+    },
+    {
+        "category_name": "Lights",
+        "id": 81,
+        "name": "Interior Lights"
+    },
+    {
+        "category_name": "Lights",
+        "id": 82,
+        "name": "Front Fog Lights"
+    },
+    {
+        "category_name": "Lights",
+        "id": 83,
+        "name": "Rear Lights"
+    },
+    {
+        "category_name": "Lights",
+        "id": 84,
+        "name": "Front Light"
+    },
+    {
+        "category_name": "Lights",
+        "id": 85,
+        "name": "Rear Fog Lights"
+    },
+    {
+        "category_name": "Lights",
+        "id": 86,
+        "name": "Flashers"
+    },
+    {
+        "category_name": "Lights",
+        "id": 87,
+        "name": "Side Turn Signals"
+    },
+    {
+        "category_name": "Lights",
+        "id": 88,
+        "name": "Xenon Lights"
+    },
+    {
+        "category_name": "Oil",
+        "id": 90,
+        "name": "Engine oil"
+    },
+    {
+        "category_name": "Oil",
+        "id": 91,
+        "name": "Break Oil"
+    },
+    {
+        "category_name": "Oil",
+        "id": 92,
+        "name": "Anti Freeze Oil"
+    },
+    {
+        "category_name": "Oil",
+        "id": 93,
+        "name": "Transmission Oil"
+    },
+    {
+        "category_name": "Oil",
+        "id": 94,
+        "name": "Steering Oil"
+    },
+    {
+        "category_name": "Oil",
+        "id": 95,
+        "name": "Suspension Oil"
+    },
+    {
+        "category_name": "Others",
+        "id": 97,
+        "name": "Pipes"
+    },
+    {
+        "category_name": "Others",
+        "id": 98,
+        "name": "Hoses"
+    },
+    {
+        "category_name": "Others",
+        "id": 99,
+        "name": "Air Condition Control"
+    },
+    {
+        "category_name": "Others",
+        "id": 100,
+        "name": "Heater Cables"
+    },
+    {
+        "category_name": "Others",
+        "id": 101,
+        "name": "Cabin Suction Fans"
+    },
+    {
+        "category_name": "Others",
+        "id": 102,
+        "name": "Evaporation Filters"
+    },
+    {
+        "category_name": "Others",
+        "id": 103,
+        "name": "Thermostat"
+    },
+    {
+        "category_name": "Others",
+        "id": 104,
+        "name": "Control Valves"
+    },
+    {
+        "category_name": "Others",
+        "id": 105,
+        "name": "Condensers"
+    },
+    {
+        "category_name": "Others",
+        "id": 106,
+        "name": "Fan Clutches"
+    },
+    {
+        "category_name": "Others",
+        "id": 107,
+        "name": "Gaskets"
+    },
+    {
+        "category_name": "Suspension",
+        "id": 109,
+        "name": "Coil Springs"
+    },
+    {
+        "category_name": "Suspension",
+        "id": 110,
+        "name": "Torsion Bar"
+    },
+    {
+        "category_name": "Suspension",
+        "id": 111,
+        "name": "Suspension Sphere"
+    },
+    {
+        "category_name": "Suspension",
+        "id": 112,
+        "name": "Suspension Arms"
+    },
+    {
+        "category_name": "Suspension",
+        "id": 113,
+        "name": "Air Suspension"
+    },
+    {
+        "category_name": "Suspension",
+        "id": 114,
+        "name": "Shock Absorbers"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 116,
+        "name": "Bridge toll"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 117,
+        "name": "Highway Administration"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 118,
+        "name": "Tunnel toll"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 119,
+        "name": "Vehicle license"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 120,
+        "name": "Driver License"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 121,
+        "name": "Vehicle registration"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 122,
+        "name": "Renewal license"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 123,
+        "name": "Number plate"
+    },
+    {
+        "category_name": "Tolls",
+        "id": 124,
+        "name": "Insurance"
+    },
+    {
+        "category_name": "Tyres",
+        "id": 126,
+        "name": "Tyre Change"
+    },
+    {
+        "category_name": "Tyres",
+        "id": 127,
+        "name": "Pressure Adjustment"
+    },
+    {
+        "category_name": "Tyres",
+        "id": 128,
+        "name": "Valve System"
+    },
+    {
+        "category_name": "Tyres",
+        "id": 129,
+        "name": "Air Fill"
+    },
+    {
+        "category_name": "Tyres",
+        "id": 130,
+        "name": "Nitrogen Fill"
+    },
+    {
+        "category_name": "Tyres",
+        "id": 131,
+        "name": "Rims"
+    },
+    {
+        "category_name": "popular",
+        "id": 132,
+        "name": "Oil Filter"
+    }
+]
